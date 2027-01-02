@@ -1,0 +1,134 @@
+{
+ "title": "روح الكريسماس اللي جاي (13)",
+ "titleEn": "The Third Spirit (13)",
+ "lines": [
+  [
+   "Nobody was sitting on the stool. Mrs Cratchit put her hand on it for a moment and then took it away. The room was clean, but it was very cold, and there was no pudding on the table.",
+   ""
+  ],
+  [
+   "The spirit took him to the office where he had worked for so many years. The windows were closed and the room was empty, and a man was standing at the door with a lamp. \"He has no family,\" the man said to another.",
+   ""
+  ],
+  [
+   "\"Somebody must go to the funeral, but it does not matter who.\" Scrooge understood. Tiny Tim was dead.",
+   ""
+  ],
+  [
+   "He could not speak. He could not cry. He wanted to know if this had to happen, and he wanted to know if he could change it, but the spirit only pointed.",
+   ""
+  ],
+  [
+   "The last place was a churchyard, full of grass and stones. The spirit stopped and pointed at one stone. Scrooge's name was on it.",
+   ""
+  ],
+  [
+   "He read it again and again, and then he fell on his knees in the wet grass. \"Spirit!\" he cried.",
+   ""
+  ],
+  [
+   "\"Hear me! I am not the man I was. I will change.",
+   ""
+  ],
+  [
+   "I will keep Christmas in my heart all the year. I will be a better man.\" He held up his hands and begged the spirit to tell him that the writing on the stone could be changed.",
+   ""
+  ],
+  [
+   "The spirit's hand shook, and then the ghost was gone, and Scrooge was alone in the dark. Scrooge stood up in the churchyard with the wet grass on his knees and looked at the stone again. He had been a rich man, and now he understood what his money had bought him: nothing.",
+   ""
+  ],
+  [
+   "He had no friend to cry for him, no child to remember him, and no time left to change.",
+   ""
+  ]
+ ],
+ "words": {
+  "hood": "قلنسوة",
+  "churchyard": "مقابر",
+  "funeral": "جنازة",
+  "knees": "ركب",
+  "begged": "توسل",
+  "grass": "عشب",
+  "stone": "حجر",
+  "owing": "مستحق",
+  "curtain": "ستارة",
+  "silently": "بصمت"
+ },
+ "quiz": [
+  {
+   "q": "Why was nobody sitting on the stool?",
+   "o": [
+    "Tiny Tim had died",
+    "Bob was at work",
+    "The children were outside",
+    "The stool was broken"
+   ],
+   "a": 0,
+   "why": "محدش كان قاعد على الكرسي، لأن تيم الصغير مات."
+  },
+  {
+   "q": "How was the Cratchit house in that scene?",
+   "o": [
+    "Clean but very cold, with no pudding on the table",
+    "Full of music and food",
+    "Full of people laughing",
+    "Closed and empty"
+   ],
+   "a": 0,
+   "why": "الأوضة كانت نضيفة بس باردة جدًا، وماكانش فيه بودينج على الطربيزة."
+  },
+  {
+   "q": "What did the spirit show him at the office?",
+   "o": [
+    "People talking about his money and his death",
+    "Bob working late",
+    "Fred looking for him",
+    "A new clerk"
+   ],
+   "a": 0,
+   "why": "الروح خده للمكتب اللي اشتغل فيه، والناس كانت بتتكلم عن فلوسه وموته."
+  },
+  {
+   "q": "What did Scrooge understand at the grave?",
+   "o": [
+    "That his money had bought him nothing",
+    "That he was going to be rich",
+    "That the spirit was lying",
+    "That Bob would save him"
+   ],
+   "a": 0,
+   "why": "فهم إن فلوسه ما جابتلهش حاجة: no friend to cry for him, no child to remember him."
+  }
+ ],
+ "tr": {
+  "Nobody was sitting on the stool.": "محدش كان قاعد على الكرسي.",
+  "Mrs Cratchit put her hand on it for a moment and then took it away.": "مدام كراتشيت حطت إيدها عليه لحظة وبعدها شالتها.",
+  "The room was clean, but it was very cold, and there was no pudding on the table.": "الأوضة كانت نضيفة، بس باردة جدًا، وما كانش فيه بودينج على الطربيزة.",
+  "The spirit took him to the office where he had worked for so many years.": "الروح خدته للمكتب اللي اشتغل فيه سنين كتير.",
+  "The windows were closed and the room was empty, and a man was standing at the door with a lamp.": "الشبابيك كانت مقفولة والأوضة فاضية، وراجل واقف على الباب وفي إيده لمبة.",
+  "\"He has no family,\" the man said to another.": "«ما عندوش عيلة،» قال الراجل لواحد تاني.",
+  "\"Somebody must go to the funeral, but it does not matter who.\"": "«لازم حد يروح الجنازة، بس مش مهم مين.»",
+  "Scrooge understood.": "سكروج فهم.",
+  "Tiny Tim was dead.": "تيم الصغير مات.",
+  "He could not speak.": "ما قدرش يتكلم.",
+  "He could not cry.": "ما قدرش يعيط.",
+  "He wanted to know if this had to happen, and he wanted to know if he could change it, but the spirit only pointed.": "كان عايز يعرف إذا كان ده لازم يحصل، وعايز يعرف إذا كان يقدر يغيره، بس الروح كانت بس بتشاور.",
+  "The last place was a churchyard, full of grass and stones.": "آخر مكان كان مقابر مليانة عشب وحجارة.",
+  "The spirit stopped and pointed at one stone.": "الروح وقفت وشاورت على حجر واحد.",
+  "Scrooge's name was on it.": "اسم سكروج كان عليه.",
+  "He read it again and again, and then he fell on his knees in the wet grass.": "قراه تاني وتاني، وبعدها وقع على ركبه في العشب المبلول.",
+  "\"Spirit!\"": "«يا روح!»",
+  "he cried.": "صرخ.",
+  "\"Hear me!": "«اسمعيني!",
+  "I am not the man I was.": "أنا مش الراجل اللي كنت.",
+  "I will change.": "أنا هتغير.",
+  "I will keep Christmas in my heart all the year.": "هحتفظ بالكريسماس في قلبي طول السنة.",
+  "I will be a better man.\"": "هبقى إنسان أحسن.»",
+  "He held up his hands and begged the spirit to tell him that the writing on the stone could be changed.": "رفع إيديه واتوسل للروح تقوله إن الكتابة على الحجر ممكن تتغير.",
+  "The spirit's hand shook, and then the ghost was gone, and Scrooge was alone in the dark.": "إيد الروح ارتجفت، وبعدها الشبح مشي، وسكروج بقى لوحده في الضلمة.",
+  "Scrooge stood up in the churchyard with the wet grass on his knees and looked at the stone again.": "سكروج وقف في المقابر والعشب المبلول على ركبه وبص على الحجر تاني.",
+  "He had been a rich man, and now he understood what his money had bought him: nothing.": "كان راجل غني، ودلوقتي فهم إن فلوسه ما جابتلهوش حاجة.",
+  "He had no friend to cry for him, no child to remember him, and no time left to change.": "ما كانش عنده صاحب يعيط عليه، ولا ولد يفتكره، ولا وقت فاضل يتغير فيه."
+ }
+}

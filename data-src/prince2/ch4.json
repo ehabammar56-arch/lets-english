@@ -1,0 +1,140 @@
+{
+ "title": "النهاية",
+ "titleEn": "The End",
+ "words": {
+  "mayor": "عمدة",
+  "shabby": "مهبلل",
+  "melt": "يسيح",
+  "workmen": "صنايعية",
+  "precious": "غالي",
+  "angel": "ملاك",
+  "paradise": "جنة",
+  "praise": "يمدح"
+ },
+ "quiz": [
+  {
+   "q": "What did the Mayor say about the statue?",
+   "o": [
+    "That it looked shabby and was not beautiful any more",
+    "That it was the best statue in the city",
+    "That it should be covered in gold",
+    "That it was too heavy"
+   ],
+   "a": 0,
+   "why": "قال إنه بقى مهلبل ومش حلو تاني لأن الدهب والياقوت مشيوا."
+  },
+  {
+   "q": "What did they do with the statue?",
+   "o": [
+    "They pulled it down and melted it in a fire",
+    "They sold it",
+    "They painted it",
+    "They moved it to a garden"
+   ],
+   "a": 0,
+   "why": "نزّلوه وحطوه في نار كبيرة عشان يسيحوه."
+  },
+  {
+   "q": "What would not melt?",
+   "o": [
+    "The lead heart",
+    "The gold",
+    "The sword",
+    "The column"
+   ],
+   "a": 0,
+   "why": "القلب الرصاصي ما ساحش، فرموه."
+  },
+  {
+   "q": "What did the angel bring to God?",
+   "o": [
+    "The lead heart and the dead Swallow",
+    "The gold and the ruby",
+    "The statue and the sword",
+    "The Mayor and the councillors"
+   ],
+   "a": 0,
+   "why": "الملاك جاب القلب الرصاصي والسنونو الميت، وهما أغلى حاجتين."
+  }
+ ],
+ "lines": [
+  [
+   "All that winter the Swallow stayed with the Prince. The snow came, and the ice came, and the wind was very cold. The Swallow grew weaker every day, but he would not leave.",
+   ""
+  ],
+  [
+   "\"I will stay with you,\" he said. \"You cannot see, and you cannot move, and I am your eyes.\"",
+   ""
+  ],
+  [
+   "\"Fly south, little bird,\" said the Prince. \"You will die here in the cold.\"",
+   ""
+  ],
+  [
+   "But the Swallow only sat closer to the lead heart and sang a little song.",
+   ""
+  ],
+  [
+   "One morning the Swallow did not sing. He lay still at the Prince's feet, and he was dead.",
+   ""
+  ],
+  [
+   "At that moment there was a strange crack inside the statue, as if something had broken.",
+   ""
+  ],
+  [
+   "The lead heart had split in two. The Prince had no gold, no ruby, no eyes, and now his heart was broken.",
+   ""
+  ],
+  [
+   "In the morning the Mayor of the city walked past the statue with his friends. \"How shabby the Happy Prince looks!\" he said. \"The ruby is gone, and the eyes are gone, and the gold has gone. He is not beautiful any more.\"",
+   ""
+  ],
+  [
+   "\"He is not useful any more either,\" said the town councillors. \"We will pull him down, and we will melt him in the fire.\"",
+   ""
+  ],
+  [
+   "The workmen pulled down the statue and put it in a great fire. \"What a strange thing,\" said one of them. \"This lead heart will not melt. We will throw it away.\"",
+   ""
+  ],
+  [
+   "Then God said to one of his angels, \"Bring me the two most precious things in the city.\" And the angel brought him the lead heart and the dead Swallow.",
+   ""
+  ],
+  [
+   "\"You have chosen well,\" said God. \"In my garden of Paradise this little bird will sing for ever, and in my city of gold the Happy Prince will praise me.\"",
+   ""
+  ]
+ ],
+ "tr": {
+  "All that winter the Swallow stayed with the Prince.": "طوال الشتا السنونو فضل مع الأمير.",
+  "The snow came, and the ice came, and the wind was very cold.": "التلج جه، والتلج اللي بيتجمّد جه، والهوا كان ساقع جداً.",
+  "The Swallow grew weaker every day, but he would not leave.": "السنونو بقى أضعف كل يوم، بس مارضيش يمشي.",
+  "\"I will stay with you,\" he said.": "«هفضل معاك» قال.",
+  "\"You cannot see, and you cannot move, and I am your eyes.\"": "«إنت مش شايف، ومش قادر تتحرك، وأنا عينيك.»",
+  "\"Fly south, little bird,\" said the Prince.": "«طير على الجنوب يا عصفور صغير» قال الأمير.",
+  "\"You will die here in the cold.\"": "«هتموت هنا في البرد.»",
+  "But the Swallow only sat closer to the lead heart and sang a little song.": "بس السنونو قرب أكتر من القلب الرصاص وغنّى أغنية صغيرة.",
+  "One morning the Swallow did not sing.": "في يوم الصبح السنونو ماغنّاش.",
+  "He lay still at the Prince's feet, and he was dead.": "اتمدد ساكت عند رجلين الأمير، وكان مات.",
+  "At that moment there was a strange crack inside the statue, as if something had broken.": "في اللحظة دي كان في صوت شرخ غريب جوّه التمثال، كأن حاجة اتكسرت.",
+  "The lead heart had split in two.": "القلب الرصاص اتشق نصين.",
+  "The Prince had no gold, no ruby, no eyes, and now his heart was broken.": "الأمير مبقاش عنده دهب، ولا ياقوتة، ولا عيون، ودلوقتي قلبه اتكسر.",
+  "In the morning the Mayor of the city walked past the statue with his friends.": "الصبح عمدة المدينة عدّى على التمثال مع أصحابه.",
+  "\"How shabby the Happy Prince looks!\"": "«الأمير السعيد شكله بقى مهلبل إزاي!»",
+  "he said.": "قال.",
+  "\"The ruby is gone, and the eyes are gone, and the gold has gone.": "«الياقوتة مشيت، والعيون مشيت، والدهب مشي.",
+  "He is not beautiful any more.\"": "مبقاش حلو خلاص.»",
+  "\"He is not useful any more either,\" said the town councillors.": "«ومبقاش مفيد كمان» قال أعضاء المجلس.",
+  "\"We will pull him down, and we will melt him in the fire.\"": "«هننزّله، وهنسيحه في النار.»",
+  "The workmen pulled down the statue and put it in a great fire.": "العمال نزّلوا التمثال وحطوه في نار كبيرة.",
+  "\"What a strange thing,\" said one of them.": "«حاجة غريبة» قال واحد منهم.",
+  "\"This lead heart will not melt.": "«القلب الرصاص ده مابيسيحش.",
+  "We will throw it away.\"": "هنرميه.»",
+  "Then God said to one of his angels, \"Bring me the two most precious things in the city.\"": "بعدها قال ربنا لملاك من ملايكته: «هاتلي أغلى حاجتين في المدينة».",
+  "And the angel brought him the lead heart and the dead Swallow.": "والملاك جابله القلب الرصاص والسنونو الميّت.",
+  "\"You have chosen well,\" said God.": "«اخترت صح» قال ربنا.",
+  "\"In my garden of Paradise this little bird will sing for ever, and in my city of gold the Happy Prince will praise me.\"": "«في جنتي العصفور الصغير ده هيغنّي للأبد، وفي مدينتي الدهبية الأمير السعيد هيمدحني.»"
+ }
+}

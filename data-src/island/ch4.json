@@ -1,0 +1,130 @@
+{
+ "title": "الجزيرة",
+ "titleEn": "The Island",
+ "lines": [
+  [
+   "The captain sent the doctor and me to the shore in a small boat. We went up the hill and looked down at the ship.",
+   ""
+  ],
+  [
+   "\"The pirates are still on the ship,\" said the doctor. \"They are looking for the treasure on the map. We have time, but not much.\"",
+   ""
+  ],
+  [
+   "We walked for a long time. Then I saw a man in the trees. He was thin and wild, and his clothes were made of old sails. I was afraid, but he did not hurt me.",
+   ""
+  ],
+  [
+   "\"My name is Ben Gunn,\" he said. \"I was on Captain Flint's ship. They left me here three years ago.\" He looked at me with bright eyes. \"I have been alone for a long time.\"",
+   ""
+  ],
+  [
+   "Ben Gunn told us that he knew the island. He showed us a cave in the rocks, and in the cave there was a small boat. \"This boat is mine,\" he said. \"I made it myself.\"",
+   ""
+  ],
+  [
+   "Then we heard a shout from the ship. The pirates were getting into the boats. They were coming to the shore.",
+   ""
+  ],
+  [
+   "The doctor looked at me. \"Jim,\" he said, \"we cannot stay here. We must go back to the ship, or we must hide in the cave. What do you think?\"",
+   ""
+  ],
+  [
+   "\"The cave,\" I said. \"The pirates will look for us on the ship. They will not look for us in the rocks.\"",
+   ""
+  ],
+  [
+   "We carried food and water into the cave, and we waited. That night the pirates found the ship empty, and they were very angry.",
+   ""
+  ]
+ ],
+ "words": {
+  "shore": "شط",
+  "thin": "رفيع",
+  "wild": "وحشي",
+  "sails": "شراع",
+  "cave": "كهف",
+  "rocks": "صخور",
+  "hide": "يستخبى",
+  "empty": "فاضي"
+ },
+ "quiz": [
+  {
+   "q": "Who did Jim and the doctor meet in the trees?",
+   "o": [
+    "Ben Gunn, who had been left on the island for three years",
+    "Long John Silver",
+    "The captain",
+    "A pirate from the ship"
+   ],
+   "a": 0,
+   "why": "قابلوا بن جان اللي سابوه على الجزيرة من تلات سنين."
+  },
+  {
+   "q": "What did Ben Gunn show them?",
+   "o": [
+    "A cave in the rocks with a small boat inside",
+    "A treasure chest",
+    "A new ship",
+    "A path to the hill"
+   ],
+   "a": 0,
+   "why": "ورّاهم كهف في الصخور فيه مركب صغير هو اللي عمله."
+  },
+  {
+   "q": "Why did they choose the cave?",
+   "o": [
+    "The pirates would look for them on the ship, not in the rocks",
+    "The cave was warm",
+    "Ben Gunn lived there",
+    "It was near the treasure"
+   ],
+   "a": 0,
+   "why": "قال جيم إن القراصنة هيدوروا عليهم في السفينة مش في الصخور."
+  },
+  {
+   "q": "What did the pirates find that night?",
+   "o": [
+    "The ship was empty",
+    "The treasure",
+    "Ben Gunn's cave",
+    "The doctor's boat"
+   ],
+   "a": 0,
+   "why": "لقوا السفينة فاضية وغضبوا جدًا."
+  }
+ ],
+ "tr": {
+  "The captain sent the doctor and me to the shore in a small boat.": "الكابتن بعتني أنا والدكتور للشط في مركب صغير.",
+  "We went up the hill and looked down at the ship.": "طلعنا التل وبصينا على السفينة من فوق.",
+  "\"The pirates are still on the ship,\" said the doctor.": "«القراصنة لسه في السفينة،» قال الدكتور.",
+  "\"They are looking for the treasure on the map.": "«بيدوروا على الكنز اللي في الخريطة.",
+  "We have time, but not much.\"": "عندنا وقت، بس مش كتير.»",
+  "We walked for a long time.": "مشينا وقت طويل.",
+  "Then I saw a man in the trees.": "وبعدها شفت راجل في الشجر.",
+  "He was thin and wild, and his clothes were made of old sails.": "كان رفيع ووحشي، وهدومه كانت معمولة من شراع قديم.",
+  "I was afraid, but he did not hurt me.": "خفت، بس هو ما أذانيش.",
+  "\"My name is Ben Gunn,\" he said.": "«اسمي بن جان،» قال.",
+  "\"I was on Captain Flint's ship.": "«أنا كنت في سفينة الكابتن فلينت.",
+  "They left me here three years ago.\"": "سابوني هنا من تلات سنين.»",
+  "He looked at me with bright eyes.": "بص لي بعيون لامعة.",
+  "\"I have been alone for a long time.\"": "«أنا لوحدي من وقت طويل.»",
+  "Ben Gunn told us that he knew the island.": "بن جان قالنا إنه عارف الجزيرة.",
+  "He showed us a cave in the rocks, and in the cave there was a small boat.": "ورّانا كهف في الصخور، وفي الكهف كان فيه مركب صغير.",
+  "\"This boat is mine,\" he said.": "«المركب ده بتاعي،» قال.",
+  "\"I made it myself.\"": "«أنا اللي عملته.»",
+  "Then we heard a shout from the ship.": "وبعدها سمعنا صرخة من السفينة.",
+  "The pirates were getting into the boats.": "القراصنة كانوا بيركبوا المراكب.",
+  "They were coming to the shore.": "كانوا جايين للشط.",
+  "The doctor looked at me.": "الدكتور بص لي.",
+  "\"Jim,\" he said, \"we cannot stay here.": "«جيم،» قال، «مش نفعنا نقعد هنا.",
+  "We must go back to the ship, or we must hide in the cave.": "لازم نرجع للسفينة، أو نستخبى في الكهف.",
+  "What do you think?\"": "إنت رأيك إيه؟»",
+  "\"The cave,\" I said.": "«الكهف،» قلت.",
+  "\"The pirates will look for us on the ship.": "«القراصنة هيدوروا علينا في السفينة.",
+  "They will not look for us in the rocks.\"": "مش هيدوروا علينا في الصخور.»",
+  "We carried food and water into the cave, and we waited.": "شيلنا أكل ومية للكهف واستنينا.",
+  "That night the pirates found the ship empty, and they were very angry.": "بالليل القراصنة لقوا السفينة فاضية، وغضبوا جدًا."
+ }
+}

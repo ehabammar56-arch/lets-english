@@ -1,0 +1,133 @@
+{
+ "title": "المية",
+ "titleEn": "The Water",
+ "lines": [
+  [
+   "The wall of stone was heavy, and the men could not move it. \"We will break it,\" said the professor. \"We have gunpowder.\"",
+   ""
+  ],
+  [
+   "Axel was afraid. \"The sea is above us,\" he said. \"If we break the wall, the water will come in.\" \"Then we will go quickly,\" said the professor.",
+   ""
+  ],
+  [
+   "They put the gunpowder under the wall and lit it. There was a great noise, and the rock opened. Then the sea came through the hole.",
+   ""
+  ],
+  [
+   "The water lifted the boat and carried it into the dark. Axel held the side of the boat, and the professor held the lamp, and they went faster and faster.",
+   ""
+  ],
+  [
+   "For a long time they were under the earth, and they could not see anything. Then the boat stopped, and everything was quiet.",
+   ""
+  ],
+  [
+   "Axel opened his eyes. They were in a small cave, and the boat was on the sand. \"Are we dead?\" he asked. \"No,\" said the professor. \"We are alive.\"",
+   ""
+  ],
+  [
+   "But there was no way out. They had no food and no water, and the lamp was almost finished. Axel lay down on the sand and closed his eyes.",
+   ""
+  ],
+  [
+   "Then Axel heard something. He sat up and put his ear to the wall. \"Uncle!\" he said. \"There is water behind this wall. Listen!\"",
+   ""
+  ],
+  [
+   "They broke the wall with a knife, and the water came out. It was hot, and it was good to drink. They filled their bottles and drank, and they were strong again.",
+   ""
+  ]
+ ],
+ "words": {
+  "gunpowder": "بارود",
+  "lifted": "رفع",
+  "side": "جنب",
+  "alive": "عايش",
+  "behind": "ورا",
+  "almost": "تقريبًا",
+  "finished": "خلص",
+  "ear": "ودان",
+  "bottle": "قزازة"
+ },
+ "quiz": [
+  {
+   "q": "Why was Axel afraid of breaking the wall?",
+   "o": [
+    "The sea was above them and the water could come in",
+    "The professor was hurt",
+    "They had no lamp",
+    "The wall was too cold"
+   ],
+   "a": 0,
+   "why": "قال إن البحر فوقهم ولو كسروا الحيطة المية هتدخل."
+  },
+  {
+   "q": "What happened after the gunpowder exploded?",
+   "o": [
+    "The rock opened and the sea came through",
+    "They went home",
+    "The lamp went out",
+    "The boat sank"
+   ],
+   "a": 0,
+   "why": "الصخر اتفتح والبحر دخل من الفتحة، والمية خدت المركب."
+  },
+  {
+   "q": "Why were they in danger in the small cave?",
+   "o": [
+    "They had no food or water and the lamp was almost finished",
+    "The giant man found them",
+    "The cave was cold",
+    "They could not find the boat"
+   ],
+   "a": 0,
+   "why": "ما كانش عندهم أكل ولا مية واللمبة كانت هتخلص."
+  },
+  {
+   "q": "How did they find water?",
+   "o": [
+    "Axel heard water behind the wall and they broke it",
+    "It rained",
+    "They found a river",
+    "The professor had a bottle"
+   ],
+   "a": 0,
+   "why": "أكسيل سمع مية ورا الحيطة، كسروها والمية السخنة طلعت."
+  }
+ ],
+ "tr": {
+  "The wall of stone was heavy, and the men could not move it.": "حيطة الحجر كانت تقيلة، والرجالة ما قدروش يحركوها.",
+  "\"We will break it,\" said the professor.": "«هنكسرها،» قال البروفيسور.",
+  "\"We have gunpowder.\"": "«عندنا بارود.»",
+  "Axel was afraid.": "أكسيل خاف.",
+  "\"The sea is above us,\" he said.": "«البحر فوقنا،» قال.",
+  "\"If we break the wall, the water will come in.\"": "«لو كسرنا الحيطة المية هتدخل.»",
+  "\"Then we will go quickly,\" said the professor.": "«يبقى نمشي بسرعة،» قال البروفيسور.",
+  "They put the gunpowder under the wall and lit it.": "حطوا البارود تحت الحيطة وولّعوه.",
+  "There was a great noise, and the rock opened.": "كان فيه صوت كبير، والصخر اتفتح.",
+  "Then the sea came through the hole.": "وبعدها البحر دخل من الفتحة.",
+  "The water lifted the boat and carried it into the dark.": "المية رفعت المركب وخدته في الضلمة.",
+  "Axel held the side of the boat, and the professor held the lamp, and they went faster and faster.": "أكسيل مسك جنب المركب، والبروفيسور مسك اللمبة، وكانوا بيروحوا أسرع وأسرع.",
+  "For a long time they were under the earth, and they could not see anything.": "وقت طويل كانوا تحت الأرض وما شافوش حاجة.",
+  "Then the boat stopped, and everything was quiet.": "وبعدها المركب وقف، وكل حاجة بقت هادية.",
+  "Axel opened his eyes.": "أكسيل فتح عينيه.",
+  "They were in a small cave, and the boat was on the sand.": "كانوا في كهف صغير، والمركب على الرملة.",
+  "\"No,\" said the professor.": "«لأ،» قال البروفيسور.",
+  "\"We are alive.\"": "«إحنا عايشين.»",
+  "But there was no way out.": "بس ما كانش فيه طريق للخروج.",
+  "They had no food and no water, and the lamp was almost finished.": "ما كانش عندهم أكل ولا مية، واللمبة كانت هتخلص.",
+  "Axel lay down on the sand and closed his eyes.": "أكسيل نام على الرملة وقفل عيونه.",
+  "Then Axel heard something.": "وبعدها أكسيل سمع حاجة.",
+  "He sat up and put his ear to the wall.": "قعد وحط ودانه على الحيطة.",
+  "\"There is water behind this wall.": "«فيه مية ورا الحيطة دي.",
+  "Listen!\"": "اسمع!»",
+  "They broke the wall with a knife, and the water came out.": "كسروا الحيطة بسكينة، والمية طلعت.",
+  "It was hot, and it was good to drink.": "كانت سخنة، وكانت حلوة للشرب.",
+  "They filled their bottles and drank, and they were strong again.": "ملوا القزايز وشربوا، وبقوا أقوياء تاني.",
+  "\"Are we dead?\"": "«إحنا متنا؟»",
+  "\"Uncle!\"": "«عمي!»",
+  "he said.": "قال.",
+  "he asked.": "سأل."
+ }
+}

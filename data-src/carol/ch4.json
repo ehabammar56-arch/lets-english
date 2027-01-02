@@ -1,0 +1,131 @@
+{
+ "titleAr": "روح الكريسماس الحاضر",
+ "titleEn": "The Second Spirit",
+ "paras": [
+  "The second spirit was a giant, and he was laughing when Scrooge came into the room. He wore a green coat, and his crown was made of holly and leaves. \"Come nearer,\" he said. \"Look at me and then look at the people of this city. Tonight they are all my friends.\"",
+  "He took Scrooge through the streets to a big house full of music. Fred, Scrooge's nephew, was there with his wife and their friends, and they were playing games. Fred's wife played a quiet tune on the piano, and everybody sang. The giant laughed again and told him not to be afraid.",
+  "The room was full of people, and every one of them was talking and laughing. Scrooge had never been to a party like this in his life, and he stood by the wall and watched them all.",
+  "Fred's wife sat down at the piano and played a quiet tune, and the room went silent. Then Fred's friends began to dance, and one of them played a game with a blindfold and could not catch anybody. Fred laughed more than all of them, and he said again that his uncle was a strange man, but that he would never stop asking him to dinner.",
+  "At the end of the evening Fred raised his glass. \"I drink to my uncle, and I wish him a merry Christmas,\" he said. \"He is not here, but I hope he is well.\" The others drank with him, and Scrooge, who was standing in the corner of the room where nobody could see him, wanted to say thank you. He could not, and he was sorry.",
+  "\"He is a funny old man, my uncle,\" said Fred, \"but I am sorry for him. He does not know how to be happy. I will ask him again next year, and the year after that.\" The room laughed, and Scrooge laughed too, and for a moment he forgot that nobody could see him.",
+  "Scrooge stood in the corner and watched Fred's friends dance. He had refused this invitation for many years, and he had never once wondered what he was missing. Now he saw it: a warm room, a fire, music and people who liked each other.",
+  "They stopped outside a miner's small hut on a cold hill, and inside a family sat around a little fire and sang a Christmas song. Then they were on a ship in the middle of the sea, where two sailors sat together and wished each other a merry Christmas. Then they stood beside a lighthouse on a rock, and the keeper and his wife and their children sang the same song, and the wind blew around them.",
+  "They went on through the night. They saw a miner's family singing by a small fire, and two sailors on a ship in the middle of the sea, and a lighthouse where the keeper wished his friends a merry Christmas. Everywhere people were poor, and everywhere they were kind.",
+  "Everywhere the spirit took him, the room was warm and the faces were kind. Scrooge began to understand that these people had very little money, but they had something he had never bought: they had each other, and they were glad to be together on this one day of the year.",
+  "Then the spirit grew older. His hair turned grey, and his face became tired. Two children came out from under his coat. They were thin and wild, and they looked at Scrooge with hard eyes.",
+  "Scrooge wanted to stay and watch, but the spirit moved on. The night was passing, and the spirit's hair was turning grey, and Scrooge knew that his time with this ghost was almost over.",
+  "\"This boy is Ignorance and this girl is Want,\" said the spirit. \"Beware of them both, but most of all beware of the boy, for on his face is written the word that means death.\"",
+  "Scrooge stepped back. \"Have they no place to go?\" he asked. \"Are there no prisons? Are there no workhouses?\" The spirit looked at him for a long time, and then he said the same words back to him: no prisons, no workhouses, and the bell struck twelve, and he was gone.",
+  "Scrooge looked at the boy and the girl and could not answer. He had said those words himself, many times, to men who came to his office asking for help. Now they came back to him from the mouth of the spirit, and he had nothing to say."
+ ],
+ "questions": [
+  {
+   "q": "Where did Fred and his friends spend Christmas evening?",
+   "o": [
+    "At Fred's house, playing games and singing",
+    "In a restaurant in the city",
+    "At Scrooge's office",
+    "On a ship"
+   ],
+   "a": 0,
+   "why": "كانوا في بيت فريد بيلعبوا ويغنوا: \"a big house full of music\"."
+  },
+  {
+   "q": "What did Fred say about his uncle?",
+   "o": [
+    "He is a funny old man but I am sorry for him",
+    "He is rich and happy",
+    "He will never change",
+    "He is the best man in London"
+   ],
+   "a": 0,
+   "why": "فريد قال إنه عجوز مضحك بس هو زعلان عليه."
+  },
+  {
+   "q": "Who were the two children under the spirit's coat?",
+   "o": [
+    "Ignorance and Want",
+    "Fan and Fred",
+    "Bob's children",
+    "Two sailors"
+   ],
+   "a": 0,
+   "why": "الطفلين كانوا الجهل والعوز: \"This boy is Ignorance and this girl is Want\"."
+  },
+  {
+   "q": "What did the spirit do with Scrooge's own words?",
+   "o": [
+    "He repeated them back to him",
+    "He wrote them down",
+    "He gave them to Fred",
+    "He burned them"
+   ],
+   "a": 0,
+   "why": "ردد كلام سكروج نفسه عليه: \"in Scrooge's own words\"."
+  }
+ ],
+ "words": {
+  "holly": "شجر الكريسماس",
+  "crown": "تاج",
+  "miner": "عامل منجم",
+  "lighthouse": "فنار",
+  "keeper": "الحارس",
+  "ignorance": "الجهل",
+  "want": "العوز",
+  "beware": "خد بالك",
+  "grey": "رمادي"
+ },
+ "tr": {
+  "The second spirit was a giant, and he was laughing when Scrooge came into the room.": "الروح التانية كانت عملاق، وكان بيضحك لما سكروج دخل الأوضة.",
+  "He wore a green coat, and his crown was made of holly and leaves.": "كان لابس بالطو أخضر، وتاجه معمول من شجر الكريسماس والورق.",
+  "\"Come nearer,\" he said.": "«اقرب شوية،» قال.",
+  "\"Look at me and then look at the people of this city.": "«بص عليّ وبعدين بص على ناس المدينة دي.",
+  "Tonight they are all my friends.\"": "الليلة دي كلهم أصحابي.»",
+  "He took Scrooge through the streets to a big house full of music.": "خد سكروج في الشوارع لبيت كبير مليان مزيكا.",
+  "Fred, Scrooge's nephew, was there with his wife and their friends, and they were playing games.": "فريد، ابن أخت سكروج، كان هناك مع مراته وأصحابهم، وكانوا بيلعبوا ألعاب.",
+  "Fred's wife played a quiet tune on the piano, and everybody sang.": "مرات فريد عزفت لحن هادي على البيانو، وكلهم غنوا.",
+  "Fred's wife sat down at the piano and played a quiet tune, and the room went silent.": "مرات فريد قعدت على البيانو وعزفت لحن هادي، والأوضة سكتت.",
+  "Then Fred's friends began to dance, and one of them played a game with a blindfold and could not catch anybody.": "بعدها أصحاب فريد بدأوا يرقصوا، وواحد منهم لعب لعبة وهو مغمض عنيه وما قدرش يمسك حد.",
+  "Fred laughed more than all of them, and he said again that his uncle was a strange man, but that he would never stop asking him to dinner.": "فريد ضحك أكتر منهم كلهم، وقال تاني إن عمه راجل غريب، بس عمره ما هيبطّل يعزمه على العشا.",
+  "At the end of the evening Fred raised his glass.": "في آخر الليلة فريد رفع كوبايته.",
+  "\"I drink to my uncle, and I wish him a merry Christmas,\" he said.": "«أنا بشرب لعمي، وبتمنى له كريسماس سعيد،» قال.",
+  "\"He is not here, but I hope he is well.\"": "«هو مش هنا، بس أتمنى يكون بخير.»",
+  "The others drank with him, and Scrooge, who was standing in the corner of the room where nobody could see him, wanted to say thank you.": "الباقيين شربوا معاه، وسكروج، اللي كان واقف في ركن الأوضة محدش شايفه، كان عايز يقول شكرًا.",
+  "He could not, and he was sorry.": "ما قدرش، وزعل.",
+  "\"He is a funny old man, my uncle,\" said Fred, \"but I am sorry for him.": "«عمي راجل عجوز مضحك،» قال فريد، «بس أنا زعلان عليه.",
+  "He does not know how to be happy.": "هو مش عارف يبقى مبسوط إزاي.",
+  "I will ask him again next year, and the year after that.\"": "هعزمه تاني السنة الجاية، والسنة اللي بعدها.»",
+  "The room laughed, and Scrooge laughed too, and for a moment he forgot that nobody could see him.": "الأوضة ضحكت، وسكروج ضحك كمان، ولحظة نسي إن محدش شايفه.",
+  "They stopped outside a miner's small hut on a cold hill, and inside a family sat around a little fire and sang a Christmas song.": "وقفوا بره كوخ صغير لعامل منجم على تلة باردة، وجوه عيلة قعدة حوالين نار صغيرة وبتغني أغنية كريسماس.",
+  "Then they were on a ship in the middle of the sea, where two sailors sat together and wished each other a merry Christmas.": "بعدها بقوا على سفينة في نص البحر، بحارين قاعدين مع بعض وبيتمنوا لبعض كريسماس سعيد.",
+  "Then they stood beside a lighthouse on a rock, and the keeper and his wife and their children sang the same song, and the wind blew around them.": "بعدها وقفوا جنب فنار على صخرة، والحارس ومراته وعياله غنوا نفس الأغنية، والهوا كان بيضرب حواليهم.",
+  "They went on through the night.": "كملوا في الليل.",
+  "They saw a miner's family singing by a small fire, and two sailors on a ship in the middle of the sea, and a lighthouse where the keeper wished his friends a merry Christmas.": "شافوا عيلة عامل منجم بتغني جنب نار صغيرة، وبحارين على سفينة في نص البحر، وفنار الحارس فيه بيتمنى لأصحابه كريسماس سعيد.",
+  "Everywhere people were poor, and everywhere they were kind.": "في كل مكان الناس كانت فقيرة، وفي كل مكان كانوا طيبين.",
+  "Everywhere the spirit took him, the room was warm and the faces were kind.": "في كل مكان خدته الروح، الأوضة كانت دافية والوشوش طيبة.",
+  "Scrooge began to understand that these people had very little money, but they had something he had never bought: they had each other, and they were glad to be together on this one day of the year.": "سكروج بدأ يفهم إن الناس دي معاها فلوس قليلة جدًا، بس عندها حاجة هو عمره ما اشتراها: عندهم بعض، وكانوا مبسوطين إنهم مع بعض في اليوم الواحد ده من السنة.",
+  "Then the spirit grew older.": "بعدها الروح كبرت.",
+  "His hair turned grey, and his face became tired.": "شعره بقى رمادي، ووشه بقى تعبان.",
+  "Two children came out from under his coat.": "طفلين طلعوا من تحت بالطوها.",
+  "They were thin and wild, and they looked at Scrooge with hard eyes.": "كانوا نحيفين ومتوحشين، وبصوا لسكروج بعينين قاسية.",
+  "Scrooge wanted to stay and watch, but the spirit moved on.": "سكروج كان عايز يفضل يتفرج، بس الروح كملت.",
+  "The night was passing, and the spirit's hair was turning grey, and Scrooge knew that his time with this ghost was almost over.": "الليل كان بيعدي، وشعر الروح بيبقى رمادي، وسكروج عرف إن وقته مع الشبح ده خلص تقريبًا.",
+  "\"This boy is Ignorance and this girl is Want,\" said the spirit.": "«الولد ده اسمه الجهل والبنت دي اسمها العوز،» قالت الروح.",
+  "\"Beware of them both, but most of all beware of the boy, for on his face is written the word that means death.\"": "«خد بالك من الاتنين، وأكتر من كده من الولد، لأن على وشه مكتوب الكلمة اللي معناها الموت.»",
+  "Scrooge stepped back.": "سكروج رجع لورا.",
+  "\"Have they no place to go?\"": "«ما عندهمش مكان يروحوه؟»",
+  "he asked.": "سأل.",
+  "\"Are there no prisons?": "«ما فيش سجون؟",
+  "Scrooge looked at the boy and the girl and could not answer.": "سكروج بص للولد والبنت وما قدرش يرد.",
+  "He had said those words himself, many times, to men who came to his office asking for help.": "هو قال الكلام ده بنفسه مرات كتير لرجالة جت مكتبه تطلب مساعدة.",
+  "Now they came back to him from the mouth of the spirit, and he had nothing to say.": "دلوقتي رجعوا له من بق الروح، وما كانش عنده حاجة يقولها.",
+  "The room was full of people, and every one of them was talking and laughing.": "الأوضة كانت مليانة ناس، وكل واحد فيهم بيتكلم ويضحك.",
+  "Scrooge had never been to a party like this in his life, and he stood by the wall and watched them all.": "سكروج عمره ما راح حفلة زي دي في حياته، ووقف جنب الحيطة بيتفرج عليهم كلهم.",
+  "Scrooge stood in the corner and watched Fred's friends dance.": "سكروج وقف في الركن بيتفرج على أصحاب فريد وهم بيرقصوا.",
+  "He had refused this invitation for many years, and he had never once wondered what he was missing.": "كان رفض العزومة دي سنين، وعمره ما فكر مرة إيه اللي بيخسره.",
+  "Now he saw it: a warm room, a fire, music and people who liked each other.": "دلوقتي شافه: أوضة دافية، ونار، ومزيكا، وناس بيحبوا بعض.",
+  "The giant laughed again and told him not to be afraid.": "العملاق ضحك تاني وقاله ما تخافش.",
+  "Are there no workhouses?\"": "مافيش دور فقرا؟»",
+  "The spirit looked at him for a long time, and then he said the same words back to him: no prisons, no workhouses, and the bell struck twelve, and he was gone.": "الروح بصت له وقت طويل، وبعدها ردّ عليه بنفس كلامه: لا حبوس ولا دور فقرا، والجرس دقّ اتناشر، واختفى."
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "title": "الرسالة",
+ "titleEn": "The Message",
+ "lines": [
+  [
+   "Axel was a young man who liked old books. One Sunday he found a dirty old book in his uncle's study. Inside the book there was a piece of paper with strange writing on it.",
+   ""
+  ],
+  [
+   "Axel's uncle was Professor Lidenbrock. He was a clever man, and he was always in a hurry. When he saw the paper, he shouted and jumped, and he did not sleep that night.",
+   ""
+  ],
+  [
+   "In the morning he called Axel. \"It is a message from an old Icelandic writer,\" he said. \"It tells how to go down into the earth. There is a way through a volcano.\"",
+   ""
+  ],
+  [
+   "Axel was afraid. \"Nobody can go down into the earth,\" he said. \"It is too hot, and we will die.\" \"Nonsense!\" said the professor. \"We will go to Iceland tomorrow.\"",
+   ""
+  ],
+  [
+   "They took a ship to Iceland, and then horses to the mountain. The mountain was called Snaefell, and there was a small hole in the rock at the top.",
+   ""
+  ],
+  [
+   "The hole went down into the dark. The professor lit a lamp and began to climb down. Axel followed him, and his hands were cold.",
+   ""
+  ],
+  [
+   "For a long time they went down. The walls were hot, and the air was heavy. Then Axel looked up and saw that the hole above them was only a small light.",
+   ""
+  ],
+  [
+   "\"Uncle,\" he said, \"we cannot go back now. We must go on.\" The professor smiled and said, \"Yes, Axel. Now we are inside the earth.\"",
+   ""
+  ]
+ ],
+ "words": {
+  "study": "أوضة المكتب",
+  "message": "رسالة",
+  "volcano": "بركان",
+  "nonsense": "كلام فاضي",
+  "lamp": "لمبة / فانوس",
+  "hole": "جحر",
+  "heavy": "تقيل",
+  "professor": "بروفيسور"
+ },
+ "quiz": [
+  {
+   "q": "What did Axel find in the old book?",
+   "o": [
+    "A piece of paper with strange writing",
+    "A map of Iceland",
+    "A gold coin",
+    "A letter from his father"
+   ],
+   "a": 0,
+   "why": "لقى ورقة مكتوب عليها كلام غريب جوه الكتاب القديم."
+  },
+  {
+   "q": "What did the message tell them?",
+   "o": [
+    "How to go down into the earth through a volcano",
+    "Where to find gold",
+    "How to build a ship",
+    "Where the professor's brother was"
+   ],
+   "a": 0,
+   "why": "الرسالة كانت بتقول إن فيه طريق ينزل جوه الأرض من خلال بركان."
+  },
+  {
+   "q": "Why was Axel afraid?",
+   "o": [
+    "He thought it was too hot and they would die",
+    "He could not swim",
+    "He had no money",
+    "He did not like horses"
+   ],
+   "a": 0,
+   "why": "قال إن الجو حر جدًا وهما هيموتوا."
+  },
+  {
+   "q": "What did they see when Axel looked up?",
+   "o": [
+    "The hole above them was only a small light",
+    "The sky was blue",
+    "A bird",
+    "The sea"
+   ],
+   "a": 0,
+   "why": "الجحر اللي فوقهم بقى نور صغير، يعني بقوا جوه الأرض."
+  }
+ ],
+ "tr": {
+  "Axel was a young man who liked old books.": "أكسيل كان شاب بيحب الكتب القديمة.",
+  "One Sunday he found a dirty old book in his uncle's study.": "يوم حد لقى كتاب قديم مغبر في أوضة عمه.",
+  "Inside the book there was a piece of paper with strange writing on it.": "جوه الكتاب كان فيه ورقة مكتوب عليها كلام غريب.",
+  "Axel's uncle was Professor Lidenbrock.": "عم أكسيل كان البروفيسور ليدنبروك.",
+  "He was a clever man, and he was always in a hurry.": "كان راجل ذكي، وكان على طول مستعجل.",
+  "When he saw the paper, he shouted and jumped, and he did not sleep that night.": "لما شاف الورقة صرخ ونط، وما نامش الليلة دي.",
+  "In the morning he called Axel.": "الصبح نادى أكسيل.",
+  "\"It is a message from an old Icelandic writer,\" he said.": "«دي رسالة من كاتب آيسلندي قديم،» قال.",
+  "\"It tells how to go down into the earth.": "«بتقول إزاي تنزل جوه الأرض.",
+  "There is a way through a volcano.\"": "فيه طريق من خلال بركان.»",
+  "Axel was afraid.": "أكسيل خاف.",
+  "\"Nobody can go down into the earth,\" he said.": "«محدش يقدر ينزل جوه الأرض،» قال.",
+  "\"It is too hot, and we will die.\"": "«الجو حر جدًا وهنموت.»",
+  "\"We will go to Iceland tomorrow.\"": "«هنروح آيسلندا بكرة.»",
+  "They took a ship to Iceland, and then horses to the mountain.": "ركبوا سفينة لآيسلندا، وبعدها خيول للجبل.",
+  "The mountain was called Snaefell, and there was a small hole in the rock at the top.": "الجبل اسمه سنيفيل، وكان فيه جحر صغير في الصخر عند القمة.",
+  "The hole went down into the dark.": "الجحر كان نازل في الضلمة.",
+  "The professor lit a lamp and began to climb down.": "البروفيسور ولّع لمبة وبدأ ينزل.",
+  "Axel followed him, and his hands were cold.": "أكسيل مشي وراه، وإيديه كانت باردة.",
+  "For a long time they went down.": "نزلوا وقت طويل.",
+  "The walls were hot, and the air was heavy.": "الحيطان كانت سخنة والهوا تقيل.",
+  "Then Axel looked up and saw that the hole above them was only a small light.": "وبعدها أكسيل بص لفوق وشاف إن الجحر اللي فوقهم بقى نور صغير.",
+  "\"Uncle,\" he said, \"we cannot go back now.": "«عمي،» قال، «مش نفعنا نرجع دلوقتي.",
+  "We must go on.\"": "لازم نكمل.»",
+  "The professor smiled and said, \"Yes, Axel.": "البروفيسور ابتسم وقال: «أيوه يا أكسيل.",
+  "Now we are inside the earth.\"": "دلوقتي إحنا جوه الأرض.»",
+  "\"Nonsense!\"": "«كلام فاضي!»",
+  "said the professor.": "قال البروفيسور."
+ }
+}

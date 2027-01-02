@@ -1,0 +1,194 @@
+{
+ "title": "حكايات الغرور",
+ "titleEn": "Stories About Pride",
+ "lines": [
+  [
+   "An Eagle, swooping down on powerful wings, seized a lamb in her talons and made off with it to her nest. A Jackdaw saw the deed, and his silly head was filled with the idea that he was big and strong enough to do as the Eagle had done. So with much rustling of feathers and a fierce air, he came down swiftly on the back of a large Ram. But when he tried to rise again he found that he could not get away, for his claws were tangled in the wool. And so far was he from carrying away the Ram, that the Ram hardly noticed he was there. The Shepherd saw the fluttering Jackdaw and at once guessed what had happened. Running up, he caught the bird and clipped its wings. That evening he gave the Jackdaw to his children. \"What a funny bird this is!\" they said laughing, \"what do you call it, father?\" \"That is a Jackdaw, my children. But if you should ask him, he would say he is an Eagle.\"",
+   "نسر خطف خروف صغير. غراب شاف نفسه قوي زي النسر فنزل على ضهر كبش كبير، واتعلقت رجليه في الصوف. الراعي مسكه وقصّ جناحاته واداه لأولاده."
+  ],
+  [
+   "A Boy was given permission to put his hand into a pitcher to get some filberts. But he took such a great fistful that he could not draw his hand out again. There he stood, unwilling to give up a single filbert and yet unable to get them all out at once. Vexed and disappointed he began to cry. \"My boy,\" said his mother, \"be satisfied with half the nuts you have taken and you will easily get your hand out. Then perhaps you may have some more filberts some other time.\"",
+   "ولد حط إيده في الجرة وخد قبضة كبيرة من البندق، فإيده اتزنقت ومقدرتش تخرج. أمه قالت له خد نصهم وهتخرج إيدك."
+  ],
+  [
+   "A Farmer was driving his wagon along a miry country road after a heavy rain. The horses could hardly drag the load through the deep mud, and at last came to a standstill when one of the wheels sank to the hub in a rut. The farmer climbed down from his seat and stood beside the wagon looking at it but without making the least effort to get it out of the rut. All he did was to curse his bad luck and call loudly on Hercules to come to his aid. Then, it is said, Hercules really did appear, saying: \"Put your shoulder to the wheel, man, and urge on your horses. Do you think you can move the wagon by simply looking at it and whining about it? Hercules will not help unless you make some effort to help yourself.\" And when the farmer put his shoulder to the wheel and urged on the horses, the wagon moved very readily, and soon the Farmer was riding along in great content and with a good lesson learned.",
+   "فلاح عربيته غرزت في الطين، فقعد يسب حظه وينادي على هرقل يساعده. هرقل قاله حط كتفك في العجلة وشُد الحصان، أنا مش هساعدك لو مش بتساعد نفسك."
+  ],
+  [
+   "A frisky young Kid had been left by the herdsman on the thatched roof of a sheep shelter to keep him out of harm's way. The Kid was browsing near the edge of the roof, when he spied a Wolf and began to jeer at him, making faces and abusing him to his heart's content. \"I hear you,\" said the Wolf, \"and I haven't the least grudge against you for what you say or do. When you are up there it is the roof that's talking, not you.\"",
+   "جدي صغير كان واقف على سطح سقيفة، فقعد يتريق على ذئب. الذئب قاله أنا سامعك، بس اللي بيتكلم دلوقتي هو السطح مش إنت."
+  ],
+  [
+   "A Gnat flew over the meadow with much buzzing for so small a creature and settled on the tip of one of the horns of a Bull. After he had rested a short time, he made ready to fly away. But before he left he begged the Bull's pardon for having used his horn for a resting place. \"You must be very glad to have me go now,\" he said. \"It's all the same to me,\" replied the Bull. \"I did not even know you were there.\"",
+   ""
+  ],
+  [
+   "Two Travellers, walking in the noonday sun, sought the shade of a widespreading tree to rest. As they lay looking up among the pleasant leaves, they saw that it was a Plane Tree. \"How useless is the Plane!\" said one of them. \"It bears no fruit whatever, and only serves to litter the ground with leaves.\" \"Ungrateful creatures!\" said a voice from the Plane Tree. \"You lie here in my cooling shade, and yet you say I am useless! Thus ungratefully, O Jupiter, do men receive their blessings!\"",
+   ""
+  ],
+  [
+   "A Wolf left his lair one evening in fine spirits and an excellent appetite. As he ran, the setting sun cast his shadow far out on the ground, and it looked as if the wolf were a hundred times bigger than he really was. \"Why,\" exclaimed the Wolf proudly, \"see how big I am! Fancy me running away from a puny Lion! I'll show him who is fit to be king, he or I.\" Just then an immense shadow blotted him out entirely, and the next instant a Lion struck him down with a single blow.",
+   "ذئب شاف خياله طويل على الأرض في الغروب فافتكر إنه بقى عملاق وقرر يتحدى الأسد، وفي نفس اللحظة ظل أكبر غطاه والأسد ضربه ضربة واحدة وقعته."
+  ]
+ ],
+ "words": {
+  "eagle": "نسر",
+  "claws": "مخالب",
+  "wool": "صوف",
+  "wagon": "عربية",
+  "gnat": "بعوضة",
+  "bull": "ثور",
+  "sting": "لسعة",
+  "horn": "قرن",
+  "horns": "قرون",
+  "buzzed": "طنّ",
+  "shadow": "خيال",
+  "branch": "فرع",
+  "branches": "فروع",
+  "plane": "دلب",
+  "leaves": "أوراق",
+  "trunk": "جذع",
+  "lair": "عرين",
+  "spirits": "مزاج",
+  "appetite": "شهية",
+  "setting": "غايب",
+  "proudly": "بفخر",
+  "puny": "ضعيف",
+  "fit": "يستاهل",
+  "immense": "ضخم",
+  "blotted": "غطّى",
+  "blow": "ضربة"
+ },
+ "quiz": [
+  {
+   "q": "What did the Shepherd do with the Jackdaw?",
+   "o": [
+    "He clipped its wings and gave it to his children",
+    "He set it free",
+    "He sold it",
+    "He cooked it"
+   ],
+   "a": 0,
+   "why": "قصّ جناحاته واداه لأولاده: He caught the bird and clipped its wings."
+  },
+  {
+   "q": "Why could the Boy not get his hand out?",
+   "o": [
+    "He took too many filberts",
+    "The pitcher was broken",
+    "His hand was too small",
+    "The nuts were wet"
+   ],
+   "a": 0,
+   "why": "خد قبضة كبيرة جداً: He took such a great fistful that he could not draw his hand out."
+  },
+  {
+   "q": "What did his mother tell him?",
+   "o": [
+    "Take half the nuts",
+    "Break the pitcher",
+    "Ask for help",
+    "Wait until morning"
+   ],
+   "a": 0,
+   "why": "تاخد نص الكمية وإيدك هتخرج: Be satisfied with half the nuts you have taken."
+  },
+  {
+   "q": "What did the Farmer do about his wagon?",
+   "o": [
+    "He called on Hercules instead of pushing",
+    "He pushed it alone",
+    "He left it there",
+    "He called his neighbours"
+   ],
+   "a": 0,
+   "why": "قعد يسب حظه وينادي هرقل من غير ما يحاول: He stood beside the wagon without making the least effort."
+  },
+  {
+   "q": "What did Hercules tell him?",
+   "o": [
+    "Push the wheel and urge the horses yourself",
+    "Wait for me",
+    "Buy a new wagon",
+    "Ask the gods"
+   ],
+   "a": 0,
+   "why": "حط كتفك في العجلة وشُد الحصان: Put your shoulder to the wheel and urge on your horses."
+  },
+  {
+   "q": "Where was the young Kid standing?",
+   "o": [
+    "On the roof of a sheep shelter",
+    "On a rock",
+    "In a field",
+    "Near a river"
+   ],
+   "a": 0,
+   "why": "على سطح سقيفة الغنم: The herdsman left him on the thatched roof of a sheep shelter."
+  },
+  {
+   "q": "What did the Wolf say?",
+   "o": [
+    "It is the roof talking, not you",
+    "I will climb up",
+    "You are very brave",
+    "Come down and fight"
+   ],
+   "a": 0,
+   "why": "قاله اللي بيتكلم هو السطح مش إنت: When you are up there it is the roof that's talking, not you."
+  }
+ ],
+ "tr": {
+  "An Eagle, swooping down on powerful wings, seized a lamb in her talons and made off with it to her nest.": "نسر انقض بجناحين قويين، خطف خروف صغير بمخالبه وطار بيه لعشه.",
+  "A Jackdaw saw the deed, and his silly head was filled with the idea that he was big and strong enough to do as the Eagle had done.": "غراب شاف اللي حصل، ودخل في دماغه الغبية إنه كبير وقوي كفاية يعمل زي النسر.",
+  "So with much rustling of feathers and a fierce air, he came down swiftly on the back of a large Ram.": "فبرفرفة كتير للريش وشكل شرس، نزل بسرعة على ضهر كبش كبير.",
+  "But when he tried to rise again he found that he could not get away, for his claws were tangled in the wool.": "بس لما حاول يطلع تاني لقى إنه مش قادر يهرب، لأن مخالبه اتلخبطت في الصوف.",
+  "And so far was he from carrying away the Ram, that the Ram hardly noticed he was there.": "وكان بعيد خالص عن إنه يشيل الكبش، لدرجة إن الكبش بالعافية حس إنه موجود.",
+  "The Shepherd saw the fluttering Jackdaw and at once guessed what had happened.": "الراعي شاف الغراب وهو بيرفرف وفهم على طول إيه اللي حصل.",
+  "Running up, he caught the bird and clipped its wings.": "جرى عليه ومسك الطير وقص جناحيه.",
+  "That evening he gave the Jackdaw to his children.": "في المسا ادى الغراب لعياله.",
+  "\"What a funny bird this is!\"": "«إيه الطير الغريب ده!»",
+  "they said laughing, \"what do you call it, father?\"": "قالوا وهم بيضحكوا، «إيه اسمه يا بابا؟»",
+  "\"That is a Jackdaw, my children.": "«ده غراب زاغ، يا ولادي.",
+  "But if you should ask him, he would say he is an Eagle.\"": "بس لو سألتوه هو، هيقول إنه نسر.»",
+  "A Boy was given permission to put his hand into a pitcher to get some filberts.": "ولد اتسمح له يدخل إيده في جرّة ياخد شوية بندق.",
+  "But he took such a great fistful that he could not draw his hand out again.": "بس خد قبضة كبيرة جدًا لدرجة إنه ما قدرش يطلع إيده تاني.",
+  "There he stood, unwilling to give up a single filbert and yet unable to get them all out at once.": "وقف مكانه، مش عايز يتنازل عن ولا حبة بندق واحدة، وفي نفس الوقت مش قادر يطلعهم كلهم مرة واحدة.",
+  "Vexed and disappointed he began to cry.": "اتضايق واتخنق وبدأ يعيط.",
+  "\"My boy,\" said his mother, \"be satisfied with half the nuts you have taken and you will easily get your hand out.": "«يا ابني،» قالت له أمه، «اقنع بنص البندق اللي خدته وهتلاقي إيدك بتطلع بسهولة.",
+  "Then perhaps you may have some more filberts some other time.\"": "وبعدين يمكن تاخد بندق أكتر في وقت تاني.»",
+  "A Farmer was driving his wagon along a miry country road after a heavy rain.": "فلاح كان بيسوق عربيته على طريق ريفي طيني بعد مطر غزير.",
+  "The horses could hardly drag the load through the deep mud, and at last came to a standstill when one of the wheels sank to the hub in a rut.": "الحصنة بالعافية كانت بتسحب الحمل في الطين الغزير، وفي الآخر وقفت خالص لما واحدة من العجل غطست في حفرة لحد نصها.",
+  "The farmer climbed down from his seat and stood beside the wagon looking at it but without making the least effort to get it out of the rut.": "الفلاح نزل من مكانه ووقف جنب العربية بيتفرج عليها من غير ما يعمل أي مجهود يطلعها من الحفرة.",
+  "All he did was to curse his bad luck and call loudly on Hercules to come to his aid.": "كل اللي عمله إنه سب حظه ونادى بصوت عالي على هرقل يجي يساعده.",
+  "Then, it is said, Hercules really did appear, saying: \"Put your shoulder to the wheel, man, and urge on your horses.": "وبعدها، زي ما بيقولوا، هرقل ظهر فعلًا وقال: «حط كتفك في العجلة يا راجل وزوّق حصنتك.",
+  "Do you think you can move the wagon by simply looking at it and whining about it?": "افتكر إنك تقدر تحرك العربية بمجرد إنك تبص عليها وتتذمر؟",
+  "Hercules will not help unless you make some effort to help yourself.\"": "هرقل مش هيساعد إلا لو إنت عملت مجهود تساعد نفسك.»",
+  "And when the farmer put his shoulder to the wheel and urged on the horses, the wagon moved very readily, and soon the Farmer was riding along in great content and with a good lesson learned.": "ولما الفلاح حط كتفه في العجلة وزوّق الحصنة، العربية اتحركت بسهولة، وقريب الفلاح كان ماشي مبسوط جدًا ومعاه درس اتعلمه كويس.",
+  "A frisky young Kid had been left by the herdsman on the thatched roof of a sheep shelter to keep him out of harm's way.": "الراعي ساب جدي صغير مرح على سطح سقيفة غنم عشان يبعده عن أي خطر.",
+  "The Kid was browsing near the edge of the roof, when he spied a Wolf and began to jeer at him, making faces and abusing him to his heart's content.": "الجدي كان بيرعى جنب حرف السطح، لما شاف ذئب وبدأ يتريق عليه ويعمل وشوش ويشتمه على مزاجه.",
+  "\"I hear you,\" said the Wolf, \"and I haven't the least grudge against you for what you say or do.": "«أنا سامعك،» قال الذئب، «ومش شايل منك أي غل على اللي بتقوله أو بتعمله.",
+  "When you are up there it is the roof that's talking, not you.\"": "وإنت فوق هناك، اللي بيتكلم هو السطح مش إنت.»",
+  "A Gnat flew over the meadow with much buzzing for so small a creature and settled on the tip of one of the horns of a Bull.": "بعوضة طارت فوق المرج بطنين كتير بالنسبة لكائن صغير كده، وقعدت على طرف واحد من قرون ثور.",
+  "After he had rested a short time, he made ready to fly away.": "بعد ما ارتاحت شوية، استعدت إنها تطير.",
+  "But before he left he begged the Bull's pardon for having used his horn for a resting place.": "بس قبل ما تمشي اعتذرت من الثور إنها استخدمت قرنه مكان راحة.",
+  "\"You must be very glad to have me go now,\" he said.": "«أكيد إنت مبسوط إني همشي دلوقتي،» قالت.",
+  "\"It's all the same to me,\" replied the Bull.": "«ده كله زي بعضه بالنسبة ليا،» رد الثور.",
+  "\"I did not even know you were there.\"": "«أنا أصلاً ما كنتش عارف إنك هنا.»",
+  "Two Travellers, walking in the noonday sun, sought the shade of a widespreading tree to rest.": "مسافرين كانوا ماشيين في شمس نص النهار، ودوروا على ظل شجرة كبيرة منتشرة يستريحوا فيه.",
+  "As they lay looking up among the pleasant leaves, they saw that it was a Plane Tree.": "وهم نايمين بيبصوا لفوق بين الورق الجميل، شافوا إنها شجرة دلب.",
+  "\"How useless is the Plane!\"": "«شجرة الدلب دي بلا فايدة!»",
+  "said one of them.": "قال واحد منهم.",
+  "\"It bears no fruit whatever, and only serves to litter the ground with leaves.\"": "«ما بتطلعش فاكهة خالص، وكل فايدتها إنها تبعزق ورق على الأرض.»",
+  "\"Ungrateful creatures!\"": "«يا كائنات ناكرة للجميل!»",
+  "said a voice from the Plane Tree.": "قال صوت من شجرة الدلب.",
+  "\"You lie here in my cooling shade, and yet you say I am useless!": "«إنتوا نايمين هنا في ظلي البارد، وبعدين تقولوا إني بلا فايدة!",
+  "Thus ungratefully, O Jupiter, do men receive their blessings!\"": "كده يا زيوس الناس بتستقبل نعمك بنكران الجميل!»",
+  "A Wolf left his lair one evening in fine spirits and an excellent appetite.": "ذئب خرج من عرينه مسا يوم وهو مبسوط ومزاجه حلو وشهيته مفتوحة.",
+  "As he ran, the setting sun cast his shadow far out on the ground, and it looked as if the wolf were a hundred times bigger than he really was.": "وهو بيجري، الشمس اللي بتغيب رمت خياله بعيد على الأرض، وشكله كان زي ذئب أكبر من حجمه بمية مرة.",
+  "\"Why,\" exclaimed the Wolf proudly, \"see how big I am!": "«ليه،» صرخ الذئب بفخر، «شوفوني أنا قد إيه كبير!",
+  "Fancy me running away from a puny Lion!": "تخيلوا إني أجري من أسد ضعيف!",
+  "I'll show him who is fit to be king, he or I.\"": "هَوريه مين يستاهل يبقى ملك، هو ولا أنا.»",
+  "Just then an immense shadow blotted him out entirely, and the next instant a Lion struck him down with a single blow.": "وفي اللحظة دي خيال ضخم غطاه كله، وفي الثانية اللي بعدها أسد ضربه ضربة واحدة ووقّعه."
+ }
+}

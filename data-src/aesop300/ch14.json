@@ -1,0 +1,96 @@
+{
+ "title": "حكايات الذكاء والغرور (14)",
+ "titleEn": "Stories of Cleverness and Pride (14)",
+ "lines": [
+  [
+   "My weapons will have to be ready for use then, or I shall suffer for it.\"",
+   "خنزير بري شاف تعلب وقاله إنه مستغنى عنه، فرد التعلب إنه خايف من الخنزير اللي بيهاجم من غير ما يحسب."
+  ],
+  [
+   "A sacred Image was being carried to the temple. It was mounted on an Ass adorned with garlands and gorgeous trappings, and a grand procession of priests and pages followed it through the streets. As the Ass walked along, the people bowed their heads reverently or fell on their knees, and the Ass thought the honor was being paid to himself. With his head full of this foolish idea, he became so puffed up with pride and vanity that he halted and started to bray loudly. But in the midst of his song, his driver guessed what the Ass had got into his head, and began to beat him unmercifully with a stick. \"Go along with you, you stupid Ass,\" he cried. \"The honor is not meant for you but for the image you are carrying.\"",
+   "حمار كان شايل تمثال مقدس والناس بتسجد له، فافتكر إن السجود له هو، لحد ما حد قاله: «الناس بتسجد للتمثال مش ليك»."
+  ]
+ ],
+ "words": {
+  "crow": "غراب",
+  "pitcher": "كوز",
+  "thirsty": "عطشان",
+  "pebbles": "حصى",
+  "rose": "طلعت",
+  "ass": "حمار",
+  "load": "حمل",
+  "salt": "ملح",
+  "dissolved": "داب",
+  "lighter": "أخف",
+  "sponge": "إسفنج",
+  "soaked": "اتبلّل",
+  "goats": "عنزتين",
+  "bridge": "جسر",
+  "narrow": "ضيق",
+  "determined": "مصمم",
+  "gnat": "بعوضة",
+  "lion": "أسد",
+  "web": "شبكة",
+  "boar": "خنزير بري",
+  "image": "تمثال",
+  "bowing": "بيسجد",
+  "worship": "عبادة",
+  "foolish": "أهبل"
+ },
+ "quiz": [
+  {
+   "q": "What did the Fox say to the Boar?",
+   "o": [
+    "That he saw no danger",
+    "That the Boar was foolish",
+    "That he wanted to fight",
+    "That the tusks were useless"
+   ],
+   "a": 0,
+   "why": "التعلب قاله إنه مش شايف أي خطر، وكان بيستفزه."
+  },
+  {
+   "q": "Where was the sacred Image being carried?",
+   "o": [
+    "To the temple",
+    "To the market",
+    "To the sea",
+    "To the king's house"
+   ],
+   "a": 0,
+   "why": "التمثال المقدس كان بيتنقل للمعبد في موكب كبير."
+  },
+  {
+   "q": "Why did the Ass think the people were bowing to him?",
+   "o": [
+    "He did not understand they were bowing to the image",
+    "He was wearing a crown",
+    "The driver told him so",
+    "He was the strongest animal"
+   ],
+   "a": 0,
+   "why": "الحمار افتكر إن الاحترام ليه هو، مش للتمثال اللي شايله."
+  },
+  {
+   "q": "What did the driver tell the Ass?",
+   "o": [
+    "That the honor was for the image, not for him",
+    "That he would be rewarded",
+    "That he should bray louder",
+    "That the people loved him"
+   ],
+   "a": 0,
+   "why": "قاله: الاحترام مش ليك، ده للتمثال اللي إنت شايله."
+  }
+ ],
+ "tr": {
+  "My weapons will have to be ready for use then, or I shall suffer for it.\"": "سلاحي لازم يكون جاهز وقتها، وإلا هتعذب بسببه.»",
+  "A sacred Image was being carried to the temple.": "تمثال مقدس كان بيتنقل للمعبد.",
+  "It was mounted on an Ass adorned with garlands and gorgeous trappings, and a grand procession of priests and pages followed it through the streets.": "كان محمول على حمار مزين بأكاليل وأغطية فخمة، وموكب كبير من الكهنة والخدام كان ماشي وراه في الشوارع.",
+  "As the Ass walked along, the people bowed their heads reverently or fell on their knees, and the Ass thought the honor was being paid to himself.": "وهو ماشي، الناس كانت تنحني باحترام أو تركع، والحمار افتكر إن الاحترام ده له هو.",
+  "With his head full of this foolish idea, he became so puffed up with pride and vanity that he halted and started to bray loudly.": "وراسه مليانة الفكرة الهبلة دي، انتفخ من الكبرياء والغرور لدرجة إنه وقف وبدأ ينهق بصوت عالي.",
+  "But in the midst of his song, his driver guessed what the Ass had got into his head, and began to beat him unmercifully with a stick.": "بس في نص أغنيته، سواقه خمّن إيه اللي دخل دماغ الحمار، وبدأ يضربه بعصاية بلا رحمة.",
+  "\"Go along with you, you stupid Ass,\" he cried.": "«امشي يا حمار أهبل،» صرخ.",
+  "\"The honor is not meant for you but for the image you are carrying.\"": "«الاحترام ده مش ليك، ده للتمثال اللي إنت شايله.»"
+ }
+}

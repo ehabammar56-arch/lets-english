@@ -1,0 +1,120 @@
+{
+ "title": "روح الكريسماس الحاضر (11)",
+ "titleEn": "The Second Spirit (11)",
+ "lines": [
+  [
+   "\"This boy is Ignorance and this girl is Want,\" said the spirit. \"Beware of them both, but most of all beware of the boy, for on his face is written the word that means death.\" Scrooge stepped back.",
+   ""
+  ],
+  [
+   "\"Have they no place to go?\" he asked. \"Are there no prisons?",
+   ""
+  ],
+  [
+   "Are there no workhouses?\" The spirit looked at him for a long time, and then he said the same words back to him: no prisons, no workhouses, and the bell struck twelve, and he was gone. Scrooge looked at the boy and the girl and could not answer.",
+   ""
+  ],
+  [
+   "He had said those words himself, many times, to men who came to his office asking for help. Now they came back to him from the mouth of the spirit, and he had nothing to say. The third spirit came slowly and silently.",
+   ""
+  ],
+  [
+   "It was tall and dressed in black, and Scrooge could see nothing under its hood but a hand. The room was cold, and the light of the other spirits was gone. Scrooge was shaking, but he followed it.",
+   ""
+  ],
+  [
+   "The spirit led him on without a word, and the city seemed to be waiting for something. The streets were empty, and the windows were dark, and the only sound was the wind. Scrooge had heard of this spirit before, and he was more afraid of it than of the others.",
+   ""
+  ],
+  [
+   "It moved like a shadow, and its silence was worse than any voice. The streets were full of people who could not see them, and every one of them was busy with his own life. The spirit did not speak.",
+   ""
+  ],
+  [
+   "It only pointed with its hand, and Scrooge understood that he must look where it pointed. They were in the city, and the city was quiet.",
+   ""
+  ]
+ ],
+ "words": {
+  "holly": "شجر الكريسماس",
+  "crown": "تاج",
+  "miner": "عامل منجم",
+  "lighthouse": "فنار",
+  "keeper": "الحارس",
+  "ignorance": "الجهل",
+  "want": "العوز",
+  "beware": "خد بالك",
+  "grey": "رمادي"
+ },
+ "quiz": [
+  {
+   "q": "What were the names of the two children?",
+   "o": [
+    "Ignorance and Want",
+    "Hope and Fear",
+    "Fred and Fan",
+    "Past and Future"
+   ],
+   "a": 0,
+   "why": "قالت الروح: This boy is Ignorance and this girl is Want."
+  },
+  {
+   "q": "What did Scrooge ask about the children?",
+   "o": [
+    "Whether they had no place to go",
+    "Whether they were hungry for cake",
+    "Who their parents were",
+    "Why they were laughing"
+   ],
+   "a": 0,
+   "why": "سأل: Have they no place to go? ورجع قال كلامه القديم عن السجون ودور الفقرا."
+  },
+  {
+   "q": "How did the spirit answer Scrooge's question?",
+   "o": [
+    "It repeated his own words back to him",
+    "It told him to be quiet",
+    "It said they were fine",
+    "It laughed at him"
+   ],
+   "a": 0,
+   "why": "الروح ردّت عليه بنفس كلامه: no prisons, no workhouses."
+  },
+  {
+   "q": "What did the third spirit look like?",
+   "o": [
+    "A silent figure dressed in black, like death",
+    "A laughing giant",
+    "A bright child",
+    "An old friend"
+   ],
+   "a": 0,
+   "why": "الروح التالتة كانت شخص صامت لابس أسود شبه الموت، وبتشاور بإيدها بس."
+  }
+ ],
+ "tr": {
+  "\"This boy is Ignorance and this girl is Want,\" said the spirit.": "«الولد ده اسمه الجهل والبنت دي اسمها العوز،» قالت الروح.",
+  "\"Beware of them both, but most of all beware of the boy, for on his face is written the word that means death.\"": "«خد بالك من الاتنين، وأكتر من كده من الولد، لأن على وشه مكتوب الكلمة اللي معناها الموت.»",
+  "Scrooge stepped back.": "سكروج رجع لورا.",
+  "\"Have they no place to go?\"": "«ما عندهمش مكان يروحوه؟»",
+  "he asked.": "سأل.",
+  "\"Are there no prisons?": "«ما فيش سجون؟",
+  "Are there no workhouses?\"": "مافيش دور فقرا؟»",
+  "The spirit looked at him for a long time, and then he said the same words back to him: no prisons, no workhouses, and the bell struck twelve, and he was gone.": "الروح بصت له وقت طويل، وبعدها ردّ عليه بنفس كلامه: لا حبوس ولا دور فقرا، والجرس دقّ اتناشر، واختفى.",
+  "Scrooge looked at the boy and the girl and could not answer.": "سكروج بص للولد والبنت وما قدرش يرد.",
+  "He had said those words himself, many times, to men who came to his office asking for help.": "هو قال الكلام ده بنفسه مرات كتير لرجالة جت مكتبه تطلب مساعدة.",
+  "Now they came back to him from the mouth of the spirit, and he had nothing to say.": "دلوقتي رجعوا له من بق الروح، وما كانش عنده حاجة يقولها.",
+  "The third spirit came slowly and silently.": "الروح التالتة جت ببطء وفي صمت.",
+  "It was tall and dressed in black, and Scrooge could see nothing under its hood but a hand.": "كانت طويلة ولابسة أسود، وسكروج ما كانش شايف تحت قلنسوتها غير إيد.",
+  "The room was cold, and the light of the other spirits was gone.": "الأوضة كانت باردة، ونور الأرواح التانية مشي.",
+  "Scrooge was shaking, but he followed it.": "سكروج كان بيرتجف، بس مشي وراها.",
+  "The spirit led him on without a word, and the city seemed to be waiting for something.": "الروح خدته معاها من غير كلمة، والمدينة شكلها كانت مستنية حاجة.",
+  "The streets were empty, and the windows were dark, and the only sound was the wind.": "الشوارع كانت فاضية، والشبابيك مظلمة، والصوت الوحيد كان الهوا.",
+  "Scrooge had heard of this spirit before, and he was more afraid of it than of the others.": "سكروج كان سمع عن الروح دي قبل كده، وكان خايف منها أكتر من التانيين.",
+  "It moved like a shadow, and its silence was worse than any voice.": "كانت بتتحرك زي ظل، وسكوتها كان أصعب من أي كلام.",
+  "The streets were full of people who could not see them, and every one of them was busy with his own life.": "الشوارع كانت مليانة ناس ما بيشوفوهمش، وكل واحد كان مشغول بحياته.",
+  "The spirit did not speak.": "الروح ما اتكلمتش.",
+  "It only pointed with its hand, and Scrooge understood that he must look where it pointed.": "كانت بس بتشاور بإيدها، وسكروج فهم إنه لازم يبص على اللي بتشاور عليه.",
+  "They were in the city, and the city was quiet.": "كانوا في المدينة، والمدينة كانت ساكتة."
+ }
+}

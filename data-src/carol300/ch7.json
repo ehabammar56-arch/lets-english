@@ -1,0 +1,116 @@
+{
+ "title": "كريسماس بوب كراتشيت (7)",
+ "titleEn": "Bob Cratchit's Christmas (7)",
+ "lines": [
+  [
+   "Inside, a family sat around a little fire and sang a Christmas song. Then the spirit moved again, and they were on a ship in the middle of the sea, where two sailors sat together and wished each other a merry Christmas. The house was small, and the table was small, but there was a fire in the kitchen and a good smell everywhere.",
+   ""
+  ],
+  [
+   "Mrs Cratchit had put on her best dress, and the two youngest children were shouting about the pudding. When Bob came in, everybody ran to him at once. The pudding was small, but it was the best pudding they had ever made, and the children clapped when it came to the table.",
+   ""
+  ],
+  [
+   "They stopped in front of a small house in a narrow street. It was Bob Cratchit's house, and inside there was a lot of noise. Mrs Cratchit was laying the table, and the children were running around her.",
+   ""
+  ],
+  [
+   "The pudding was on the fire, and the whole house smelled of dinner. Bob came in with Tiny Tim on his shoulder. Tim was a small, thin boy with a wooden leg, and he smiled all the time.",
+   ""
+  ],
+  [
+   "He sat near his father and told him a story about a church they had passed. Bob listened and held the little hand in his. \"You have been to church then, my dear,\" said Bob.",
+   ""
+  ],
+  [
+   "\"What did the priest say?\" Tim said that the priest spoke about a man who made lame beggars walk and blind men see. Then he was quiet for a moment.",
+   ""
+  ],
+  [
+   "\"I hope people saw me in church today,\" he said. \"I want them to remember that it is Christmas.\" When dinner was over, Bob looked round the table at his wife and his children and said that he was the happiest man in London.",
+   ""
+  ]
+ ],
+ "words": {
+  "giant": "عملاق",
+  "holly": "شجر الكريسماس",
+  "crown": "تاج",
+  "pudding": "بودينج",
+  "lame": "أعرج",
+  "beggars": "شحاته",
+  "priest": "قس",
+  "wooden": "خشبي",
+  "thin": "نحيف",
+  "narrow": "ضيق",
+  "bless": "يبارك"
+ },
+ "quiz": [
+  {
+   "q": "Who did the spirit show Scrooge singing a Christmas song around a little fire?",
+   "o": [
+    "A family in a small house",
+    "A group of soldiers",
+    "The gentlemen from the office",
+    "Fred and his wife"
+   ],
+   "a": 0,
+   "why": "شاف عيلة قاعدين حوالين نار صغيرة وبيغنوا: a family sat around a little fire."
+  },
+  {
+   "q": "Where were the two sailors when the spirit moved again?",
+   "o": [
+    "On a ship in the middle of the sea",
+    "In a church",
+    "On a train",
+    "In Scrooge's office"
+   ],
+   "a": 0,
+   "why": "الروح نقلتهم لسفينة في وسط البحر، وفيه بحارين بيتمنوا لبعض كريسماس سعيد."
+  },
+  {
+   "q": "What did Bob Cratchit say after dinner?",
+   "o": [
+    "That he was the happiest man in London",
+    "That he wanted a new job",
+    "That he was too tired to eat",
+    "That Scrooge was a good man"
+   ],
+   "a": 0,
+   "why": "بوب قال إنه أسعد راجل في لندن: he was the happiest man in London."
+  },
+  {
+   "q": "How did the family treat Tiny Tim at dinner?",
+   "o": [
+    "They loved him and he sat close to his father",
+    "They sent him to bed early",
+    "They forgot about him",
+    "They told him to be quiet"
+   ],
+   "a": 0,
+   "why": "تيم الصغير كان قاعد جنب أبوه والعيلة كلها بتحبه."
+  }
+ ],
+ "tr": {
+  "Inside, a family sat around a little fire and sang a Christmas song.": "جوه، عيلة كانت قعدة حوالين نار صغيرة وبتغني أغنية كريسماس.",
+  "Then the spirit moved again, and they were on a ship in the middle of the sea, where two sailors sat together and wished each other a merry Christmas.": "بعدها الروح اتحركت تاني، وبقوا على سفينة في نص البحر، بحارين قاعدين مع بعض وبيتمنوا لبعض كريسماس سعيد.",
+  "The house was small, and the table was small, but there was a fire in the kitchen and a good smell everywhere.": "البيت كان صغير، والطربيزة صغيرة، بس كان فيه نار في المطبخ وريحة حلوة في كل حتة.",
+  "Mrs Cratchit had put on her best dress, and the two youngest children were shouting about the pudding.": "مدام كراتشيت لبست أحلى فستان عندها، وأصغر طفلين كانوا بيزعقوا على البودينج.",
+  "When Bob came in, everybody ran to him at once.": "لما بوب دخل، كله جري عليه مرة واحدة.",
+  "The pudding was small, but it was the best pudding they had ever made, and the children clapped when it came to the table.": "البودينج كان صغير، بس كان أحلى بودينج عملوه في حياتهم، والعيال سقفوا لما جه على الطربيزة.",
+  "They stopped in front of a small house in a narrow street.": "وقفوا قدام بيت صغير في شارع ضيق.",
+  "It was Bob Cratchit's house, and inside there was a lot of noise.": "كان بيت بوب كراتشيت، وجوه كان فيه دوشة كبيرة.",
+  "Mrs Cratchit was laying the table, and the children were running around her.": "مدام كراتشيت كانت بتحط السفرة، والعيال بيجروا حواليها.",
+  "The pudding was on the fire, and the whole house smelled of dinner.": "البودينج كان على النار، والبيت كله ريحته عشاء.",
+  "Bob came in with Tiny Tim on his shoulder.": "بوب دخل وتيم الصغير على كتفه.",
+  "Tim was a small, thin boy with a wooden leg, and he smiled all the time.": "تيم كان ولد صغير ونحيف برجل خشب، وكان بيبتسم طول الوقت.",
+  "He sat near his father and told him a story about a church they had passed.": "قعد جنب أبوه وحكاله حكاية عن كنيسة عدّوا عليها.",
+  "Bob listened and held the little hand in his.": "بوب سمع ومسك الإيد الصغيرة في إيده.",
+  "\"You have been to church then, my dear,\" said Bob.": "«يعني رحت الكنيسة يا حبيبي،» قال بوب.",
+  "\"What did the priest say?\"": "«القس قال إيه؟»",
+  "Tim said that the priest spoke about a man who made lame beggars walk and blind men see.": "تيم قال إن القس اتكلم عن راجل خلّى الشحاته العرج يمشوا والعميان يشوفوا.",
+  "Then he was quiet for a moment.": "بعدها سكت لحظة.",
+  "\"I hope people saw me in church today,\" he said.": "«ياريت الناس شافوني في الكنيسة النهاردة،» قال.",
+  "\"I want them to remember that it is Christmas.\"": "«عايزهم يفتكروا إن النهاردة كريسماس.»",
+  "When dinner was over, Bob looked round the table at his wife and his children and said that he was the happiest man in London.": "لما العشا خلص، بوب بص حوالين الطربيزة على مراته وعياله وقال إنه أسعد راجل في لندن."
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "title": "تلات رجالة من جوثام (1)",
+ "titleEn": "Three Men of Gotham (1)",
+ "lines": [
+  [
+   "There is a town in England called Gotham, and many merry stories are told of the queer people who used to live there. One day two men of Gotham met on a bridge. Hodge was coming from the market, and Peter was going to the market.",
+   ""
+  ],
+  [
+   "\"Where are you going?\" said Hodge. \"I am going to the market to buy sheep,\" said Peter.",
+   ""
+  ],
+  [
+   "\"Buy sheep?\" asked Hodge. \"And which way will you bring them home?\"",
+   ""
+  ],
+  [
+   "\"I shall bring them over this bridge,\" said Peter. \"No, you shall not,\" said Hodge. \"Yes, but I will,\" said Peter.",
+   ""
+  ],
+  [
+   "\"You shall not,\" said Hodge. \"I will,\" said Peter. Then they beat with their sticks on the ground as though there had been a hundred sheep between them.",
+   ""
+  ],
+  [
+   "\"Take care!\" shouted Peter. \"Look out that my sheep don't jump on the bridge.\"",
+   ""
+  ],
+  [
+   "\"I care not where they jump,\" said Hodge; \"but they shall not go over it.\" \"But they shall,\" said Peter. \"Have a care,\" said Hodge; \"for if you say too much, I will put my fingers in your mouth.\"",
+   ""
+  ],
+  [
+   "\"Will you?\" said Peter. Just then another man of Gotham came from the market with a sack of meal on his horse.",
+   ""
+  ],
+  [
+   "He heard his neighbors quarreling about sheep; but he could see no sheep between them, and so he stopped and spoke to them. \"Ah, you foolish fellows!\" he cried.",
+   ""
+  ],
+  [
+   "\"It is strange that you will never learn wisdom. Come here, Peter, and help me lay my sack on my shoulder.\" Peter did so, and the man carried his meal to the side of the bridge.",
+   ""
+  ],
+  [
+   "\"Now look at me,\" he said, \"and learn a lesson.\" And he opened the mouth of the sack, and poured all the meal into the river.",
+   ""
+  ]
+ ],
+ "words": {
+  "bridge": "كوبري",
+  "market": "سوق",
+  "sheep": "غنم",
+  "quarrel": "يتخانق",
+  "foolish": "أهبل",
+  "wisdom": "حكمة",
+  "sack": "شوال",
+  "meal": "دقيق",
+  "poured": "كبّ",
+  "neighbor": "جار",
+  "sense": "عقل"
+ },
+ "quiz": [
+  {
+   "q": "What were Hodge and Peter arguing about?",
+   "o": [
+    "Whether Peter's sheep could cross the bridge",
+    "The price of sheep",
+    "Which road to take home",
+    "Who owned the bridge"
+   ],
+   "a": 0,
+   "why": "اتخانقوا على غنم بيتر هيعدّي الكوبري ولا لأ."
+  },
+  {
+   "q": "What was strange about their argument?",
+   "o": [
+    "There were no sheep between them at all",
+    "They were shouting in the market",
+    "They had no sticks",
+    "Peter had no money"
+   ],
+   "a": 0,
+   "why": "كانوا بيخبطوا على الأرض كأن فيه مية خروف، ومفيش ولا خروف واحد."
+  },
+  {
+   "q": "What did the third man bring from the market?",
+   "o": [
+    "A sack of meal on his horse",
+    "A hundred sheep",
+    "A stick",
+    "A bag of money"
+   ],
+   "a": 0,
+   "why": "جه بشوال دقيق على حصانه."
+  },
+  {
+   "q": "Why did he pour the meal into the river?",
+   "o": [
+    "To show them they were quarrelling about nothing",
+    "To feed the fish",
+    "Because the sack was empty",
+    "Because it was spoiled"
+   ],
+   "a": 0,
+   "why": "كبّ الدقيق عشان يوريهم إن الخناق على الفاضي زي الشوال الفاضي."
+  }
+ ],
+ "tr": {
+  "There is a town in England called Gotham, and many merry stories are told of the queer people who used to live there.": "فيه بلد في إنجلترا اسمها جوثام، وبيتحكى عنها حكايات مضحكة كتير عن الناس الغريبة اللي كانوا عايشين فيها.",
+  "One day two men of Gotham met on a bridge.": "يوم من الأيام اتقابل راجلين من جوثام على كوبري.",
+  "Hodge was coming from the market, and Peter was going to the market.": "هودج كان راجع من السوق، وبيتر كان رايح السوق.",
+  "\"Where are you going?\"": "«رايح فين؟»",
+  "said Hodge.": "قال هودج.",
+  "\"I am going to the market to buy sheep,\" said Peter.": "«أنا رايح السوق أشتري غنم،» قال بيتر.",
+  "\"Buy sheep?\"": "«تشتري غنم؟»",
+  "asked Hodge.": "سأل هودج.",
+  "\"And which way will you bring them home?\"": "«وهتجيبهم البيت من أنهي طريق؟»",
+  "\"I shall bring them over this bridge,\" said Peter.": "«هجيبهم من على الكوبري ده،» قال بيتر.",
+  "\"No, you shall not,\" said Hodge.": "«لأ مش هتعدّيهم،» قال هودج.",
+  "\"Yes, but I will,\" said Peter.": "«لأ هعدّيهم،» قال بيتر.",
+  "\"You shall not,\" said Hodge.": "«مش هتعدّيهم،» قال هودج.",
+  "\"I will,\" said Peter.": "«هعدّيهم،» قال بيتر.",
+  "Then they beat with their sticks on the ground as though there had been a hundred sheep between them.": "فبقوا يخبطوا بعصايتهم على الأرض كأن فيه مية خروف بينهم.",
+  "\"Take care!\"": "«خد بالك!»",
+  "shouted Peter.": "صرخ بيتر.",
+  "\"Look out that my sheep don't jump on the bridge.\"": "«خلي بالك غنمي ما تنطش على الكوبري.»",
+  "\"I care not where they jump,\" said Hodge; \"but they shall not go over it.\"": "«أنا مش فارق معايا ينطوا فين،» قال هودج، «بس مش هيعدّوا عليه.»",
+  "\"But they shall,\" said Peter.": "«لأ هيعدّوا،» قال بيتر.",
+  "\"Have a care,\" said Hodge; \"for if you say too much, I will put my fingers in your mouth.\"": "«خد بالك،» قال هودج، «لأنك لو كترت الكلام هحط صوابعي في بقك.»",
+  "\"Will you?\"": "«هتعمل كده؟»",
+  "said Peter.": "قال بيتر.",
+  "Just then another man of Gotham came from the market with a sack of meal on his horse.": "وفي اللحظة دي جه راجل تالت من جوثام من السوق، وحاطط شوال دقيق على حصانه.",
+  "He heard his neighbors quarreling about sheep; but he could see no sheep between them, and so he stopped and spoke to them.": "سمع جيرانه بيتخانقوا على غنم، بس ما كانش شايف أي غنم بينهم، فوقف وكلمهم.",
+  "\"Ah, you foolish fellows!\"": "«يا هبل!»",
+  "he cried.": "صرخ.",
+  "\"It is strange that you will never learn wisdom.": "«غريبة إنكم عمركم ما هتتعلموا حكمة.",
+  "Come here, Peter, and help me lay my sack on my shoulder.\"": "تعالى يا بيتر ساعدني أحط الشوال على كتفي.»",
+  "Peter did so, and the man carried his meal to the side of the bridge.": "بيتر عمل كده، والراجل شال الدقيق على جنب الكوبري.",
+  "\"Now look at me,\" he said, \"and learn a lesson.\"": "«بصوا عليّا دلوقتي،» قال، «وخدوا درس.»",
+  "And he opened the mouth of the sack, and poured all the meal into the river.": "وفتح بق الشوال وكبّ كل الدقيق في النهر."
+ }
+}

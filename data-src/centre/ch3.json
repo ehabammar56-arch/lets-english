@@ -1,0 +1,129 @@
+{
+ "title": "عالم تحت الأرض",
+ "titleEn": "A World Below",
+ "lines": [
+  [
+   "They walked across the dead land for hours. Then Axel saw a field of bones, and in the bones there was a human skull. \"Somebody was here before us,\" he said.",
+   ""
+  ],
+  [
+   "The professor was very excited. \"Perhaps this is the way,\" he said. \"Look at the ground. The bones are all in one line, like a road.\"",
+   ""
+  ],
+  [
+   "They followed the bones. Then they came to a great forest, and in the forest there were giant mushrooms as tall as houses.",
+   ""
+  ],
+  [
+   "At the edge of the forest they stopped. A huge man was walking slowly across the plain. He was taller than a tree, and he was driving a herd of great beasts.",
+   ""
+  ],
+  [
+   "The beasts were like elephants, but they had long hair and big tusks. The giant man held a stick as big as a ship's mast.",
+   ""
+  ],
+  [
+   "\"Do not move,\" said the professor. They stood behind a rock and watched. The giant man walked past them, and the ground shook under his feet.",
+   ""
+  ],
+  [
+   "When he was far away, Axel began to breathe again. \"What is this place?\" he asked. \"It is a world inside our world,\" said the professor. \"It has been here for thousands of years.\"",
+   ""
+  ],
+  [
+   "They walked on, and at last they found a cave. Inside the cave there was a small wall of stone, and on the wall there was a mark.",
+   ""
+  ],
+  [
+   "The mark was a name. It was the name of Arne Saknussemm, the old Icelandic writer. \"He was here!\" said the professor. \"We are on the right way!\"",
+   ""
+  ]
+ ],
+ "words": {
+  "skull": "جمجمة",
+  "perhaps": "يمكن",
+  "plain": "سهل",
+  "herd": "قطيع",
+  "tusks": "أنياب",
+  "mast": "صاري",
+  "breathe": "يتنفس",
+  "mark": "علامة"
+ },
+ "quiz": [
+  {
+   "q": "What did Axel see in the field of bones?",
+   "o": [
+    "A human skull",
+    "A gold coin",
+    "A boat",
+    "A lamp"
+   ],
+   "a": 0,
+   "why": "كان فيه جمجمة إنسان وسط العضم، يعني حد كان هنا قبلهم."
+  },
+  {
+   "q": "What did the huge man look like?",
+   "o": [
+    "He was taller than a tree and drove a herd of great beasts",
+    "He was small and old",
+    "He was a soldier",
+    "He was a fisherman"
+   ],
+   "a": 0,
+   "why": "كان أطول من شجرة وبيسوق قطيع وحش كبير."
+  },
+  {
+   "q": "What were the beasts like?",
+   "o": [
+    "Elephants with long hair and big tusks",
+    "Horses",
+    "Lions",
+    "Birds"
+   ],
+   "a": 0,
+   "why": "كانوا شبه الفيلة بس بشعر طويل وأنياب كبيرة."
+  },
+  {
+   "q": "What did they find on the wall in the cave?",
+   "o": [
+    "The name of Arne Saknussemm",
+    "A map",
+    "A message from Axel's uncle",
+    "A picture of a volcano"
+   ],
+   "a": 0,
+   "why": "كان مكتوب اسم أرني ساكنوسم، الكاتب الآيسلندي القديم."
+  }
+ ],
+ "tr": {
+  "They walked across the dead land for hours.": "مشوا في الأرض الميتة ساعات.",
+  "Then Axel saw a field of bones, and in the bones there was a human skull.": "وبعدها أكسيل شاف أرض عضم، وفي العضم كان فيه جمجمة إنسان.",
+  "\"Somebody was here before us,\" he said.": "«حد كان هنا قبلنا،» قال.",
+  "The professor was very excited.": "البروفيسور كان متحمس جدًا.",
+  "\"Perhaps this is the way,\" he said.": "«يمكن ده الطريق،» قال.",
+  "\"Look at the ground.": "«بص على الأرض.",
+  "The bones are all in one line, like a road.\"": "العضم كله في خط واحد زي طريق.»",
+  "They followed the bones.": "مشوا ورا العضم.",
+  "Then they came to a great forest, and in the forest there were giant mushrooms as tall as houses.": "وبعدها وصلوا لغابة كبيرة، وفيها مشروم عملاق بطول البيوت.",
+  "At the edge of the forest they stopped.": "عند حافة الغابة وقفوا.",
+  "A huge man was walking slowly across the plain.": "راجل ضخم كان بيمشي ببطء في السهل.",
+  "He was taller than a tree, and he was driving a herd of great beasts.": "كان أطول من شجرة، وكان بيسوق قطيع وحوش كبيرة.",
+  "The beasts were like elephants, but they had long hair and big tusks.": "الوحوش كانت شبه الفيلة، بس بشعر طويل وأنياب كبيرة.",
+  "The giant man held a stick as big as a ship's mast.": "الراجل العملاق كان شايل عصاية قد صاري السفينة.",
+  "\"Do not move,\" said the professor.": "«ماتتحركوش،» قال البروفيسور.",
+  "They stood behind a rock and watched.": "وقفوا ورا صخرة واتفرجوا.",
+  "The giant man walked past them, and the ground shook under his feet.": "الراجل العملاق عدّى جنبهم، والأرض كانت بترتجف تحت رجليه.",
+  "When he was far away, Axel began to breathe again.": "لما بعد، أكسيل بدأ يتنفس تاني.",
+  "\"It is a world inside our world,\" said the professor.": "«ده عالم جوه عالمنا،» قال البروفيسور.",
+  "\"It has been here for thousands of years.\"": "«موجود هنا من آلاف السنين.»",
+  "They walked on, and at last they found a cave.": "مشوا، وفي الآخر لاقوا كهف.",
+  "Inside the cave there was a small wall of stone, and on the wall there was a mark.": "جوه الكهف كان فيه حيطة صغيرة من حجر، وعلى الحيطة كان فيه علامة.",
+  "The mark was a name.": "العلامة كانت اسم.",
+  "It was the name of Arne Saknussemm, the old Icelandic writer.": "كان اسم أرني ساكنوسم، الكاتب الآيسلندي القديم.",
+  "\"We are on the right way!\"": "«إحنا على الطريق الصح!»",
+  "\"What is this place?\"": "«المكان ده إيه؟»",
+  "he asked.": "سأل.",
+  "\"He was here!\"": "«هو كان هنا!»",
+  "said the professor.": "قال البروفيسور."
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "title": "الإبحار",
+ "titleEn": "The Voyage",
+ "lines": [
+  [
+   "I took the map to Dr Livesey. He was a kind man, and he was clever. He looked at the map for a long time, and then he called his friend, Squire Trelawney.",
+   ""
+  ],
+  [
+   "The squire was a rich man with a loud voice. When he saw the map, he laughed and shouted. \"This is the treasure of Captain Flint!\" he said. \"We will find it, and we will be rich!\"",
+   ""
+  ],
+  [
+   "The squire bought a ship. Her name was the Hispaniola. He found a captain, and he found a crew of sailors. Then he found a cook. His name was Long John Silver, and he had only one leg.",
+   ""
+  ],
+  [
+   "Silver was a big man with a bright smile. He carried a parrot on his shoulder, and the parrot cried, \"Pieces of eight! Pieces of eight!\" Everybody on the ship liked Silver.",
+   ""
+  ],
+  [
+   "I liked him too. He was kind to me, and he told me stories about the sea. I did not see that he watched everything with his one good eye.",
+   ""
+  ],
+  [
+   "Dr Livesey was the ship's doctor, and I was the cabin boy. The captain did not like the crew. \"These men are not honest sailors,\" he said to the squire. \"I do not trust them.\"",
+   ""
+  ],
+  [
+   "We sailed for many days. The wind was good, and the sea was blue. I learned to climb the ropes, and I learned to work with the sailors.",
+   ""
+  ],
+  [
+   "At night I stood on the deck and looked at the stars. I thought about the island, and the cross, and the gold under the ground. I was young, and I was not afraid.",
+   ""
+  ]
+ ],
+ "words": {
+  "squire": "سكوير (نبيل)",
+  "crew": "طاقم",
+  "cook": "طباخ",
+  "parrot": "بغبغان",
+  "deck": "سطح السفينة",
+  "trust": "يثق",
+  "honest": "أمين",
+  "sailed": "أبحر"
+ },
+ "quiz": [
+  {
+   "q": "What did Dr Livesey and the squire decide to do?",
+   "o": [
+    "To buy a ship and look for the treasure",
+    "To sell the map",
+    "To tell the police",
+    "To go home"
+   ],
+   "a": 0,
+   "why": "السكوير اشترى سفينة اسمها هسبانيولا وجهز طاقم عشان يدوروا على الكنز."
+  },
+  {
+   "q": "What was special about Long John Silver?",
+   "o": [
+    "He had only one leg",
+    "He had no ship",
+    "He was the captain",
+    "He was blind"
+   ],
+   "a": 0,
+   "why": "كان عنده رجل واحدة، وكان طباخ السفينة."
+  },
+  {
+   "q": "What did the parrot cry?",
+   "o": [
+    "\"Pieces of eight!\"",
+    "\"Treasure!\"",
+    "\"Help!\"",
+    "\"Captain Flint!\""
+   ],
+   "a": 0,
+   "why": "البغبغان كان بيصرخ «قطع من تمانية»."
+  },
+  {
+   "q": "Why did the captain not like the crew?",
+   "o": [
+    "He did not think they were honest sailors",
+    "They were too slow",
+    "They asked for more money",
+    "They were too young"
+   ],
+   "a": 0,
+   "why": "قال للسكوير إنهم مش بحرية أمناء وإنه مش واثق فيهم."
+  }
+ ],
+ "tr": {
+  "I took the map to Dr Livesey.": "خدت الخريطة للدكتور ليفزي.",
+  "He was a kind man, and he was clever.": "كان راجل طيب وذكي.",
+  "He looked at the map for a long time, and then he called his friend, Squire Trelawney.": "بص على الخريطة وقت طويل، وبعدها نادى صاحبه السكوير تريلاوني.",
+  "The squire was a rich man with a loud voice.": "السكوير كان راجل غني وصوته عالي.",
+  "When he saw the map, he laughed and shouted.": "لما شاف الخريطة ضحك وصرخ.",
+  "\"We will find it, and we will be rich!\"": "«هنلاقيه وهنبقى أغنياء!»",
+  "The squire bought a ship.": "السكوير اشترى سفينة.",
+  "Her name was the Hispaniola.": "اسمها كان هسبانيولا.",
+  "He found a captain, and he found a crew of sailors.": "لاقى كابتن، ولاقى طاقم بحرية.",
+  "Then he found a cook.": "وبعدها لاقى طباخ.",
+  "His name was Long John Silver, and he had only one leg.": "اسمه لونج جون سيلفر، وكان عنده رجل واحدة بس.",
+  "Silver was a big man with a bright smile.": "سيلفر كان راجل كبير بابتسامة منورة.",
+  "Everybody on the ship liked Silver.": "كل اللي في السفينة كانوا بيحبوا سيلفر.",
+  "I liked him too.": "أنا كمان حبيته.",
+  "He was kind to me, and he told me stories about the sea.": "كان طيب معايا وحكالي حكايات عن البحر.",
+  "I did not see that he watched everything with his one good eye.": "ما كنتش شايف إنه بيراقب كل حاجة بعينه الكويسة.",
+  "Dr Livesey was the ship's doctor, and I was the cabin boy.": "الدكتور ليفزي كان دكتور السفينة، وأنا كنت ولد الكابينة.",
+  "The captain did not like the crew.": "الكابتن ما كانش بيحب الطاقم.",
+  "\"These men are not honest sailors,\" he said to the squire.": "«الرجالة دول مش بحرية أمناء،» قال للسكوير.",
+  "\"I do not trust them.\"": "«أنا مش واثق فيهم.»",
+  "We sailed for many days.": "أبحرنا أيام كتير.",
+  "The wind was good, and the sea was blue.": "الهوا كان حلو والبحر أزرق.",
+  "I learned to climb the ropes, and I learned to work with the sailors.": "اتعلمت أطلع الحبال، واتعلمت أشتغل مع البحريّة.",
+  "At night I stood on the deck and looked at the stars.": "بالليل كنت أقف على سطح السفينة وأبص على النجوم.",
+  "I thought about the island, and the cross, and the gold under the ground.": "كنت بفكر في الجزيرة والصليب والدهب اللي تحت الأرض.",
+  "I was young, and I was not afraid.": "كنت صغير، وما كنتش خايف.",
+  "\"This is the treasure of Captain Flint!\"": "«ده كنز الكابتن فلينت!»",
+  "he said.": "قال.",
+  "He carried a parrot on his shoulder, and the parrot cried, \"Pieces of eight!": "كان شايل بغبغان على كتفه، والبغبغان كان بيصرخ: «قطع من تمانية!",
+  "Pieces of eight!\"": "قطع من تمانية!»"
+ }
+}

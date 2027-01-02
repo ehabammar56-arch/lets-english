@@ -1,0 +1,143 @@
+{
+ "titleAr": "كريسماس بوب كراتشيت",
+ "titleEn": "Bob Cratchit's Christmas",
+ "paras": [
+  "The second spirit came when the clock struck two. Scrooge was ready this time, and he was waiting by his bed. The room was full of a warm light, and a great giant sat at the table. He wore a green coat and a crown of holly on his head, and he was laughing.",
+  "\"Come in!\" said the giant. \"Come in and know me better, man. I am the Ghost of Christmas Present. Look at me and then look at the world.\" He took Scrooge by the arm, and they were in a street on Christmas morning.",
+  "The shops were open and the windows were bright. People carried big bags of food, and children ran in the snow. The air was cold and clean, and everybody was in a hurry to get home. \"These people have very little money,\" said the spirit, \"but today they are happy. Their hearts are warm.\"",
+  "The spirit raised his hand and the street changed again. Now they were standing outside the window of a miner's small hut, far away on a cold hill. Inside, a family sat around a little fire and sang a Christmas song. Then the spirit moved again, and they were on a ship in the middle of the sea, where two sailors sat together and wished each other a merry Christmas.",
+  "The house was small, and the table was small, but there was a fire in the kitchen and a good smell everywhere. Mrs Cratchit had put on her best dress, and the two youngest children were shouting about the pudding. When Bob came in, everybody ran to him at once.",
+  "The pudding was small, but it was the best pudding they had ever made, and the children clapped when it came to the table.",
+  "They stopped in front of a small house in a narrow street. It was Bob Cratchit's house, and inside there was a lot of noise. Mrs Cratchit was laying the table, and the children were running around her. The pudding was on the fire, and the whole house smelled of dinner.",
+  "Bob came in with Tiny Tim on his shoulder. Tim was a small, thin boy with a wooden leg, and he smiled all the time. He sat near his father and told him a story about a church they had passed. Bob listened and held the little hand in his.",
+  "\"You have been to church then, my dear,\" said Bob. \"What did the priest say?\" Tim said that the priest spoke about a man who made lame beggars walk and blind men see. Then he was quiet for a moment. \"I hope people saw me in church today,\" he said. \"I want them to remember that it is Christmas.\"",
+  "When dinner was over, Bob looked round the table at his wife and his children and said that he was the happiest man in London. Mrs Cratchit said that he worked too hard, and he said that he did not mind, because he had a good family. Then they all sat closer to the fire and told stories.",
+  "After dinner the children played, and the house was full of noise again. Peter wore his father's shirt, and the two little Cratchits danced round the table, and Mrs Cratchit laughed until she had to sit down. Bob looked at them all and said that he was the happiest man in London.",
+  "The family sat down and ate their dinner. It was not a big dinner, and the pudding was small, but everybody said it was the best Christmas they had ever had. Then Bob filled the glasses and said, \"A Merry Christmas to us all, my dears. God bless us!\"",
+  "\"God bless us every one!\" said Tiny Tim, and the whole family said it with him. Scrooge watched them and felt strange. He did not laugh at their small pudding any more. He wanted to know if Tiny Tim would live, and the spirit told him that the boy would die if nothing changed.",
+  "At last the spirit grew older. His hair turned grey, and his face became tired. \"Are there no prisons?\" he said in a strange voice. \"Are there no workhouses?\" Then he was gone, and a third spirit was coming.",
+  "Scrooge had never been inside this house before, and he had never seen the inside of any house like it. There was not much food, and the chairs were old, but nobody was unhappy. He thought of his own rooms, dark and empty, and of the cold office where Bob worked, and he did not speak for a long time."
+ ],
+ "questions": [
+  {
+   "q": "What did the second spirit look like?",
+   "o": [
+    "A great giant in a green coat with a crown of holly",
+    "A small child with white hair",
+    "A tall man dressed in black",
+    "An old woman with a candle"
+   ],
+   "a": 0,
+   "why": "كان عملاق في بالطو أخضر وتاج من شجر: \"a great giant... a crown of holly\"."
+  },
+  {
+   "q": "Who was Tiny Tim?",
+   "o": [
+    "Bob Cratchit's son, who had a wooden leg",
+    "Scrooge's nephew",
+    "Fred's son",
+    "A boy from the street"
+   ],
+   "a": 0,
+   "why": "تيم ابن بوب كراتشيت وكان عنده رجل خشب: \"a small, thin boy with a wooden leg\"."
+  },
+  {
+   "q": "What did the spirit say would happen to Tiny Tim?",
+   "o": [
+    "He would die if nothing changed",
+    "He would go to school",
+    "He would become a doctor",
+    "He would leave London"
+   ],
+   "a": 0,
+   "why": "الروح قالت إن الولد هيموت لو مفيش حاجة اتغيرت: \"the boy would die if nothing changed\"."
+  },
+  {
+   "q": "What did Fred say about his uncle?",
+   "o": [
+    "He is a funny old man but I am sorry for him",
+    "He is the richest man in London",
+    "He never wants to see me again",
+    "He is coming to dinner tomorrow"
+   ],
+   "a": 0,
+   "why": "فريد قال إنه راجل عجوز مضحك بس هو زعلان عليه: \"He is a funny old man... but I am sorry for him.\""
+  }
+ ],
+ "words": {
+  "giant": "عملاق",
+  "holly": "شجر الكريسماس",
+  "crown": "تاج",
+  "pudding": "بودينج",
+  "lame": "أعرج",
+  "beggars": "شحاته",
+  "priest": "قس",
+  "wooden": "خشبي",
+  "thin": "نحيف",
+  "narrow": "ضيق",
+  "bless": "يبارك"
+ },
+ "tr": {
+  "The second spirit came when the clock struck two.": "الروح التانية جت لما الساعة دقت اتنين.",
+  "Scrooge was ready this time, and he was waiting by his bed.": "سكروج كان جاهز المرة دي، وكان مستني جنب سريره.",
+  "The room was full of a warm light, and a great giant sat at the table.": "الأوضة كانت مليانة نور دافي، وعملاق كبير قاعد على الطربيزة.",
+  "He wore a green coat and a crown of holly on his head, and he was laughing.": "كان لابس بالطو أخضر وتاج من شجر الكريسماس على راسه، وكان بيضحك.",
+  "\"Come in!\"": "«ادخل!»",
+  "said the giant.": "قال العملاق.",
+  "\"Come in and know me better, man.": "«ادخل واعرفني أكتر يا راجل.",
+  "I am the Ghost of Christmas Present.": "أنا شبح الكريسماس الحاضر.",
+  "Look at me and then look at the world.\"": "بص عليّ وبعدين بص على الدنيا.»",
+  "He took Scrooge by the arm, and they were in a street on Christmas morning.": "مسك دراع سكروج، وبقوا في شارع صباح يوم الكريسماس.",
+  "The shops were open and the windows were bright.": "الدكاكين كانت مفتوحة والشبابيك منورة.",
+  "People carried big bags of food, and children ran in the snow.": "الناس كانت شايلة شنط أكل كبيرة، والأطفال بيجروا في التلج.",
+  "The air was cold and clean, and everybody was in a hurry to get home.": "الهوا كان بارد ونضيف، وكل واحد كان مستعجل يرجع بيته.",
+  "\"These people have very little money,\" said the spirit, \"but today they are happy.": "«الناس دي معاها فلوس قليلة جدًا،» قالت الروح، «بس النهاردة هما مبسوطين.",
+  "Their hearts are warm.\"": "قلوبهم دافية.»",
+  "The spirit raised his hand and the street changed again.": "الروح رفعت إيدها والشارع اتغير تاني.",
+  "Now they were standing outside the window of a miner's small hut, far away on a cold hill.": "دلوقتي كانوا واقفين بره شباك كوخ صغير لعامل منجم، بعيد على تلة باردة.",
+  "Inside, a family sat around a little fire and sang a Christmas song.": "جوه، عيلة كانت قعدة حوالين نار صغيرة وبتغني أغنية كريسماس.",
+  "Then the spirit moved again, and they were on a ship in the middle of the sea, where two sailors sat together and wished each other a merry Christmas.": "بعدها الروح اتحركت تاني، وبقوا على سفينة في نص البحر، بحارين قاعدين مع بعض وبيتمنوا لبعض كريسماس سعيد.",
+  "They stopped in front of a small house in a narrow street.": "وقفوا قدام بيت صغير في شارع ضيق.",
+  "It was Bob Cratchit's house, and inside there was a lot of noise.": "كان بيت بوب كراتشيت، وجوه كان فيه دوشة كبيرة.",
+  "Mrs Cratchit was laying the table, and the children were running around her.": "مدام كراتشيت كانت بتحط السفرة، والعيال بيجروا حواليها.",
+  "The pudding was on the fire, and the whole house smelled of dinner.": "البودينج كان على النار، والبيت كله ريحته عشاء.",
+  "Bob came in with Tiny Tim on his shoulder.": "بوب دخل وتيم الصغير على كتفه.",
+  "Tim was a small, thin boy with a wooden leg, and he smiled all the time.": "تيم كان ولد صغير ونحيف برجل خشب، وكان بيبتسم طول الوقت.",
+  "He sat near his father and told him a story about a church they had passed.": "قعد جنب أبوه وحكاله حكاية عن كنيسة عدّوا عليها.",
+  "Bob listened and held the little hand in his.": "بوب سمع ومسك الإيد الصغيرة في إيده.",
+  "\"You have been to church then, my dear,\" said Bob.": "«يعني رحت الكنيسة يا حبيبي،» قال بوب.",
+  "\"What did the priest say?\"": "«القس قال إيه؟»",
+  "Tim said that the priest spoke about a man who made lame beggars walk and blind men see.": "تيم قال إن القس اتكلم عن راجل خلّى الشحاته العرج يمشوا والعميان يشوفوا.",
+  "Then he was quiet for a moment.": "بعدها سكت لحظة.",
+  "\"I hope people saw me in church today,\" he said.": "«ياريت الناس شافوني في الكنيسة النهاردة،» قال.",
+  "\"I want them to remember that it is Christmas.\"": "«عايزهم يفتكروا إن النهاردة كريسماس.»",
+  "After dinner the children played, and the house was full of noise again.": "بعد العشاء العيال لعبوا، والبيت رجع مليان دوشة.",
+  "Peter wore his father's shirt, and the two little Cratchits danced round the table, and Mrs Cratchit laughed until she had to sit down.": "بيتر لبس قميص أبوه، والاتنين الصغيرين رقصوا حوالين الطربيزة، ومدام كراتشيت ضحكت لحد ما اضطرت تقعد.",
+  "Bob looked at them all and said that he was the happiest man in London.": "بوب بص لهم كلهم وقال إنه أسعد راجل في لندن.",
+  "The family sat down and ate their dinner.": "العيلة قعدت واكلت عشاها.",
+  "It was not a big dinner, and the pudding was small, but everybody said it was the best Christmas they had ever had.": "ما كانش عشاء كبير، والبودينج كان صغير، بس كلهم قالوا إنه أحلى كريسماس عملوه في حياتهم.",
+  "Then Bob filled the glasses and said, \"A Merry Christmas to us all, my dears.": "بعدها بوب ملا الكوبايات وقال: «كريسماس سعيد لينا كلنا يا حبايب قلبي.",
+  "God bless us!\"": "ربنا يبارك فينا!»",
+  "\"Are there no prisons?\"": "«ما فيش سجون؟»",
+  "\"Are there no workhouses?\"": "«ما فيش دور فقرا؟»",
+  "\"God bless us every one!\"": "«ربنا يبارك في كل واحد فينا!»",
+  "said Tiny Tim, and the whole family said it with him.": "قال تيم الصغير، والعيلة كلها قالت معاه.",
+  "Scrooge watched them and felt strange.": "سكروج بص لهم وحس بإحساس غريب.",
+  "He did not laugh at their small pudding any more.": "ما بقاش يضحك على البودينج الصغير بتاعهم.",
+  "He wanted to know if Tiny Tim would live, and the spirit told him that the boy would die if nothing changed.": "كان عايز يعرف إذا كان تيم الصغير هيعيش، والروح قالته إن الولد هيموت لو مفيش حاجة اتغيرت.",
+  "At last the spirit grew older.": "في الآخر الروح كبرت.",
+  "His hair turned grey, and his face became tired.": "شعره بقى رمادي، ووشه بقى تعبان.",
+  "he said in a strange voice.": "قال بصوت غريب.",
+  "Then he was gone, and a third spirit was coming.": "بعدها مشي، وروح تالتة كانت جاية.",
+  "The house was small, and the table was small, but there was a fire in the kitchen and a good smell everywhere.": "البيت كان صغير، والطربيزة صغيرة، بس كان فيه نار في المطبخ وريحة حلوة في كل حتة.",
+  "Mrs Cratchit had put on her best dress, and the two youngest children were shouting about the pudding.": "مدام كراتشيت لبست أحلى فستان عندها، وأصغر طفلين كانوا بيزعقوا على البودينج.",
+  "When Bob came in, everybody ran to him at once.": "لما بوب دخل، كله جري عليه مرة واحدة.",
+  "When dinner was over, Bob looked round the table at his wife and his children and said that he was the happiest man in London.": "لما العشا خلص، بوب بص حوالين الطربيزة على مراته وعياله وقال إنه أسعد راجل في لندن.",
+  "Mrs Cratchit said that he worked too hard, and he said that he did not mind, because he had a good family.": "مدام كراتشيت قالت إنه بيشتغل كتير، وهو قال إنه مش متضايق، لأن عنده عيلة كويسة.",
+  "Then they all sat closer to the fire and told stories.": "بعدها كلهم قربوا من الدفاية وحكوا حكايات.",
+  "Scrooge had never been inside this house before, and he had never seen the inside of any house like it.": "سكروج عمره ما دخل البيت ده قبل كده، وعمره ما شاف بيت زي ده من جوه.",
+  "There was not much food, and the chairs were old, but nobody was unhappy.": "ما كانش فيه أكل كتير، والكراسي كانت قديمة، بس محدش كان زعلان.",
+  "He thought of his own rooms, dark and empty, and of the cold office where Bob worked, and he did not speak for a long time.": "افتكر أوضه بتاعته، مظلمة وفاضية، والمكتب البارد اللي بوب بيشتغل فيه، وما اتكلمش لفترة طويلة.",
+  "The pudding was small, but it was the best pudding they had ever made, and the children clapped when it came to the table.": "البودينج كان صغير، بس كان أحلى بودينج عملوه في حياتهم، والعيال سقفوا لما جه على الطربيزة."
+ }
+}

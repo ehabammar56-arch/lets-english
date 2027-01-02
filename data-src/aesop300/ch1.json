@@ -1,0 +1,101 @@
+{
+ "title": "حكايات الحيوان والذئب (1)",
+ "titleEn": "Animals and the Wolf (1)",
+ "lines": [
+  [
+   "There was once a little Kid whose growing horns made him think he was a grown-up Billy Goat and able to take care of himself. So one evening when the flock started home from the pasture and his mother called, the Kid paid no heed and kept right on nibbling the tender grass. A little later when he lifted his head, the flock was gone. He was all alone. The sun was sinking. Long shadows came creeping over the ground. A chilly little wind came creeping with them making scary noises in the grass. The Kid shivered as he thought of the terrible Wolf. Then he started wildly over the field, bleating for his mother. But not half-way, near a clump of trees, there was the Wolf! The Kid knew there was little hope for him. \"Please, Mr. Wolf,\" he said trembling, \"I know you are going to eat me. But first please pipe me a tune, for I want to dance and be merry as long as I can.\" The Wolf liked the idea of a little music before eating, so he struck up a merry tune and the Kid leaped and frisked gaily. Meanwhile, the flock was moving slowly homeward. In the still evening air the Wolf's piping carried far. The Shepherd Dogs pricked up their ears. They recognized the song the Wolf sings before a feast, and in a moment they were racing back to the pasture. The Wolf's song ended suddenly, and as he ran, with the Dogs at his heels, he called himself a fool for turning piper to please a Kid, when he should have stuck to his butcher's trade.",
+   "جدي صغير رفض يمشي مع القطيع وفضل ياكل لوحده، ولما لقى نفسه وحده في الضلمة سمع الذئب. رجاه يعزف له لحن قبل ما ياكله، والعزف وصل لوديان الراعي فجرى الكلاب ورا الذئب."
+  ],
+  [
+   "The Tortoise, you know, carries his house on his back. No matter how hard he tries, he cannot leave home.",
+   "السلحفاة كانت شايلة بيتها على ضهرها ومش قادرة تسافر. بطتين عرضوا يطيروا بيها وهي ماسكة عصاية بسنّها بشرط تسكت. لما الغراب ناداها ملك السلاحف ردّت وفتحت بقها، فوقعت."
+  ]
+ ],
+ "words": {
+  "kid": "جدي",
+  "flock": "قطيع",
+  "shepherd": "راعي",
+  "pasture": "مرعى",
+  "vine": "شجرة عنب متسلقة",
+  "ripe": "مستوي",
+  "bunch": "عنقود",
+  "juice": "عصير",
+  "watered": "سال لعابه",
+  "longingly": "بشوق",
+  "leap": "نطة",
+  "vain": "من غير فايدة",
+  "disgust": "قرف",
+  "fool": "أهبل",
+  "sour": "حامي",
+  "scornfully": "باحتقار"
+ },
+ "quiz": [
+  {
+   "q": "Why did the little Kid stay alone in the pasture?",
+   "o": [
+    "He thought he was old enough to take care of himself",
+    "He was lost",
+    "His mother told him to stay",
+    "He was asleep"
+   ],
+   "a": 0,
+   "why": "الجدي افتكر إن قرونه خلته تيس كبير يقدر يعتني بنفسه، فما سمعش كلام أمه."
+  },
+  {
+   "q": "What did the Kid ask the Wolf to do before eating him?",
+   "o": [
+    "To pipe him a tune so he could dance",
+    "To take him home",
+    "To find his mother",
+    "To give him water"
+   ],
+   "a": 0,
+   "why": "طلب من الذئب يعزف له لحن عشان يرقص: please pipe me a tune."
+  },
+  {
+   "q": "How was the Kid saved?",
+   "o": [
+    "The Shepherd Dogs heard the Wolf's piping and ran back",
+    "His mother came back for him",
+    "The Wolf felt sorry for him",
+    "A hunter shot the Wolf"
+   ],
+   "a": 0,
+   "why": "صوت مزمار الذئب وصل لوديان الراعي، فالكلاب جريت ورا الذئب."
+  },
+  {
+   "q": "Why could the Tortoise never leave home?",
+   "o": [
+    "He carried his house on his back",
+    "He was too old to walk",
+    "His legs were broken",
+    "He was afraid of the water"
+   ],
+   "a": 0,
+   "why": "السلحفاة شايلة بيتها على ضهرها، فمهما حاولت ما تقدرش تسيبه."
+  }
+ ],
+ "tr": {
+  "There was once a little Kid whose growing horns made him think he was a grown-up Billy Goat and able to take care of himself.": "كان فيه مرة جدي صغير، القرون اللي بتبان له خلتوه يفتكر إنه تيس كبير قادر يعتني بنفسه.",
+  "So one evening when the flock started home from the pasture and his mother called, the Kid paid no heed and kept right on nibbling the tender grass.": "ففي مسا يوم من الأيام، لما القطيع بدأ يرجع من المرعى وأمه نادت عليه، الجدي ما اهتمش وفضل يقضم في العشب الطري.",
+  "A little later when he lifted his head, the flock was gone.": "بعد شوية لما رفع راسه، لقى القطيع مشي خلاص.",
+  "He was all alone.": "بقى لوحده خالص.",
+  "The sun was sinking.": "كانت الشمس بتغيب.",
+  "Long shadows came creeping over the ground.": "ظلال طويلة بدأت تزحف على الأرض.",
+  "A chilly little wind came creeping with them making scary noises in the grass.": "ريح باردة صغيرة جت تزحف معاهم وتعمل أصوات مخيفة في العشب.",
+  "The Kid shivered as he thought of the terrible Wolf.": "الجدي ارتجف لما فكر في الذئب المرعب.",
+  "Then he started wildly over the field, bleating for his mother.": "بعدها جري بجنون في الحقل وهو بيثغت وينادي أمه.",
+  "But not half-way, near a clump of trees, there was the Wolf!": "لكن قبل ما يوصل نص الطريق، جنب مجموعة شجر، كان فيه الذئب!",
+  "The Kid knew there was little hope for him.": "الجدي عرف إن الأمل فيه قليل.",
+  "\"Please, Mr. Wolf,\" he said trembling, \"I know you are going to eat me.": "«لو سمحت يا مستر ذئب،» قال وهو بيرتجف، «أنا عارف إنك هتاكلني.»",
+  "But first please pipe me a tune, for I want to dance and be merry as long as I can.\"": "«بس الأول اعزف لي لحن، عشان أنا عايز أرقص وأبسط نفسي على قد ما أقدر.»",
+  "The Wolf liked the idea of a little music before eating, so he struck up a merry tune and the Kid leaped and frisked gaily.": "الذئب عجبته فكرة إن يبقى فيه شوية موسيقى قبل الأكل، فعزف لحن مفرح والجدي قفز واتنطط بمرح.",
+  "Meanwhile, the flock was moving slowly homeward.": "في نفس الوقت، القطيع كان بيتحرك ببطء ناحية البيت.",
+  "In the still evening air the Wolf's piping carried far.": "في سكون المسا، صوت مزمار الذئب وصل بعيد.",
+  "The Shepherd Dogs pricked up their ears.": "كلاب الراعي رفعوا ودنهم.",
+  "They recognized the song the Wolf sings before a feast, and in a moment they were racing back to the pasture.": "عرفوا الأغنية اللي الذئب بيغنيها قبل الوليمة، وفي لحظة كانوا بيجروا راجعين للمرعى.",
+  "The Wolf's song ended suddenly, and as he ran, with the Dogs at his heels, he called himself a fool for turning piper to please a Kid, when he should have stuck to his butcher's trade.": "أغنية الذئب وقفت فجأة، وهو بيجري والكلاب وراه، قال إنه أهبل إنه بقى عازف عشان يرضي جدي، وكان المفروض يلتزم بمهنته كجزار.",
+  "The Tortoise, you know, carries his house on his back.": "السلحفاة، زي ما إنت عارف، شايلة بيتها على ضهرها.",
+  "No matter how hard he tries, he cannot leave home.": "مهما حاول قد إيه، ما يقدرش يسيب البيت."
+ }
+}

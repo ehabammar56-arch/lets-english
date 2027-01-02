@@ -1,0 +1,130 @@
+{
+ "title": "البرميل",
+ "titleEn": "The Barrel",
+ "lines": [
+  [
+   "One night the ship was quiet. I was hungry, and I went down to the hold to look for an apple. There was a big barrel in the corner, and I climbed inside it.",
+   ""
+  ],
+  [
+   "Then I heard voices. Long John Silver was talking to some of the sailors. I kept very still and listened.",
+   ""
+  ],
+  [
+   "\"The captain and the doctor are good men,\" said Silver, \"but they are not our friends. When we find the treasure, we will take it all, and we will not leave one of them alive.\"",
+   ""
+  ],
+  [
+   "My heart turned cold. Silver was not a cook. He was a pirate, and most of the crew were pirates too. They had sailed with Captain Flint long ago.",
+   ""
+  ],
+  [
+   "\"And the boy?\" asked one of the men. \"The boy is nothing,\" said Silver. \"He can stay with us, or he can go to the sea. It makes no difference.\"",
+   ""
+  ],
+  [
+   "I waited until they went up on deck. Then I climbed out of the barrel and ran to the captain and the doctor. I told them everything.",
+   ""
+  ],
+  [
+   "The captain's face was white, but his voice was quiet. \"Thank you, Jim,\" he said. \"You have saved our lives. Now we must be careful, and we must not let them see that we know.\"",
+   ""
+  ],
+  [
+   "The next morning the ship came to the island. The sea was green and the trees were tall. It was a beautiful place, and it was a dangerous place.",
+   ""
+  ],
+  [
+   "\"There is the hill,\" said the doctor, \"and there is the cross.\" Everybody looked at the island. Nobody smiled.",
+   ""
+  ]
+ ],
+ "words": {
+  "hold": "مخزن السفينة",
+  "barrel": "برميل",
+  "pirate": "قرصان",
+  "alive": "عايش",
+  "dangerous": "خطر",
+  "crew": "طاقم",
+  "quiet": "هادي",
+  "island": "جزيرة"
+ },
+ "quiz": [
+  {
+   "q": "Why was Jim in the barrel?",
+   "o": [
+    "He was looking for an apple",
+    "He was hiding from the captain",
+    "He was cleaning it",
+    "He was asleep"
+   ],
+   "a": 0,
+   "why": "نزل المخزن يدور على تفاحة وطلع جوه البرميل."
+  },
+  {
+   "q": "What did Jim hear Silver say?",
+   "o": [
+    "That they would take the treasure and kill the captain and doctor",
+    "That he wanted to go home",
+    "That the ship was sinking",
+    "That he was the captain"
+   ],
+   "a": 0,
+   "why": "سمعه بيقول إنهم هياخدوا الكنز ومش هيسيبوا الكابتن والدكتور عايشين."
+  },
+  {
+   "q": "What did Jim do after he heard the plan?",
+   "o": [
+    "He told the captain and the doctor everything",
+    "He ran away",
+    "He told Silver he knew",
+    "He hid in the barrel all night"
+   ],
+   "a": 0,
+   "why": "طلع من البرميل وجري للكابتن والدكتور وحكيلهم كل حاجة."
+  },
+  {
+   "q": "What did the captain say?",
+   "o": [
+    "That Jim had saved their lives and they must be careful",
+    "That Jim was wrong",
+    "That they should fight at once",
+    "That they should go home"
+   ],
+   "a": 0,
+   "why": "قاله إنت خلّصت حياتنا، ولازم نكون حريصين وما نبيّنش إننا عارفين."
+  }
+ ],
+ "tr": {
+  "One night the ship was quiet.": "في ليلة من الليالي السفينة كانت هادية.",
+  "I was hungry, and I went down to the hold to look for an apple.": "كنت جعان، فنزلت للمخزن أدور على تفاحة.",
+  "There was a big barrel in the corner, and I climbed inside it.": "كان فيه برميل كبير في الركن، فطلعت جواه.",
+  "Then I heard voices.": "وبعدها سمعت أصوات.",
+  "Long John Silver was talking to some of the sailors.": "لونج جون سيلفر كان بيتكلم مع شوية من البحريّة.",
+  "I kept very still and listened.": "فضلت ساكن جدًا وسمعت.",
+  "\"The captain and the doctor are good men,\" said Silver, \"but they are not our friends.": "«الكابتن والدكتور رجالة كويسين،» قال سيلفر، «بس هما مش أصحابنا.",
+  "When we find the treasure, we will take it all, and we will not leave one of them alive.\"": "ولما نلاقي الكنز هناخده كله، ومش هنسيب واحد فيهم عايش.»",
+  "My heart turned cold.": "قلبي برد.",
+  "Silver was not a cook.": "سيلفر ما كانش طباخ.",
+  "He was a pirate, and most of the crew were pirates too.": "كان قرصان، وأغلب الطاقم كانوا قراصنة كمان.",
+  "They had sailed with Captain Flint long ago.": "كانوا أبحدروا مع الكابتن فلينت من زمان.",
+  "\"The boy is nothing,\" said Silver.": "«الولد مش حاجة،» قال سيلفر.",
+  "\"He can stay with us, or he can go to the sea.": "«ممكن يفضل معانا، أو يروح للبحر.",
+  "It makes no difference.\"": "مفيش فرق.»",
+  "I waited until they went up on deck.": "استنيت لحد ما طلعوا على السطح.",
+  "Then I climbed out of the barrel and ran to the captain and the doctor.": "وبعدها طلعت من البرميل وجريت للكابتن والدكتور.",
+  "I told them everything.": "حكيتلهم كل حاجة.",
+  "The captain's face was white, but his voice was quiet.": "وش الكابتن كان أبيض، بس صوته كان هادي.",
+  "\"Thank you, Jim,\" he said.": "«شكرًا يا جيم،» قال.",
+  "\"You have saved our lives.": "«إنت خلّصت حياتنا.",
+  "Now we must be careful, and we must not let them see that we know.\"": "دلوقتي لازم نكون حريصين، وما نخليهمش يشوفوا إننا عارفين.»",
+  "The next morning the ship came to the island.": "تاني يوم الصبح السفينة وصلت الجزيرة.",
+  "The sea was green and the trees were tall.": "البحر كان أخضر والشجر عالي.",
+  "It was a beautiful place, and it was a dangerous place.": "كان مكان جميل، وكان مكان خطر.",
+  "\"There is the hill,\" said the doctor, \"and there is the cross.\"": "«هو ده التل،» قال الدكتور، «وده الصليب.»",
+  "Everybody looked at the island.": "كلهم بصوا على الجزيرة.",
+  "Nobody smiled.": "محدش ابتسم.",
+  "\"And the boy?\"": "«والولد؟»",
+  "asked one of the men.": "سأل واحد منهم."
+ }
+}

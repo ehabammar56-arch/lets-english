@@ -1,0 +1,118 @@
+{
+ "title": "وليمة في القصر",
+ "titleEn": "A Feast in the Palace",
+ "lines": [
+  [
+   "The next day there was a great feast in the palace. All the lords and ladies came, and they sat at long tables covered with gold plates. Tom sat at the top of the table, in the king's chair.",
+   ""
+  ],
+  [
+   "Tom did not know how to eat like a prince. He took the food with his fingers, and the lords looked at each other. A servant brought him a bowl of water to wash his hands, and Tom drank it. Nobody said a word, but everybody saw.",
+   ""
+  ],
+  [
+   "After the feast, Tom walked in the garden. He looked at the high walls and the soldiers at the gate, and he thought about his street. He wanted to run in the mud with his friends. He wanted to see his sisters.",
+   ""
+  ],
+  [
+   "\"I want to go home,\" he said to a lord. The lord smiled and said, \"You are home, Your Highness.\" Tom said nothing more.",
+   ""
+  ],
+  [
+   "That night Tom could not sleep. He took off the fine clothes and put on a simple coat. He walked to the window and looked out at the dark city.",
+   ""
+  ],
+  [
+   "He saw a light in the street below, and he thought of his mother. She was kind to him, even when there was no food. He put his hand on the glass and said, \"I will come back. I will find you.\"",
+   ""
+  ],
+  [
+   "In the morning, a servant came with new clothes and said that the king was dead. Tom's face went white. He was not a prince, and he was not a king. He was a boy from Offal Court, and now everybody in England called him king.",
+   ""
+  ]
+ ],
+ "words": {
+  "feast": "وليمة",
+  "lords": "أمراء / نبلاء",
+  "plates": "أطباق",
+  "fingers": "صوابع",
+  "servant": "خادم",
+  "bowl": "طاسة",
+  "mud": "طين",
+  "dead": "ميت",
+  "glass": "إزاز"
+ },
+ "quiz": [
+  {
+   "q": "What did Tom do with the bowl of water at the feast?",
+   "o": [
+    "He drank it",
+    "He washed his face",
+    "He gave it to a servant",
+    "He put it on the table"
+   ],
+   "a": 0,
+   "why": "الطاسة كانت لغسل إيديه، بس توم شربها."
+  },
+  {
+   "q": "What did Tom want to do in the garden?",
+   "o": [
+    "Run in the mud with his friends and see his sisters",
+    "Become king",
+    "Eat more food",
+    "Meet the lords"
+   ],
+   "a": 0,
+   "why": "كان عايز يجري في الطين مع أصحابه ويشوف أخواته."
+  },
+  {
+   "q": "What did the lord say when Tom said he wanted to go home?",
+   "o": [
+    "\"You are home, Your Highness.\"",
+    "\"You cannot leave.\"",
+    "\"I will take you.\"",
+    "\"Your home is far.\""
+   ],
+   "a": 0,
+   "why": "قاله إنت في بيتك يا صاحب السمو، من غير ما يفهمه."
+  },
+  {
+   "q": "What news came in the morning?",
+   "o": [
+    "The king was dead",
+    "Edward had come back",
+    "The palace was on fire",
+    "A feast was ready"
+   ],
+   "a": 0,
+   "why": "الخادم قال إن الملك مات، وكل إنجلترا بقت تنادي توم ملك."
+  }
+ ],
+ "tr": {
+  "The next day there was a great feast in the palace.": "تاني يوم كان فيه وليمة كبيرة في القصر.",
+  "All the lords and ladies came, and they sat at long tables covered with gold plates.": "كل الأمراء والستات الكبار جم، وقعدوا على طربيزات طويلة مغطاة بأطباق دهب.",
+  "Tom sat at the top of the table, in the king's chair.": "توم قعد في أول الطربيزة، على كرسي الملك.",
+  "Tom did not know how to eat like a prince.": "توم ما كانش عارف ياكل زي الأمير.",
+  "He took the food with his fingers, and the lords looked at each other.": "خد الأكل بصوابعه، والأمراء بصوا لبعض.",
+  "A servant brought him a bowl of water to wash his hands, and Tom drank it.": "خادم جابله طاسة مية يغسل إيديه، فتوم شربها.",
+  "Nobody said a word, but everybody saw.": "محدش قال كلمة، بس كلهم شافوا.",
+  "After the feast, Tom walked in the garden.": "بعد الوليمة توم مشي في الجنينة.",
+  "He looked at the high walls and the soldiers at the gate, and he thought about his street.": "بص على الحيطة العالية والعساكر عند البوابة، وفكر في شارعه.",
+  "He wanted to run in the mud with his friends.": "كان عايز يجري في الطين مع أصحابه.",
+  "He wanted to see his sisters.": "وكان عايز يشوف أخواته.",
+  "\"I want to go home,\" he said to a lord.": "«أنا عايز أروح بيتي،» قال لواحد من الأمراء.",
+  "The lord smiled and said, \"You are home, Your Highness.\"": "الأمير ابتسم وقال: «إنت في بيتك يا صاحب السمو.»",
+  "Tom said nothing more.": "توم ما قالش حاجة تانية.",
+  "That night Tom could not sleep.": "بالليل توم ما قدرش ينام.",
+  "He took off the fine clothes and put on a simple coat.": "قلع الهدوم الحلوة ولبس بالطو بسيط.",
+  "He walked to the window and looked out at the dark city.": "راح للشباك وبص على المدينة المظلمة.",
+  "He saw a light in the street below, and he thought of his mother.": "شاف نور في الشارع تحت، وفكر في أمه.",
+  "She was kind to him, even when there was no food.": "كانت طيبة معاه حتى لما ما كانش فيه أكل.",
+  "In the morning, a servant came with new clothes and said that the king was dead.": "الصبح جه خادم بهدوم جديدة وقال إن الملك مات.",
+  "Tom's face went white.": "وش توم ابيض.",
+  "He was not a prince, and he was not a king.": "ما كانش أمير، وما كانش ملك.",
+  "He was a boy from Offal Court, and now everybody in England called him king.": "كان ولد من أوفال كورت، ودلوقتي كل إنجلترا بتناديه ملك.",
+  "He put his hand on the glass and said, \"I will come back.": "حط إيده على الإزاز وقال: «هرجع.",
+  "I will find you.\"": "هلاقيكي.»"
+ }
+}

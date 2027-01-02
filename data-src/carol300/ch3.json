@@ -1,0 +1,129 @@
+{
+ "title": "شبح مارلي (3)",
+ "titleEn": "Marley's Ghost (3)",
+ "lines": [
+  [
+   "He had no family dinner to go to and no present to buy. Christmas, he said to himself, was a day when people spent money they did not have and ate too much. \"I have come to warn you,\" said Marley.",
+   ""
+  ],
+  [
+   "\"Three spirits will visit you. The first comes tomorrow night, when the clock strikes one. Listen to them, Scrooge, or you will wear chains like mine for ever.\"",
+   ""
+  ],
+  [
+   "Then the ghost walked backwards through the window, and the room was dark and quiet again. Scrooge stood by his bed and said, \"This was only a dream.\" But he did not sleep that night.",
+   ""
+  ],
+  [
+   "Scrooge sat alone by the fire and ate his thin soup. Outside, the wind pushed at the windows, and somewhere in the street a child was singing a Christmas song. Scrooge did not listen.",
+   ""
+  ],
+  [
+   "He thought about the office, about the money in his box, and about tomorrow, which for him was only another working day. Then he climbed the stairs, and the dark house was quiet above him and quiet below him. Scrooge did not believe in ghosts, and he did not believe in dreams.",
+   ""
+  ],
+  [
+   "He told himself that his eyes were tired and that the soup was cold. But the chains had made a sound, and the voice had said his name. He lay on his bed with his clothes on and looked at the ceiling until the window turned grey.",
+   ""
+  ],
+  [
+   "Scrooge woke up in the middle of the night. The church clock outside was striking one. A light was shining in the room, and the curtains of his bed opened by themselves.",
+   ""
+  ],
+  [
+   "A strange figure stood in front of him. The spirit was small like a child, and old like a man at the same time. It had long white hair and a kind face, and a bright light came from its head.",
+   ""
+  ]
+ ],
+ "words": {
+  "mean": "بخيل وشرير",
+  "clerk": "موظف",
+  "copied": "نسخ",
+  "coal": "فحم",
+  "nephew": "ابن الأخ",
+  "waste": "مضيعة",
+  "collecting": "بيجمعوا",
+  "prisons": "سجون",
+  "workhouses": "دور الفقرا",
+  "penny": "قرش",
+  "partner": "شريك",
+  "knocker": "مقرعة الباب",
+  "chains": "سلاسل",
+  "ghost": "شبح",
+  "warn": "ينذر",
+  "spirits": "أرواح",
+  "strikes": "يدق"
+ },
+ "quiz": [
+  {
+   "q": "What did Marley's ghost say he must do?",
+   "o": [
+    "Walk the earth and never rest",
+    "Go back to his old office",
+    "Visit Bob Cratchit's house",
+    "Stay in Scrooge's room forever"
+   ],
+   "a": 0,
+   "why": "قال: I must walk the earth، وإنه مش هيرتاح."
+  },
+  {
+   "q": "How many spirits did Marley say would come?",
+   "o": [
+    "Three",
+    "One",
+    "Two",
+    "Seven"
+   ],
+   "a": 0,
+   "why": "قال إن تلات أرواح هيزوروه: Three spirits will visit you."
+  },
+  {
+   "q": "When did Marley say the first spirit would come?",
+   "o": [
+    "The next night, when the bell strikes one",
+    "That same evening",
+    "On Christmas morning",
+    "After a week"
+   ],
+   "a": 0,
+   "why": "قال إن الأولى هتيجي تاني ليلة لما الجرس يدق واحدة."
+  },
+  {
+   "q": "What did the first spirit look like?",
+   "o": [
+    "It was like a child and an old man at the same time, with long white hair",
+    "It was a tall man in a black coat",
+    "It had no face at all",
+    "It looked like Marley"
+   ],
+   "a": 0,
+   "why": "كان شبه طفل وشيخ في نفس الوقت، شعره أبيض طويل ونور بيطلع من راسه."
+  }
+ ],
+ "tr": {
+  "He had no family dinner to go to and no present to buy.": "ما كانش عنده عشاء عيلة يروحه ولا هدية يشتريها.",
+  "Christmas, he said to himself, was a day when people spent money they did not have and ate too much.": "الكريسماس، قال لنفسه، يوم الناس بتصرف فيه فلوس ما عندهاش وبتاكل أكتر من اللازم.",
+  "\"I have come to warn you,\" said Marley.": "«أنا جيت أنذرك،» قال مارلي.",
+  "\"Three spirits will visit you.": "«تلات أرواح هتزورك.",
+  "The first comes tomorrow night, when the clock strikes one.": "الأولى هتيجي بكرة بالليل، لما الساعة تدق واحدة.",
+  "Listen to them, Scrooge, or you will wear chains like mine for ever.\"": "اسمعهم يا سكروج، وإلا هتلبس سلاسل زي بتاعتي للأبد.»",
+  "Then the ghost walked backwards through the window, and the room was dark and quiet again.": "بعدها الشبح مشي لورا وخرج من الشباك، والأوضة رجعت مظلمة وساكتة.",
+  "Scrooge stood by his bed and said, \"This was only a dream.\"": "سكروج وقف جنب سريره وقال: «ده كان حلم بس.»",
+  "But he did not sleep that night.": "بس ما نامش الليلة دي.",
+  "Scrooge sat alone by the fire and ate his thin soup.": "سكروج قعد لوحده جنب الدفاية واكل شوربة خفيفة.",
+  "Outside, the wind pushed at the windows, and somewhere in the street a child was singing a Christmas song.": "بره، الهوا كان بيخبط على الشبابيك، وفي حتة في الشارع طفل كان بيغني أغنية كريسماس.",
+  "Scrooge did not listen.": "سكروج ما سمعش.",
+  "He thought about the office, about the money in his box, and about tomorrow, which for him was only another working day.": "فكر في المكتب، وفي الفلوس اللي في صندوقه، وفي بكرة، اللي كان عنده مجرد يوم شغل تاني.",
+  "Then he climbed the stairs, and the dark house was quiet above him and quiet below him.": "بعدها طلع السلم، والبيت المظلم كان ساكت فوقه وساكت تحته.",
+  "Scrooge did not believe in ghosts, and he did not believe in dreams.": "سكروج ما كانش بيؤمن بالأشباح، ولا كان بيؤمن بالأحلام.",
+  "He told himself that his eyes were tired and that the soup was cold.": "قال لنفسه إن عينيه تعبانة وإن الشوربة باردة.",
+  "But the chains had made a sound, and the voice had said his name.": "بس السلاسل عملت صوت، والصوت قال اسمه.",
+  "He lay on his bed with his clothes on and looked at the ceiling until the window turned grey.": "اتمدد على سريره بهدومه وبص للسقف لحد ما الشباك بقى رمادي.",
+  "Scrooge woke up in the middle of the night.": "سكروج صحى في نص الليل.",
+  "The church clock outside was striking one.": "ساعة الكنيسة بره كانت بتدق واحدة.",
+  "A light was shining in the room, and the curtains of his bed opened by themselves.": "نور كان بيلمع في الأوضة، وستاير سريره اتفتحت لوحدها.",
+  "A strange figure stood in front of him.": "شكل غريب وقف قدامه.",
+  "The spirit was small like a child, and old like a man at the same time.": "الروح كانت صغيرة زي طفل، وعجوز زي راجل في نفس الوقت.",
+  "It had long white hair and a kind face, and a bright light came from its head.": "كان عندها شعر أبيض طويل ووش طيب، ونور ساطع طالع من راسها."
+ }
+}

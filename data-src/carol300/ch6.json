@@ -1,0 +1,135 @@
+{
+ "title": "روح الكريسماس الماضي (6)",
+ "titleEn": "The First Spirit (6)",
+ "lines": [
+  [
+   "he cried. \"Take me back. I cannot look at this.\"",
+   ""
+  ],
+  [
+   "The spirit looked at him sadly, and the light went out. When they were back in his bedroom, Scrooge sat on the bed and could not speak for a long time. The clock in the church outside struck two.",
+   ""
+  ],
+  [
+   "He looked at the empty room and waited, because he knew that a second spirit was coming. When the light was gone, Scrooge sat alone in the dark and thought about Belle and about Fan and about the boy at the desk. He had been that boy.",
+   ""
+  ],
+  [
+   "He had been that young man. He put his head in his hands and waited for the next spirit, and this time he was not angry. He was afraid of what he would see.",
+   ""
+  ],
+  [
+   "The second spirit came when the clock struck two. Scrooge was ready this time, and he was waiting by his bed. The room was full of a warm light, and a great giant sat at the table.",
+   ""
+  ],
+  [
+   "He wore a green coat and a crown of holly on his head, and he was laughing. \"Come in!\" said the giant.",
+   ""
+  ],
+  [
+   "\"Come in and know me better, man. I am the Ghost of Christmas Present. Look at me and then look at the world.\"",
+   ""
+  ],
+  [
+   "He took Scrooge by the arm, and they were in a street on Christmas morning. The shops were open and the windows were bright. People carried big bags of food, and children ran in the snow.",
+   ""
+  ],
+  [
+   "The air was cold and clean, and everybody was in a hurry to get home. \"These people have very little money,\" said the spirit, \"but today they are happy. Their hearts are warm.\"",
+   ""
+  ],
+  [
+   "The spirit raised his hand and the street changed again. Now they were standing outside the window of a miner's small hut, far away on a cold hill.",
+   ""
+  ]
+ ],
+ "words": {
+  "striking": "يدق",
+  "figure": "شكل / هيئة",
+  "cap": "طاقية",
+  "curtains": "ستاير",
+  "spirit": "روح",
+  "master": "المعلم / صاحب العمل",
+  "band": "فرقة موسيقى",
+  "joy": "فرحة",
+  "clerk": "موظف",
+  "ring": "خاتم"
+ },
+ "quiz": [
+  {
+   "q": "What happened to the spirit's light when Scrooge begged to go back?",
+   "o": [
+    "The light went out",
+    "It became brighter",
+    "It turned red",
+    "It filled the street"
+   ],
+   "a": 0,
+   "why": "الروح بصت له بحزن والنور طفى: the light went out."
+  },
+  {
+   "q": "What did Scrooge do when he was back in his bedroom?",
+   "o": [
+    "He sat on the bed and could not speak for a long time",
+    "He ran out of the house",
+    "He called for Bob",
+    "He went back to sleep at once"
+   ],
+   "a": 0,
+   "why": "قعد على السرير وما قدرش يتكلم وقت طويل."
+  },
+  {
+   "q": "Where did the spirit take him after the church clock struck?",
+   "o": [
+    "Outside a miner's small hut on a cold hill",
+    "To a big house in London",
+    "To a ship in the sea",
+    "To Fred's garden"
+   ],
+   "a": 0,
+   "why": "الشارع اتغير ووقفوا بره كوخ صغير لعامل منجم على تل بارد."
+  },
+  {
+   "q": "Why did the miner's family sing a Christmas song?",
+   "o": [
+    "Because it was Christmas, even though their house was small",
+    "Because they were paid to sing",
+    "Because Scrooge asked them to",
+    "Because the spirit sang first"
+   ],
+   "a": 0,
+   "why": "كانوا بيحتفلوا بالكريسماس رغم إن بيتهم صغير، وده اللي عجب سكروج."
+  }
+ ],
+ "tr": {
+  "he cried.": "صرخ.",
+  "\"Take me back.": "«رجّعني.",
+  "I cannot look at this.\"": "أنا مش قادر أبص على ده.»",
+  "The spirit looked at him sadly, and the light went out.": "الروح بصت له بحزن، والنور طفي.",
+  "When they were back in his bedroom, Scrooge sat on the bed and could not speak for a long time.": "لما رجعوا أوضته، سكروج قعد على السرير وما قدرش يتكلم لفترة طويلة.",
+  "The clock in the church outside struck two.": "ساعة الكنيسة بره دقت اتنين.",
+  "He looked at the empty room and waited, because he knew that a second spirit was coming.": "بص على الأوضة الفاضية واستنى، لأنه عرف إن روح تانية جاية.",
+  "When the light was gone, Scrooge sat alone in the dark and thought about Belle and about Fan and about the boy at the desk.": "لما النور مشي، سكروج قعد لوحده في الضلمة وفكر في بيل وفان والولد اللي على المكتب.",
+  "He had been that boy.": "هو كان الولد ده.",
+  "He had been that young man.": "هو كان الشاب ده.",
+  "He put his head in his hands and waited for the next spirit, and this time he was not angry.": "حط راسه في إيديه واستنى الروح اللي بعدها، والمرة دي ما كانش غضبان.",
+  "He was afraid of what he would see.": "كان خايف من اللي هيشوفه.",
+  "The second spirit came when the clock struck two.": "الروح التانية جت لما الساعة دقت اتنين.",
+  "Scrooge was ready this time, and he was waiting by his bed.": "سكروج كان جاهز المرة دي، وكان مستني جنب سريره.",
+  "The room was full of a warm light, and a great giant sat at the table.": "الأوضة كانت مليانة نور دافي، وعملاق كبير قاعد على الطربيزة.",
+  "He wore a green coat and a crown of holly on his head, and he was laughing.": "كان لابس بالطو أخضر وتاج من شجر الكريسماس على راسه، وكان بيضحك.",
+  "\"Come in!\"": "«ادخل!»",
+  "said the giant.": "قال العملاق.",
+  "\"Come in and know me better, man.": "«ادخل واعرفني أكتر يا راجل.",
+  "I am the Ghost of Christmas Present.": "أنا شبح الكريسماس الحاضر.",
+  "Look at me and then look at the world.\"": "بص عليّ وبعدين بص على الدنيا.»",
+  "He took Scrooge by the arm, and they were in a street on Christmas morning.": "مسك دراع سكروج، وبقوا في شارع صباح يوم الكريسماس.",
+  "The shops were open and the windows were bright.": "الدكاكين كانت مفتوحة والشبابيك منورة.",
+  "People carried big bags of food, and children ran in the snow.": "الناس كانت شايلة شنط أكل كبيرة، والأطفال بيجروا في التلج.",
+  "The air was cold and clean, and everybody was in a hurry to get home.": "الهوا كان بارد ونضيف، وكل واحد كان مستعجل يرجع بيته.",
+  "\"These people have very little money,\" said the spirit, \"but today they are happy.": "«الناس دي معاها فلوس قليلة جدًا،» قالت الروح، «بس النهاردة هما مبسوطين.",
+  "Their hearts are warm.\"": "قلوبهم دافية.»",
+  "The spirit raised his hand and the street changed again.": "الروح رفعت إيدها والشارع اتغير تاني.",
+  "Now they were standing outside the window of a miner's small hut, far away on a cold hill.": "دلوقتي كانوا واقفين بره شباك كوخ صغير لعامل منجم، بعيد على تلة باردة."
+ }
+}

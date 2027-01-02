@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Let's English</title>
+<meta name="description" content="Let's English: تعلّم الإنجليزية بقصص أصلية متدرجة. خمس مستويات، ترجمة أي كلمة بلمسة، استماع، وأسئلة فهم.">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Let's English">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=69">
+<link rel="icon" href="icons/favicon-32.png?v=69" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/favicon-48.png?v=69" sizes="48x48" type="image/png">
+<link rel="icon" href="icons/favicon-64.png?v=69" sizes="64x64" type="image/png">
+<link rel="icon" href="icons/icon-192.png?v=69" sizes="192x192" type="image/png">
+<link rel="stylesheet" href="assets/styles.css?v=69">
+<link rel="stylesheet" href="assets/screens.css?v=69">
+</head>
+<body>
+<div id="splash" class="splash" aria-hidden="true">
+  <div class="splash-inner">
+    <svg class="splash-logo" viewBox="0 0 120 120" width="104" height="104" aria-hidden="true">
+      <rect x="2" y="2" width="116" height="116" rx="28" fill="#F5E000"/>
+      <g transform="translate(2,2) scale(1.16)"><polygon points="14,32 48,26 48,74 14,80" fill="#111"/><polygon points="52,26 86,32 86,80 52,74" fill="#111"/><polygon points="20.1,41.7 41.9,37.8 41.9,41.3 20.1,45.2" fill="#F5E000"/><polygon points="58.1,37.8 79.9,41.7 79.9,45.2 58.1,41.3" fill="#F5E000"/><polygon points="20.1,50.3 41.9,46.5 41.9,50.0 20.1,53.8" fill="#F5E000"/><polygon points="58.1,46.5 79.9,50.3 79.9,53.8 58.1,50.0" fill="#F5E000"/><polygon points="20.1,58.9 41.9,55.1 41.9,58.6 20.1,62.4" fill="#F5E000"/><polygon points="58.1,55.1 79.9,58.9 79.9,62.4 58.1,58.6" fill="#F5E000"/><polygon points="20.1,67.6 41.9,63.7 41.9,67.2 20.1,71.1" fill="#F5E000"/><polygon points="58.1,63.7 79.9,67.6 79.9,71.1 58.1,67.2" fill="#F5E000"/></g>
+    </svg>
+    <div class="splash-name">Let's English</div>
+  </div>
+</div>
+<div id="app" aria-live="polite"></div>
+
+<nav id="tabbar" class="tabbar" aria-label="التنقل">
+  <a href="#/profile" data-tab="profile" class="tab"><span class="tab-ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.7"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg></span><span class="tab-lbl">ملفي</span></a>
+  <a href="#/library" data-tab="library" class="tab"><span class="tab-ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5h9a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M17 7.5h2v12.5h-2"/></svg></span><span class="tab-lbl">المكتبة</span></a>
+  <a href="#/learn" data-tab="learn" class="tab"><span class="tab-ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></span><span class="tab-lbl">تعلّم</span></a>
+  <a href="#/words" data-tab="words" class="tab"><span class="tab-ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="11" height="14" rx="2"/><path d="M8 4.5h9a2 2 0 0 1 2 2V17"/></svg></span><span class="tab-lbl">كلماتي</span></a>
+  <a href="#/more" data-tab="more" class="tab"><span class="tab-ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="18" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg></span><span class="tab-lbl">المزيد</span></a>
+</nav>
+
+<div id="backdrop" class="backdrop" hidden></div>
+<section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-word" hidden></section>
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="assets/data/dict.js?v=69"></script>
+<script src="assets/data/dict2.js?v=69"></script>
+<script src="assets/data/dict3.js?v=69"></script>
+<script src="assets/data/dict4.js?v=69"></script>
+<script src="assets/data/dict5.js?v=69"></script>
+<script src="assets/data/dict6.js?v=69"></script>
+<script src="assets/data/dict7.js?v=69"></script>
+<script src="assets/data/dict8.js?v=69"></script>
+<script src="assets/data/dict9.js?v=69"></script>
+<script src="assets/data/domains.js?v=69"></script>
+<script src="assets/data/classics.js?v=69"></script>
+<script src="assets/data/scenes.js?v=69"></script>
+<script src="assets/data/real.js?v=69"></script>
+<script src="assets/data/carol.js?v=69"></script>
+<script src="assets/data/aesop2.js?v=69"></script>
+<script src="assets/data/baldwin.js?v=69"></script>
+<script src="assets/data/prince.js?v=69"></script>
+<script src="assets/data/island.js?v=69"></script>
+<script src="assets/data/alice.js?v=69"></script>
+<script src="assets/data/world.js?v=69"></script>
+<script src="assets/data/centre.js?v=69"></script>
+<script src="assets/data/prince2.js?v=69"></script>
+<script src="assets/data/tr.js?v=69"></script>
+<script src="assets/data/test.js?v=69"></script>
+<script src="assets/data/grammar.js?v=69"></script>
+<script src="assets/i18n.js?v=69"></script>
+<script src="assets/icons.js?v=69"></script>
+<script src="assets/art.js?v=69"></script>
+<script src="assets/audio.js?v=69"></script>
+<script src="assets/app.js?v=69"></script>
+<script src="assets/views.js?v=69"></script>
+<script src="assets/views2.js?v=69"></script>
+<script src="assets/views3.js?v=69"></script>
+<script src="assets/views4.js?v=69"></script>
+<script src="assets/practice.js?v=69"></script>
+<script src="assets/player.js?v=69"></script>
+<script src="assets/main.js?v=69"></script>
+</body>
+</html>

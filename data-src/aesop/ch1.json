@@ -1,0 +1,184 @@
+{
+ "title": "حكايات الحيوان والذئب",
+ "titleEn": "Animals and the Wolf",
+ "lines": [
+  [
+   "There was once a little Kid whose growing horns made him think he was a grown-up Billy Goat and able to take care of himself. So one evening when the flock started home from the pasture and his mother called, the Kid paid no heed and kept right on nibbling the tender grass. A little later when he lifted his head, the flock was gone. He was all alone. The sun was sinking. Long shadows came creeping over the ground. A chilly little wind came creeping with them making scary noises in the grass. The Kid shivered as he thought of the terrible Wolf. Then he started wildly over the field, bleating for his mother. But not half-way, near a clump of trees, there was the Wolf! The Kid knew there was little hope for him. \"Please, Mr. Wolf,\" he said trembling, \"I know you are going to eat me. But first please pipe me a tune, for I want to dance and be merry as long as I can.\" The Wolf liked the idea of a little music before eating, so he struck up a merry tune and the Kid leaped and frisked gaily. Meanwhile, the flock was moving slowly homeward. In the still evening air the Wolf's piping carried far. The Shepherd Dogs pricked up their ears. They recognized the song the Wolf sings before a feast, and in a moment they were racing back to the pasture. The Wolf's song ended suddenly, and as he ran, with the Dogs at his heels, he called himself a fool for turning piper to please a Kid, when he should have stuck to his butcher's trade.",
+   "جدي صغير رفض يمشي مع القطيع وفضل ياكل لوحده، ولما لقى نفسه وحده في الضلمة سمع الذئب. رجاه يعزف له لحن قبل ما ياكله، والعزف وصل لوديان الراعي فجرى الكلاب ورا الذئب."
+  ],
+  [
+   "The Tortoise, you know, carries his house on his back. No matter how hard he tries, he cannot leave home. They say that Jupiter punished him so, because he was such a lazy stay-at-home that he would not go to Jupiter's wedding, even when especially invited. After many years, Tortoise began to wish he had gone to that wedding. When he saw how gaily the birds flew about and how the Hare and the Chipmunk and all the other animals ran nimbly by, always eager to see everything there was to be seen, the Tortoise felt very sad and discontented. He wanted to see the world too, and there he was with a house on his back and little short legs that could hardly drag him along. One day he met a pair of Ducks and told them all his trouble. \"We can help you to see the world,\" said the Ducks. \"Take hold of this stick with your teeth and we will carry you far up in the air where you can see the whole countryside. But keep quiet or you will be sorry.\" The Tortoise was very glad indeed. He seized the stick firmly with his teeth, the two Ducks took hold of it one at each end, and away they sailed up toward the clouds. Just then a Crow flew by. He was very much astonished at the strange sight and cried: \"This must surely be the King of Tortoises!\" \"Why certainly----\" began the Tortoise. But as he opened his mouth to say these foolish words he lost his hold on the stick, and down he fell to the ground, where he was dashed to pieces on a rock.",
+   "السلحفاة كانت شايلة بيتها على ضهرها ومش قادرة تسافر. بطتين عرضوا يطيروا بيها وهي ماسكة عصاية بسنّها بشرط تسكت. لما الغراب ناداها ملك السلاحف ردّت وفتحت بقها، فوقعت."
+  ],
+  [
+   "\"Why in the world do you walk sideways like that?\" said a Mother Crab to her son. \"You should always walk straight forward with your toes turned out.\" \"Show me how to walk, mother dear,\" answered the little Crab obediently, \"I want to learn.\" So the old Crab tried and tried to walk straight forward. But she could walk sideways only, like her son. And when she wanted to turn her toes out she tripped and fell on her nose.",
+   "أم السلطعون قالت لابنها امشي عدل مش بالعرض، فقال لها ورّيني. حاولت وحاولت، بس مقدرتش غير تمشي بالعرض زي ابنها، ووقعت على وشها."
+  ],
+  [
+   "A Fox one day spied a beautiful bunch of ripe grapes hanging from a vine trained along the branches of a tree. The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them. The bunch hung from a high branch, and the Fox had to jump for it. The first time he jumped he missed it by a long way. So he walked off a short distance and took a running leap at it, only to fall short once more. Again and again he tried, but in vain. Now he sat down and looked at the grapes in disgust. \"What a fool I am,\" he said. \"Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for.\" And off he walked very, very scornfully.",
+   "تعلب شاف عنقود عنب مستوي عالي على الشجرة وحاول يوصله كتير وما قدرش، ففي الآخر مشي وهو بيقول إن العنب حامي أصلاً ومش مستاهل."
+  ]
+ ],
+ "words": {
+  "kid": "جدي",
+  "flock": "قطيع",
+  "shepherd": "راعي",
+  "pasture": "مرعى",
+  "vine": "شجرة عنب متسلقة",
+  "ripe": "مستوي",
+  "bunch": "عنقود",
+  "juice": "عصير",
+  "watered": "سال لعابه",
+  "longingly": "بشوق",
+  "leap": "نطة",
+  "vain": "من غير فايدة",
+  "disgust": "قرف",
+  "fool": "أهبل",
+  "sour": "حامي",
+  "scornfully": "باحتقار"
+ },
+ "quiz": [
+  {
+   "q": "Why was the Kid alone in the field?",
+   "o": [
+    "He stayed behind to eat grass",
+    "His mother left him",
+    "The Wolf took him",
+    "He was lost in the woods"
+   ],
+   "a": 0,
+   "why": "الجدي رفض يمشي مع القطيع وفضل ياكل لوحده: The Kid kept on nibbling the grass and the flock went home."
+  },
+  {
+   "q": "What did the Kid ask the Wolf to do first?",
+   "o": [
+    "To pipe him a tune",
+    "To take him home",
+    "To find his mother",
+    "To wait for the dogs"
+   ],
+   "a": 0,
+   "why": "طلب من الذئب يعزف له لحن قبل ما ياكله: He asked the Wolf to pipe him a tune so he could dance."
+  },
+  {
+   "q": "Why did the Wolf run away?",
+   "o": [
+    "The Shepherd Dogs heard the piping",
+    "The Kid fought him",
+    "The shepherd came with a gun",
+    "He was not hungry"
+   ],
+   "a": 0,
+   "why": "الكلاب سمعت العزف وجريت وراه: The Dogs heard the song and raced back to the pasture."
+  },
+  {
+   "q": "What did the Tortoise want?",
+   "o": [
+    "To see the world",
+    "To find a new house",
+    "To learn to fly",
+    "To meet Jupiter"
+   ],
+   "a": 0,
+   "why": "كان عايز يشوف الدنيا زي باقي الحيوانات: He wanted to see the world too."
+  },
+  {
+   "q": "What did the Ducks tell the Tortoise to do?",
+   "o": [
+    "Hold a stick in his teeth and keep quiet",
+    "Jump on their backs",
+    "Walk faster",
+    "Hide in his shell"
+   ],
+   "a": 0,
+   "why": "يمسك عصاية بسنانه ويسكت: Take hold of this stick with your teeth and keep quiet."
+  },
+  {
+   "q": "Why did the Tortoise fall?",
+   "o": [
+    "He opened his mouth to speak",
+    "The stick broke",
+    "The wind was too strong",
+    "The Ducks dropped him"
+   ],
+   "a": 0,
+   "why": "فتح بقّه يتكلم فساب العصاية: As he opened his mouth he lost his hold on the stick."
+  },
+  {
+   "q": "What did the young Crab want to learn?",
+   "o": [
+    "To walk straight forward",
+    "To swim faster",
+    "To climb rocks",
+    "To hide in the sand"
+   ],
+   "a": 0,
+   "why": "عايز يتعلم يمشي عدل زي ما أمه قالت: He asked his mother to show him how to walk straight."
+  },
+  {
+   "q": "What happened to the old Crab?",
+   "o": [
+    "She could only walk sideways too",
+    "She learned to walk straight",
+    "She fell in the water",
+    "She ran away"
+   ],
+   "a": 0,
+   "why": "هي كمان مقدرتش غير تمشي بالعرض: She could walk sideways only, like her son."
+  }
+ ],
+ "tr": {
+  "There was once a little Kid whose growing horns made him think he was a grown-up Billy Goat and able to take care of himself.": "كان فيه مرة جدي صغير، القرون اللي بتبان له خلتوه يفتكر إنه تيس كبير قادر يعتني بنفسه.",
+  "So one evening when the flock started home from the pasture and his mother called, the Kid paid no heed and kept right on nibbling the tender grass.": "ففي مسا يوم من الأيام، لما القطيع بدأ يرجع من المرعى وأمه نادت عليه، الجدي ما اهتمش وفضل يقضم في العشب الطري.",
+  "A little later when he lifted his head, the flock was gone.": "بعد شوية لما رفع راسه، لقى القطيع مشي خلاص.",
+  "He was all alone.": "بقى لوحده خالص.",
+  "The sun was sinking.": "كانت الشمس بتغيب.",
+  "Long shadows came creeping over the ground.": "ظلال طويلة بدأت تزحف على الأرض.",
+  "A chilly little wind came creeping with them making scary noises in the grass.": "ريح باردة صغيرة جت تزحف معاهم وتعمل أصوات مخيفة في العشب.",
+  "The Kid shivered as he thought of the terrible Wolf.": "الجدي ارتجف لما فكر في الذئب المرعب.",
+  "Then he started wildly over the field, bleating for his mother.": "بعدها جري بجنون في الحقل وهو بيثغت وينادي أمه.",
+  "But not half-way, near a clump of trees, there was the Wolf!": "لكن قبل ما يوصل نص الطريق، جنب مجموعة شجر، كان فيه الذئب!",
+  "The Kid knew there was little hope for him.": "الجدي عرف إن الأمل فيه قليل.",
+  "\"Please, Mr. Wolf,\" he said trembling, \"I know you are going to eat me.": "«لو سمحت يا مستر ذئب،» قال وهو بيرتجف، «أنا عارف إنك هتاكلني.»",
+  "But first please pipe me a tune, for I want to dance and be merry as long as I can.\"": "«بس الأول اعزف لي لحن، عشان أنا عايز أرقص وأبسط نفسي على قد ما أقدر.»",
+  "The Wolf liked the idea of a little music before eating, so he struck up a merry tune and the Kid leaped and frisked gaily.": "الذئب عجبته فكرة إن يبقى فيه شوية موسيقى قبل الأكل، فعزف لحن مفرح والجدي قفز واتنطط بمرح.",
+  "Meanwhile, the flock was moving slowly homeward.": "في نفس الوقت، القطيع كان بيتحرك ببطء ناحية البيت.",
+  "In the still evening air the Wolf's piping carried far.": "في سكون المسا، صوت مزمار الذئب وصل بعيد.",
+  "The Shepherd Dogs pricked up their ears.": "كلاب الراعي رفعوا ودنهم.",
+  "They recognized the song the Wolf sings before a feast, and in a moment they were racing back to the pasture.": "عرفوا الأغنية اللي الذئب بيغنيها قبل الوليمة، وفي لحظة كانوا بيجروا راجعين للمرعى.",
+  "The Wolf's song ended suddenly, and as he ran, with the Dogs at his heels, he called himself a fool for turning piper to please a Kid, when he should have stuck to his butcher's trade.": "أغنية الذئب وقفت فجأة، وهو بيجري والكلاب وراه، قال إنه أهبل إنه بقى عازف عشان يرضي جدي، وكان المفروض يلتزم بمهنته كجزار.",
+  "The Tortoise, you know, carries his house on his back.": "السلحفاة، زي ما إنت عارف، شايلة بيتها على ضهرها.",
+  "No matter how hard he tries, he cannot leave home.": "مهما حاول قد إيه، ما يقدرش يسيب البيت.",
+  "They say that Jupiter punished him so, because he was such a lazy stay-at-home that he would not go to Jupiter's wedding, even when especially invited.": "بيقولوا إن زيوس عاقبه كده، لأنه كان كسول وملازم البيت لدرجة إنه رفض يروح فرح زيوس حتى لما اتعزم مخصوص.",
+  "After many years, Tortoise began to wish he had gone to that wedding.": "بعد سنين كتير، السلحفاة بدأت تتمنى إنها كانت راحت الفرح ده.",
+  "When he saw how gaily the birds flew about and how the Hare and the Chipmunk and all the other animals ran nimbly by, always eager to see everything there was to be seen, the Tortoise felt very sad and discontented.": "لما شاف الطيور بتطير بمرح، والأرنب والسنجاب وكل الحيوانات التانية بيجروا بخفة، دايمًا متلهفين يشوفوا كل حاجة، السلحفاة حسّت بحزن وعدم رضا.",
+  "He wanted to see the world too, and there he was with a house on his back and little short legs that could hardly drag him along.": "هو كمان كان عايز يشوف الدنيا، وهو قاعد ببيت على ضهره ورجلين قصيرين بالعافية يسحبوه.",
+  "One day he met a pair of Ducks and told them all his trouble.": "في يوم قابله بطتين وحكالهم على مشكلته كلها.",
+  "\"We can help you to see the world,\" said the Ducks.": "«إحنا نقدر نساعدك تشوف الدنيا،» قالت البطتين.",
+  "\"Take hold of this stick with your teeth and we will carry you far up in the air where you can see the whole countryside.": "«امسك العصاية دي بسنانك وإحنا هنطير بيك عالي في الهوا تشوف الريف كله.",
+  "But keep quiet or you will be sorry.\"": "بس اسكت خالص وإلا هتندم.»",
+  "The Tortoise was very glad indeed.": "السلحفاة كانت سعيدة جدًا.",
+  "He seized the stick firmly with his teeth, the two Ducks took hold of it one at each end, and away they sailed up toward the clouds.": "مسك العصاية بسنانها بقوة، والبطتين مسكوا فيها من الطرفين، وطاروا لفوق ناحية السحاب.",
+  "Just then a Crow flew by.": "في اللحظة دي غراب طار جنبهم.",
+  "He was very much astonished at the strange sight and cried: \"This must surely be the King of Tortoises!\"": "اندهش جدًا من المنظر الغريب وصاح: «ده أكيد ملك السلاحف!»",
+  "\"Why certainly----\" began the Tortoise.": "«طبعًا ليه لأ—» بدأ السلحفاة.",
+  "But as he opened his mouth to say these foolish words he lost his hold on the stick, and down he fell to the ground, where he was dashed to pieces on a rock.": "لكن أول ما فتح بقه يقول الكلمتين الحمق، ساب العصاية، ووقع على الأرض واتكسر على صخرة.",
+  "\"Why in the world do you walk sideways like that?\"": "«إيه اللي يخليك تمشي جانبي كده؟»",
+  "said a Mother Crab to her son.": "قالت أم سلطعون لابنها.",
+  "\"You should always walk straight forward with your toes turned out.\"": "«المفروض تمشي دايمًا لقدام مستقيم وأصابع رجلك مفرودة للخارج.»",
+  "\"Show me how to walk, mother dear,\" answered the little Crab obediently, \"I want to learn.\"": "«وريني إزاي أمشي يا أمي،» رد السلطعون الصغير بطاعة، «أنا عايز أتعلم.»",
+  "So the old Crab tried and tried to walk straight forward.": "فالأم حاولت وحاولت تمشي مستقيم لقدام.",
+  "But she could walk sideways only, like her son.": "بس ما كانتش تعرف تمشي غير جانبي، زي ابنها.",
+  "And when she wanted to turn her toes out she tripped and fell on her nose.": "ولما حاولت تلف أصابعها للخارج، اتعثرت ووقعت على وشها.",
+  "A Fox one day spied a beautiful bunch of ripe grapes hanging from a vine trained along the branches of a tree.": "يوم من الأيام تعلب شاف عنقود عنب حلو ومستوي متعلق في شجرة عنب متسلقة على فروع شجرة.",
+  "The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them.": "العنب شكله كان هيوقع من كتر العصير، وبق التعلب سال لعابه وهو بيبص عليه بشوق.",
+  "The bunch hung from a high branch, and the Fox had to jump for it.": "العنقود كان متعلق في فرع عالي، والتعلب كان لازم ينط عشان يوصله.",
+  "The first time he jumped he missed it by a long way.": "أول مرة نط، بعُد عنه بمسافة كبيرة.",
+  "So he walked off a short distance and took a running leap at it, only to fall short once more.": "فبعد شوية خطوات ورا واخد نفسه وجري ونط عليه، برضه ما وصلهوش.",
+  "Again and again he tried, but in vain.": "حاول تاني وتالت، بس من غير فايدة.",
+  "Now he sat down and looked at the grapes in disgust.": "في الآخر قعد يبص على العنب بقرف.",
+  "\"What a fool I am,\" he said.": "«أنا أهبل إزاي،» قال.",
+  "\"Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for.\"": "«أنا بتعب نفسي عشان عنقود عنب حامي مش مستاهل إني أبحلق فيه.»",
+  "And off he walked very, very scornfully.": "ومشي وهو باصص عليه باحتقار شديد."
+ }
+}

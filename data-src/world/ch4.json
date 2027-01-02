@@ -1,0 +1,122 @@
+{
+ "title": "أمريكا والخطأ",
+ "titleEn": "America and the Mistake",
+ "lines": [
+  [
+   "In America, they took a train across the country. The land was big, and the train was fast, but there were problems. One day a herd of bison crossed the line, and the train had to stop for three hours.",
+   ""
+  ],
+  [
+   "Then a band of men attacked the train. They climbed onto the roof, and they fought with the passengers. Fogg and Passepartout fought too, and at last the men ran away.",
+   ""
+  ],
+  [
+   "Passepartout was not with them at the end. He had jumped off the train to help a woman and her children, and the train left without him.",
+   ""
+  ],
+  [
+   "Fogg was quiet, but his face was white. \"We will wait for him,\" he said. \"We have no time, but we will wait.\" An hour later Passepartout came running down the line.",
+   ""
+  ],
+  [
+   "In England, Fix made a mistake. He arrested Fogg in Liverpool and took him to the police station. \"You are the man who robbed the bank,\" he said.",
+   ""
+  ],
+  [
+   "Fogg looked at him. \"You are wrong,\" he said. \"But it does not matter now. The ship has gone, and I have lost my bet.\"",
+   ""
+  ],
+  [
+   "Two hours later, the police came into the room. \"We have caught the real thief,\" they said. \"This man is free.\" Fix's face went red.",
+   ""
+  ],
+  [
+   "Fogg ran out of the station. He found a fast ship, and he paid the captain to take him to London. There was no time to sleep, and no time to eat.",
+   ""
+  ]
+ ],
+ "words": {
+  "herd": "قطيع",
+  "bison": "جاموس",
+  "attacked": "هجم على",
+  "passengers": "مسافرين",
+  "arrested": "قبض على",
+  "police station": "قسم البوليس",
+  "real": "حقيقي",
+  "free": "حر"
+ },
+ "quiz": [
+  {
+   "q": "Why did the train stop in America?",
+   "o": [
+    "A herd of bison crossed the line",
+    "The engine broke",
+    "There was snow",
+    "They reached the sea"
+   ],
+   "a": 0,
+   "why": "قطيع جاموس عدّى السكة، والقطر وقف تلات ساعات."
+  },
+  {
+   "q": "Why was Passepartout left behind?",
+   "o": [
+    "He jumped off to help a woman and her children",
+    "He was arrested",
+    "He got lost",
+    "He was asleep"
+   ],
+   "a": 0,
+   "why": "نط من القطر يساعد ست وعيالها، والقطر مشي من غيره."
+  },
+  {
+   "q": "Why did Fix arrest Fogg in Liverpool?",
+   "o": [
+    "He thought Fogg was the bank robber",
+    "Fogg had no ticket",
+    "Fogg hit a man",
+    "He wanted the bet money"
+   ],
+   "a": 0,
+   "why": "فيكس افتكر إن فوج هو اللي سرق البنك."
+  },
+  {
+   "q": "What did the police say two hours later?",
+   "o": [
+    "That they had caught the real thief and Fogg was free",
+    "That Fogg must pay",
+    "That the ship had sunk",
+    "That Fix was right"
+   ],
+   "a": 0,
+   "why": "قالوا إنهم مسكوا الحرامي الحقيقي وإن فوج حر."
+  }
+ ],
+ "tr": {
+  "In America, they took a train across the country.": "في أمريكا ركبوا قطر يعدّي البلد.",
+  "The land was big, and the train was fast, but there were problems.": "البلد كانت كبيرة والقطر سريع، بس كانت فيه مشاكل.",
+  "One day a herd of bison crossed the line, and the train had to stop for three hours.": "يوم من الأيام قطيع جاموس عدّى السكة، والقطر وقف تلات ساعات.",
+  "Then a band of men attacked the train.": "وبعدها جماعة رجالة هجمت على القطر.",
+  "They climbed onto the roof, and they fought with the passengers.": "طلعوا على السطح واتخانقوا مع المسافرين.",
+  "Fogg and Passepartout fought too, and at last the men ran away.": "فوج وباسبورتوه خاتموا كمان، وفي الآخر الرجالة جريوا.",
+  "Passepartout was not with them at the end.": "باسبورتوه ما كانش معاهم في الآخر.",
+  "He had jumped off the train to help a woman and her children, and the train left without him.": "كان نط من القطر يساعد ست وعيالها، والقطر مشي من غيره.",
+  "Fogg was quiet, but his face was white.": "فوج كان هادي، بس وشه كان أبيض.",
+  "\"We will wait for him,\" he said.": "«هنستناه،» قال.",
+  "\"We have no time, but we will wait.\"": "«مافيش وقت، بس هنستنى.»",
+  "An hour later Passepartout came running down the line.": "بعد ساعة باسبورتوه جه يجري على السكة.",
+  "In England, Fix made a mistake.": "في إنجلترا، فيكس غلط.",
+  "He arrested Fogg in Liverpool and took him to the police station.": "قبض على فوج في ليفربول وخده قسم البوليس.",
+  "\"You are the man who robbed the bank,\" he said.": "«إنت الراجل اللي سرق البنك،» قال.",
+  "Fogg looked at him.": "فوج بص له.",
+  "\"You are wrong,\" he said.": "«إنت غلطان،» قال.",
+  "\"But it does not matter now.": "«بس مش مهم دلوقتي.",
+  "The ship has gone, and I have lost my bet.\"": "السفينة مشيت، وأنا خسرت الرهان.»",
+  "Two hours later, the police came into the room.": "بعد ساعتين، البوليس دخل الأوضة.",
+  "\"We have caught the real thief,\" they said.": "«مسكنا الحرامي الحقيقي،» قالوا.",
+  "\"This man is free.\"": "«الراجل ده حر.»",
+  "Fix's face went red.": "وش فيكس احمرّ.",
+  "Fogg ran out of the station.": "فوج جري من القسم.",
+  "He found a fast ship, and he paid the captain to take him to London.": "لاقى سفينة سريعة، ودفع للكابتن يوصله لندن.",
+  "There was no time to sleep, and no time to eat.": "ما كانش فيه وقت ينام ولا وقت ياكل."
+ }
+}

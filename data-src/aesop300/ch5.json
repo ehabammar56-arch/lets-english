@@ -1,0 +1,97 @@
+{
+ "title": "حكايات الحكمة (5)",
+ "titleEn": "Stories About Wisdom (5)",
+ "lines": [
+  [
+   "The hungry but unsuspecting Fox, went around the tree as he was told, and in a twinkling the Dog had seized him.",
+   "كلب وديك صحاب سافروا يشوفوا الدنيا وباتوا جنب شجرة. الصبح صاح الديك فصحّى الثعلب، فحاول الثعلب يخدعه بالكلام المعسول، فرد عليه الديك إن البواب بتاعه تحت الشجرة، فطلع الكلب وخد الثعلب."
+  ],
+  [
+   "The Mice once called a meeting to decide on a plan to free themselves of their enemy, the Cat. At least they wished to find some way of knowing when she was coming, so they might have time to run away. Indeed, something had to be done, for they lived in such constant fear of her claws that they hardly dared stir from their dens by night or day. Many plans were discussed, but none of them was thought good enough. At last a very young Mouse got up and said: \"I have a plan that seems very simple, but I know it will be successful. All we have to do is to hang a bell about the Cat's neck. When we hear the bell ringing we will know immediately that our enemy is coming.\" All the Mice were much surprised that they had not thought of such a plan before. But in the midst of the rejoicing over their good fortune, an old Mouse arose and said: \"I will say that the plan of the young Mouse is very good. But let me ask one question: Who will bell the Cat?\" a different matter to do it.",
+   "الفيران اتعملوا اجتماع يدبروا خطة يهربوا بيها من القطة. واحد صغير قال نعلّق جرز في رقبتها، والكل فرح، لحد ما واحد عجوز سأل: مين اللي هيعلق الجرز؟"
+  ],
+  [
+   "A certain Father had a family of Sons, who were forever quarreling among themselves. No words he could say did the least good, so he cast about in his mind for some very striking example that should make them see that discord would lead them to misfortune. One day when the quarreling had been much more violent than usual and each of the Sons was moping in a surly manner, he asked one of them to bring him a bundle of sticks.",
+   "أب عنده ولاد بيتخانقوا على طول، فجاب حزمة عيش وخلاهم يحاولوا يكسروها وكلهم فشلوا، وبعدين فكّها واداهم عود عود فكسروها بسهولة، وقالهم: إنتو كده، لو اتحدتوا محدش يقدر عليكم."
+  ]
+ ],
+ "words": {
+  "ox": "تور",
+  "frog": "ضفدع",
+  "bell": "جرز",
+  "mice": "فيران",
+  "bundle": "حزمة",
+  "sticks": "عصي",
+  "quarreling": "بيتخانقوا",
+  "discord": "خلاف",
+  "misfortune": "سوء حظ",
+  "surly": "متجهم",
+  "untied": "فكّ",
+  "injure": "يأذي",
+  "divided": "متفرقين",
+  "striking": "لافت"
+ },
+ "quiz": [
+  {
+   "q": "Why did the Fox go round the tree?",
+   "o": [
+    "Because the Cock told him the porter would let him in",
+    "Because he was looking for food",
+    "Because the Dog was behind him",
+    "Because he was afraid"
+   ],
+   "a": 0,
+   "why": "التعلب صدّق كلام الديك وراح للباب، فالكلب مسكه في لحظة."
+  },
+  {
+   "q": "What was the only plan the Mice could think of?",
+   "o": [
+    "To hang a bell on the Cat",
+    "To move to another house",
+    "To fight the Cat together",
+    "To ask the Cat to leave"
+   ],
+   "a": 0,
+   "why": "كل الخطط اتفقت على فكرة الجرس في رقبة القطة."
+  },
+  {
+   "q": "What did the Father do with the bundle of sticks?",
+   "o": [
+    "He gave it to his sons to break",
+    "He burned it",
+    "He sold it",
+    "He hid it"
+   ],
+   "a": 0,
+   "why": "الأب جاب حزمة عصي واداها لولاده يحاولوا يكسروها."
+  },
+  {
+   "q": "What did the sons find out about the bundle?",
+   "o": [
+    "None of them could break it",
+    "It broke easily",
+    "It was too light",
+    "It was made of one stick"
+   ],
+   "a": 0,
+   "why": "كل واحد حاول بأقصى قوته ومحدش قدر يكسره."
+  }
+ ],
+ "tr": {
+  "The hungry but unsuspecting Fox, went around the tree as he was told, and in a twinkling the Dog had seized him.": "الثعلب الجعان اللي مش شاكك في حاجة لف حوالين الشجرة زي ما اتقاله، وفي لمح البصر الكلب أمسكه.",
+  "The Mice once called a meeting to decide on a plan to free themselves of their enemy, the Cat.": "الفئران عملوا مرة اجتماع عشان يقرروا خطة يتخلصوا بيها من عدوهم القطة.",
+  "At least they wished to find some way of knowing when she was coming, so they might have time to run away.": "على الأقل كانوا عايزين يلاقوا طريقة يعرفوا بيها هي جاية إمتى، عشان يلاقوا وقت يهربوا.",
+  "Indeed, something had to be done, for they lived in such constant fear of her claws that they hardly dared stir from their dens by night or day.": "فعلًا لازم يتعمل حاجة، لأنهم عايشين في خوف دايم من مخالبها لدرجة إنهم بالعافية يتجرأوا يتحركوا من جحرهم ليل أو نهار.",
+  "Many plans were discussed, but none of them was thought good enough.": "اتناقشت خطط كتير، بس مفيش واحدة منهم اتشافت كفاية.",
+  "At last a very young Mouse got up and said: \"I have a plan that seems very simple, but I know it will be successful.": "في الآخر فار صغير جدًا قام وقال: «عندي خطة شكلها بسيط جدًا، بس أنا عارف إنها هتنجح.",
+  "All we have to do is to hang a bell about the Cat's neck.": "كل اللي علينا نعمله إننا نعلّق جرس في رقبة القطة.",
+  "When we hear the bell ringing we will know immediately that our enemy is coming.\"": "لما نسمع الجرس بيرن هنعرف فورًا إن عدونا جاي.»",
+  "All the Mice were much surprised that they had not thought of such a plan before.": "كل الفئران اندهشوا إنهم ما فكروش في خطة زي دي قبل كده.",
+  "But in the midst of the rejoicing over their good fortune, an old Mouse arose and said: \"I will say that the plan of the young Mouse is very good.": "بس في وسط الفرح بالحظ الحلو، فار عجوز قام وقال: «أنا هقول إن خطة الفار الصغير حلوة جدًا.",
+  "But let me ask one question: Who will bell the Cat?\"": "بس خلوني أسأل سؤال واحد: مين اللي هيعلّق الجرس في القطة؟»",
+  "a different matter to do it.": "ده كلام تاني خالص لما تيجي تعمله.",
+  "A certain Father had a family of Sons, who were forever quarreling among themselves.": "كان فيه أب عنده ولاد، وكانوا على طول بيتخانقوا مع بعض.",
+  "No words he could say did the least good, so he cast about in his mind for some very striking example that should make them see that discord would lead them to misfortune.": "كلامه ما كانش بينفع خالص، ففضل يفكر في مثال قوي يوريهم إن الخلاف هيوصلهم لسوء حال.",
+  "One day when the quarreling had been much more violent than usual and each of the Sons was moping in a surly manner, he asked one of them to bring him a bundle of sticks.": "يوم من الأيام والخناق كان أشد من العادة وكل واحد من الولاد قاعد متجهم، طلب من واحد فيهم يجيبله حزمة عصي."
+ }
+}

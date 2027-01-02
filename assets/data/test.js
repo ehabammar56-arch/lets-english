@@ -1,0 +1,70 @@
+/* Let's English — level test bank (58 questions, bands 1-5). Original items. */
+window.HEKAYA_TEST = [
+  /* ---------- band 1 : A1 ---------- */
+  { d: 1, t: 'g', q: "She ___ a teacher.", o: ["is", "are", "am", "be"], a: 0, why: "مع she بنستخدم is." },
+  { d: 1, t: 'g', q: "I ___ coffee every morning.", o: ["drink", "drinks", "drinking", "drank"], a: 0, why: "مع I بنستخدم الفعل زي ما هو: drink." },
+  { d: 1, t: 'g', q: "___ is your name?", o: ["What", "Who", "Where", "When"], a: 0, why: "بنسأل عن الاسم بـ What." },
+  { d: 1, t: 'v', q: "معنى كلمة big إيه؟", o: ["كبير", "صغير", "سريع", "جديد"], a: 0, why: "big = كبير." },
+  { d: 1, t: 'g', q: "He ___ two brothers.", o: ["has", "have", "is", "are"], a: 0, why: "مع he بنقول has." },
+  { d: 1, t: 'g', q: "The cat is ___ the table. (تحت)", o: ["under", "on", "in", "at"], a: 0, why: "under = تحت." },
+  { d: 1, t: 'g', q: "___ you like tea?", o: ["Do", "Does", "Is", "Are"], a: 0, why: "سؤال في المضارع مع you يبدأ بـ Do." },
+  { d: 1, t: 'v', q: "معنى كلمة hungry إيه؟", o: ["جعان", "عطشان", "تعبان", "مبسوط"], a: 0, why: "hungry = جعان." },
+  { d: 1, t: 'g', q: "She ___ in Cairo.", o: ["lives", "live", "living", "lived"], a: 0, why: "مع she الفعل بياخد s: lives." },
+  { d: 1, t: 'l', say: "I would like a cup of tea.", q: "الجملة دي معناها إيه؟", o: ["عايز كوباية شاي", "شربت شاي", "مش عايز شاي", "فين الشاي؟"], a: 0, why: "I would like = عايز / أرغب في." },
+  { d: 1, t: 'r', q: "اقرا: «Omar opens the shop at six. He makes coffee.» — عمر بيعمل إيه؟", o: ["Coffee", "Bread", "Tea only", "Nothing"], a: 0, why: "He makes coffee." },
+  { d: 1, t: 'g', q: "There ___ two chairs in the room.", o: ["are", "is", "be", "was"], a: 0, why: "الجمع (two chairs) بياخد are." },
+
+  /* ---------- band 2 : A2 ---------- */
+  { d: 2, t: 'g', q: "They ___ to Alexandria last summer.", o: ["went", "go", "have gone", "going"], a: 0, why: "last summer = ماضي بسيط: went." },
+  { d: 2, t: 'g', q: "I have lived here ___ 2019.", o: ["since", "for", "from", "during"], a: 0, why: "since مع نقطة زمن محددة، for مع مدة." },
+  { d: 2, t: 'g', q: "She is ___ than her sister.", o: ["taller", "tall", "tallest", "more tall"], a: 0, why: "المقارنة بين اتنين: taller than." },
+  { d: 2, t: 'v', q: "معنى borrow إيه؟", o: ["يستعير", "يشتري", "يبيع", "ينسى"], a: 0, why: "borrow = يستعير، lend = يعير." },
+  { d: 2, t: 'g', q: "If it rains, we ___ at home.", o: ["will stay", "stayed", "would stay", "stay"], a: 0, why: "الشرط الأول: if + مضارع، will + مصدر." },
+  { d: 2, t: 'g', q: "There isn't ___ milk in the fridge.", o: ["any", "some", "many", "a"], a: 0, why: "في النفي بنستخدم any." },
+  { d: 2, t: 'l', say: "The train leaves at ten past seven.", q: "القطار بيقوم إمتى؟", o: ["سبعة وعشر", "سبعة إلا عشر", "عشرة وسبع", "سبعة بالظبط"], a: 0, why: "ten past seven = سبعة وعشر دقايق." },
+  { d: 2, t: 'g', q: "I'm looking ___ my keys.", o: ["for", "at", "after", "up"], a: 0, why: "look for = يدور على." },
+  { d: 2, t: 'v', q: "معنى quiet إيه؟", o: ["هادي", "سريع", "غالي", "بعيد"], a: 0, why: "quiet = هادي." },
+  { d: 2, t: 'g', q: "We ___ dinner when the phone rang.", o: ["were having", "had", "have", "having"], a: 0, why: "حدث بيستمر في الماضي: were having." },
+  { d: 2, t: 'r', q: "اقرا: «Nader bought a blue dress for his daughter. It cost two hundred pounds.» — بكام؟", o: ["Two hundred pounds", "Two pounds", "Twenty pounds", "It was free"], a: 0, why: "It cost two hundred pounds." },
+  { d: 2, t: 'g', q: "He ___ his phone on the stairs yesterday.", o: ["dropped", "drops", "dropping", "drop"], a: 0, why: "yesterday = ماضي: dropped." },
+
+  /* ---------- band 3 : B1 ---------- */
+  { d: 3, t: 'g', q: "I have ___ finished the report.", o: ["just", "yet", "still", "ago"], a: 0, why: "just + present perfect = لسه خلصت حالًا." },
+  { d: 3, t: 'g', q: "She asked me where I ___.", o: ["lived", "live", "living", "lives"], a: 0, why: "في الكلام المنقول بنرجع زمن الفعل خطوة: lived." },
+  { d: 3, t: 'g', q: "The book ___ by a famous writer.", o: ["was written", "wrote", "is writing", "writes"], a: 0, why: "المبني للمجهول: was written." },
+  { d: 3, t: 'v', q: "معنى deadline إيه؟", o: ["آخر موعد للتسليم", "سعر", "عقد", "عنوان"], a: 0, why: "deadline = آخر موعد." },
+  { d: 3, t: 'g', q: "He's used to ___ early.", o: ["waking up", "wake up", "woke up", "wakes up"], a: 0, why: "be used to + ing." },
+  { d: 3, t: 'g', q: "Unless you study, you ___.", o: ["will fail", "fail", "failed", "would fail"], a: 0, why: "Unless = if not، والنتيجة will fail." },
+  { d: 3, t: 'g', q: "It's the best film I ___.", o: ["have ever seen", "ever saw", "have never seen", "saw ever"], a: 0, why: "أفضل شيء شفته في حياتي: have ever seen." },
+  { d: 3, t: 'l', say: "I'd rather stay at home tonight than go out.", q: "المعنى إيه؟", o: ["أفضّل أقعد البيت النهاردة بدل ما أخرج", "لازم أخرج النهاردة", "هخرج بالليل", "مش عارف أخرج ولا لأ"], a: 0, why: "I'd rather A than B = أفضل A عن B." },
+  { d: 3, t: 'v', q: "معنى refuse إيه؟", o: ["يرفض", "يوافق", "يطلب", "يعيد"], a: 0, why: "refuse = يرفض." },
+  { d: 3, t: 'g', q: "She suggested ___ a taxi.", o: ["taking", "to take", "take", "took"], a: 0, why: "suggest + ing." },
+  { d: 3, t: 'g', q: "By the time we arrived, the film ___.", o: ["had started", "started", "has started", "starts"], a: 0, why: "حاجة حصلت قبل حاجة في الماضي: had started." },
+  { d: 3, t: 'r', q: "اقرا: «Amr wrote three rules above his desk: work starts at nine and finishes at five.» — ليه كتب القواعد؟", o: ["عشان يفصل الشغل عن حياته", "عشان يفتكر الأرقام", "عشان مديره طلب", "عشان يبيع المكتب"], a: 0, why: "القواعد كانت لتنظيم الوقت والحدود." },
+
+  /* ---------- band 4 : B2 ---------- */
+  { d: 4, t: 'g', q: "Had I known, I ___ differently.", o: ["would have acted", "would act", "acted", "will act"], a: 0, why: "الشرط الثالث المقلوب: Had I known → would have acted." },
+  { d: 4, t: 'g', q: "The report, ___ was published in March, changed the debate.", o: ["which", "that", "who", "what"], a: 0, why: "الوصف غير المحدد بعد فاصلة بياخد which." },
+  { d: 4, t: 'v', q: "معنى mitigation إيه؟", o: ["تخفيف", "تفاقم", "قياس", "تمويل"], a: 0, why: "mitigation = تخفيف الأثر." },
+  { d: 4, t: 'g', q: "She's considered ___ one of the best translators.", o: ["to be", "being", "be", "as being"], a: 0, why: "consider + to be." },
+  { d: 4, t: 'g', q: "Despite ___ hard, he failed.", o: ["working", "work", "he worked", "to work"], a: 0, why: "Despite + ing." },
+  { d: 4, t: 'g', q: "The council admitted that twelve percent of shops ___ permanently.", o: ["had closed", "closed", "has closed", "close"], a: 0, why: "قبل حدث في الماضي: had closed." },
+  { d: 4, t: 'v', q: "معنى arguably إيه؟", o: ["يمكن القول إن", "بالتأكيد", "للأسف", "بصراحة"], a: 0, why: "arguably = يمكن القول/على الأرجح." },
+  { d: 4, t: 'l', say: "The proposal was turned down on the grounds that it was too costly.", q: "المعنى إيه؟", o: ["رُفض المقترح لأنه غالي", "اتقبل المقترح", "المقترح لسه بيتناقش", "المقترح رخيص"], a: 0, why: "turn down = يرفض، on the grounds that = بحجة أن." },
+  { d: 4, t: 'g', q: "It's high time we ___ this problem seriously.", o: ["took", "take", "taken", "will take"], a: 0, why: "It's high time + ماضي بسيط." },
+  { d: 4, t: 'g', q: "Not only ___ late, but he also forgot the file.", o: ["was he", "he was", "he is", "is he"], a: 0, why: "بعد Not only في الأول بنقلب: was he." },
+  { d: 4, t: 'g', q: "The more you practise, ___ you become.", o: ["the better", "better", "the best", "more better"], a: 0, why: "the more … the better." },
+  { d: 4, t: 'r', q: "اقرا: «The wall would protect the houses but leave the harbour outside. The fishermen objected.» — اعتراضهم كان إيه؟", o: ["إنهم آخر من يتحمي", "إن الحيطة غالية", "إن المية هتنزل", "إن المدرسة هتقفل"], a: 0, why: "المرسى برة الحيطة، يعني الصيادين مش محميين." },
+
+  /* ---------- band 5 : C1 ---------- */
+  { d: 5, t: 'g', q: "Were it not for her insistence, the archive ___ abandoned.", o: ["would have been", "would be", "was", "had been"], a: 0, why: "شرط مقلوب عن الماضي: would have been." },
+  { d: 5, t: 'v', q: "معنى prescient إيه؟", o: ["مُستشرف للمستقبل", "متأخر", "متشكك", "مهمل"], a: 0, why: "prescient = بيحس بالمستقبل قبل حدوثه." },
+  { d: 5, t: 'g', q: "The committee's decision, however ___ it may seem, was deliberate.", o: ["arbitrary", "arbitrarily", "arbitrariness", "arbitrate"], a: 0, why: "بعد however محتاج صفة: arbitrary." },
+  { d: 5, t: 'g', q: "He spoke as though he ___ the answer all along.", o: ["had known", "knew", "knows", "has known"], a: 0, why: "as though + ماضي تام للتخيل عن الماضي: had known." },
+  { d: 5, t: 'g', q: "___ having been warned twice, they proceeded.", o: ["Notwithstanding", "However", "Despite of", "Although"], a: 0, why: "Notwithstanding = على الرغم من، وبتيجي قبل الاسم." },
+  { d: 5, t: 'v', q: "معنى reconcile إيه؟", o: ["يوفّق بين", "يرفض", "يقارن", "يعيد"], a: 0, why: "reconcile = يوفّق بين رأيين أو موقفين." },
+  { d: 5, t: 'l', say: "Her argument, though elegantly framed, rests on a false premise.", q: "المعنى إيه؟", o: ["حجتها أنيقة الشكل بس مبنية على افتراض غلط", "حجتها قوية وصحيحة", "هي مش فاهمة الموضوع", "الحجة طويلة أوي"], a: 0, why: "rests on a false premise = مبنية على مقدمة غلط." },
+  { d: 5, t: 'g', q: "Scarcely ___ the room when the phone rang.", o: ["had she entered", "she entered", "she had entered", "did she enter"], a: 0, why: "بعد Scarcely بنقلب: had she entered." },
+  { d: 5, t: 'g', q: "The findings ___ to be replicated before any conclusion is drawn.", o: ["need", "needs", "needing", "is needing"], a: 0, why: "findings جمع → need." },
+  { d: 5, t: 'r', q: "اقرا: «Preservation is not the same as transmission.» — المعنى إيه؟", o: ["الحفظ مش زي إنك تنقل الحكاية للناس", "الحفظ أهم من كل حاجة", "التراث مينفعش يتحفظ", "الأرشيف لازم يتقفل"], a: 0, why: "حفظ الشيء مش معناه إنه اتورّث واتنقل." }
+];

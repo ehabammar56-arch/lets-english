@@ -1,0 +1,130 @@
+{
+ "title": "بوكاهونتاس",
+ "titleEn": "Pocahontas",
+ "lines": [
+  [
+   "There was once a very brave man whose name was John Smith. He came to this country many years ago, when there were great woods everywhere, and many wild beasts and Indians. Many tales are told of his adventures, some of them true and some of them untrue.",
+   ""
+  ],
+  [
+   "The most famous of all these is the following:-- One day when Smith was in the woods, some Indians came upon him, and made him their prisoner. They led him to their king, and in a short time they made ready to put him to death.",
+   ""
+  ],
+  [
+   "A large stone was brought in, and Smith was made to lie down with his head on it. Then two tall Indians with big clubs in their hands came forward. The king and all his great men stood around to see. The Indians raised their clubs.",
+   ""
+  ],
+  [
+   "In another moment they would fall on Smith's head. But just then a little Indian girl rushed in. She was the daughter of the king, and her name was Pocahontas.",
+   ""
+  ],
+  [
+   "She ran and threw herself between Smith and the uplifted clubs. She clasped Smith's head with her arms. She laid her own head upon his.",
+   ""
+  ],
+  [
+   "\"O father!\" she cried, \"spare this man's life. I am sure he has done you no harm, and we ought to be his friends.\"",
+   ""
+  ],
+  [
+   "The men with the clubs could not strike, for they did not want to hurt the child. The king at first did not know what to do. Then he spoke to some of his warriors, and they lifted Smith from the ground.",
+   ""
+  ],
+  [
+   "They untied the cords from his wrists and feet, and set him free. The next day the king sent Smith home; and several Indians went with him to protect him from harm.",
+   ""
+  ],
+  [
+   "After that, as long as she lived, Pocahontas was the friend of the white men, and she did a great many things to help them.",
+   ""
+  ]
+ ],
+ "words": {
+  "brave": "شجاع",
+  "woods": "غابة",
+  "wild beasts": "وحوش برية",
+  "tales": "حكايات",
+  "adventures": "مغامرات",
+  "prisoner": "أسير",
+  "stone": "حجر",
+  "clubs": "دبابيس / عصي تقيلة",
+  "uplifted": "مرفوعة",
+  "clasped": "حضنت",
+  "warriors": "محاربين",
+  "cords": "حبال",
+  "wrists": "معصمين",
+  "protect": "يحمي"
+ },
+ "quiz": [
+  {
+   "q": "Who made John Smith a prisoner?",
+   "o": [
+    "Some Indians",
+    "The king of England",
+    "His own soldiers",
+    "A hunter"
+   ],
+   "a": 0,
+   "why": "هنود طلعوا عليه في الغابة ومسكوه أسير."
+  },
+  {
+   "q": "What did the Indians prepare to do to Smith?",
+   "o": [
+    "To put him to death on a stone",
+    "To sell him",
+    "To send him home",
+    "To make him their king"
+   ],
+   "a": 0,
+   "why": "جهزوا يقتلوه، وجابوا حجر كبير وراسه عليه."
+  },
+  {
+   "q": "Who rushed in to save Smith?",
+   "o": [
+    "The king's daughter, Pocahontas",
+    "His brother",
+    "An English soldier",
+    "The king"
+   ],
+   "a": 0,
+   "why": "بنت الملك بوكاهونتاس جريت ورمت نفسها بينه وبين الدبابيس."
+  },
+  {
+   "q": "What did the king do in the end?",
+   "o": [
+    "He set Smith free and sent him home",
+    "He killed Smith",
+    "He kept him as a servant",
+    "He sent him to another country"
+   ],
+   "a": 0,
+   "why": "فكوا الحبال عنه وسابوه، وبعتوه بيته تاني يوم."
+  }
+ ],
+ "tr": {
+  "There was once a very brave man whose name was John Smith.": "كان فيه مرة راجل شجاع جدًا اسمه جون سميث.",
+  "He came to this country many years ago, when there were great woods everywhere, and many wild beasts and Indians.": "جه البلد دي من سنين كتير، لما كانت الغابات في كل حتة وكان فيه وحوش برية وهنود كتير.",
+  "Many tales are told of his adventures, some of them true and some of them untrue.": "بيتحكي عنه مغامرات كتير، بعضها حقيقي وبعضها لأ.",
+  "They led him to their king, and in a short time they made ready to put him to death.": "ودّوه لملكهم، وبعد شوية جهزوا نفسهم يقتلوه.",
+  "A large stone was brought in, and Smith was made to lie down with his head on it.": "جابوا حجر كبير وخلّوا سميث ينام وراسه عليه.",
+  "Then two tall Indians with big clubs in their hands came forward.": "وبعدها اتقدم هندي طويلين شايلين دبابيس كبيرة في إيديهم.",
+  "The king and all his great men stood around to see.": "الملك وكل كباره وقفوا حواليه يتفرجوا.",
+  "The Indians raised their clubs.": "الهنود رفعوا الدبابيس.",
+  "In another moment they would fall on Smith's head.": "وفي لحظة كانت هتنزل على راس سميث.",
+  "But just then a little Indian girl rushed in.": "بس في اللحظة دي دخلت جري بنت هندية صغيرة.",
+  "She was the daughter of the king, and her name was Pocahontas.": "كانت بنت الملك واسمها بوكاهونتاس.",
+  "She ran and threw herself between Smith and the uplifted clubs.": "جريت ورمت نفسها بين سميث والدبابيس المرفوعة.",
+  "She clasped Smith's head with her arms.": "حضنت راس سميث بإيديها.",
+  "She laid her own head upon his.": "وحطت راسها على راسه.",
+  "\"O father!\"": "«يا أبويا!»",
+  "I am sure he has done you no harm, and we ought to be his friends.\"": "أنا متأكدة إنه ما أذاكش، ولازم نبقى أصحابه.»",
+  "The men with the clubs could not strike, for they did not want to hurt the child.": "الرجالة اللي شايلين الدبابيس ما قدروش يضربوا، لأنهم ما كانوش عايزين يأذوا البنت.",
+  "The king at first did not know what to do.": "الملك في الأول ما كانش عارف يعمل إيه.",
+  "Then he spoke to some of his warriors, and they lifted Smith from the ground.": "وبعدها كلم شوية من محاربيه، ورفعوا سميث من على الأرض.",
+  "They untied the cords from his wrists and feet, and set him free.": "فكوا الحبال من إيديه ورجليه وسابوه.",
+  "The next day the king sent Smith home; and several Indians went with him to protect him from harm.": "تاني يوم الملك بعت سميث لبيته، وكام هندي مشيوا معاه يحموه.",
+  "After that, as long as she lived, Pocahontas was the friend of the white men, and she did a great many things to help them.": "بعد كده، وطول ما كانت عايشة، بوكاهونتاس كانت صاحبة الرجال البيض، وعملت حاجات كتير تساعدهم.",
+  "The most famous of all these is the following:-- One day when Smith was in the woods, some Indians came upon him, and made him their prisoner.": "أشهر واحدة فيهم هي دي:— يوم من الأيام وهو في الغابة، طلع عليه هنود ومسكوه أسير.",
+  "she cried, \"spare this man's life.": "صرخت: «سيب الراجل ده يعيش."
+ }
+}

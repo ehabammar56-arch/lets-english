@@ -1,0 +1,122 @@
+{
+ "title": "روح الكريسماس اللي جاي (14)",
+ "titleEn": "The Third Spirit (14)",
+ "lines": [
+  [
+   "He turned his face to the sky and asked, with all his heart, for one more chance to live. Scrooge woke up in his own bed. The sun was shining through the window, and the room was warm.",
+   ""
+  ],
+  [
+   "He sat up and touched his arms and his face. He was alive, and it was Christmas morning. \"The spirits did it all in one night!\"",
+   ""
+  ],
+  [
+   "he said, and he laughed out loud. \"They can do anything!\" He jumped out of bed and took his own hands and danced around the room.",
+   ""
+  ],
+  [
+   "The bed curtains, the window, the table, the chair: everything was his again, and everything was new. He had been given a second chance, and he knew it. He jumped out of bed and put on his best clothes.",
+   ""
+  ],
+  [
+   "Then he opened the window and called to a boy in the street below. \"Do you know the turkey in the shop at the corner?\" he cried.",
+   ""
+  ],
+  [
+   "\"The big one? Go and buy it for me, and I will give you a shilling. Come back in five minutes and I will give you half a crown!\"",
+   ""
+  ],
+  [
+   "The boy ran, and Scrooge waited at the window and laughed. He had never sent a turkey to anybody in his life. He wrote Bob Cratchit's name on the paper and told the man to take the bird to Camden Town, and he paid for a cab so that it would arrive quickly.",
+   ""
+  ],
+  [
+   "He put on his coat and went out into the street, and the cold air felt good on his face. He had walked down this street every day for years, but he had never looked at it before. The shops were open, the children were playing in the snow, and the whole city was busy and happy.",
+   ""
+  ]
+ ],
+ "words": {
+  "hood": "قلنسوة",
+  "churchyard": "مقابر",
+  "funeral": "جنازة",
+  "knees": "ركب",
+  "begged": "توسل",
+  "grass": "عشب",
+  "stone": "حجر",
+  "owing": "مستحق",
+  "curtain": "ستارة",
+  "silently": "بصمت"
+ },
+ "quiz": [
+  {
+   "q": "What did Scrooge ask for with all his heart?",
+   "o": [
+    "One more chance to live",
+    "A bag of gold",
+    "A new house",
+    "To see Marley again"
+   ],
+   "a": 0,
+   "why": "طلب من كل قلبه فرصة تانية يعيش."
+  },
+  {
+   "q": "Where did Scrooge wake up?",
+   "o": [
+    "In his own bed, on Christmas morning",
+    "In the graveyard",
+    "In Bob's house",
+    "In Fred's house"
+   ],
+   "a": 0,
+   "why": "صحى في سريره، والشمس بتلمع، وكان صباح يوم الكريسماس."
+  },
+  {
+   "q": "What did Scrooge do when he found himself alive?",
+   "o": [
+    "He jumped out of bed and danced around the room",
+    "He called for the doctor",
+    "He went back to sleep",
+    "He cried for hours"
+   ],
+   "a": 0,
+   "why": "نط من السرير ورقص في الأوضة من الفرح."
+  },
+  {
+   "q": "What did he say about the spirits?",
+   "o": [
+    "\"They did it all in one night!\"",
+    "\"They were only a dream.\"",
+    "\"They will come again.\"",
+    "\"They were unkind.\""
+   ],
+   "a": 0,
+   "why": "صرخ: The spirits did it all in one night!"
+  }
+ ],
+ "tr": {
+  "He turned his face to the sky and asked, with all his heart, for one more chance to live.": "لف وشه للسما وطلب من كل قلبه فرصة تانية يعيش.",
+  "Scrooge woke up in his own bed.": "سكروج صحى في سريره هو.",
+  "The sun was shining through the window, and the room was warm.": "الشمس كانت بتلمع من الشباك، والأوضة كانت دافية.",
+  "He sat up and touched his arms and his face.": "قعد وشد دراعاته ووشه بإيديه.",
+  "He was alive, and it was Christmas morning.": "كان عايش، وكان صباح يوم الكريسماس.",
+  "\"The spirits did it all in one night!\"": "«الأرواح عملوا كل ده في ليلة واحدة!»",
+  "he said, and he laughed out loud.": "قال وضحك بصوت عالي.",
+  "\"They can do anything!\"": "«هما يقدروا يعملوا أي حاجة!»",
+  "He jumped out of bed and took his own hands and danced around the room.": "نط من السرير ومسك إيديه في بعض ورقص في الأوضة.",
+  "The bed curtains, the window, the table, the chair: everything was his again, and everything was new.": "ستاير السرير، الشباك، الطربيزة، الكرسي: كل حاجة بقت بتاعته تاني، وكل حاجة بقت جديدة.",
+  "He had been given a second chance, and he knew it.": "اتاداله فرصة تانية، وكان عارف كده.",
+  "He jumped out of bed and put on his best clothes.": "نط من السرير ولبس أحلى هدومه.",
+  "Then he opened the window and called to a boy in the street below.": "بعدها فتح الشباك ونادى ولد في الشارع تحت.",
+  "\"Do you know the turkey in the shop at the corner?\"": "«تعرف الديك الرومي اللي في الدكان اللي على الناصية؟»",
+  "he cried.": "صرخ.",
+  "\"The big one?": "«الكبير؟",
+  "Go and buy it for me, and I will give you a shilling.": "روح اشتريه لي، وأنا هديك شلن.",
+  "Come back in five minutes and I will give you half a crown!\"": "ارجع في خمس دقايق وأنا هديك نص كراون!»",
+  "The boy ran, and Scrooge waited at the window and laughed.": "الولد جري، وسكروج استنى عند الشباك وضحك.",
+  "He had never sent a turkey to anybody in his life.": "عمره ما بعت ديك رومي لحد في حياته.",
+  "He wrote Bob Cratchit's name on the paper and told the man to take the bird to Camden Town, and he paid for a cab so that it would arrive quickly.": "كتب اسم بوب كراتشيت على الورقة وقال للراجل ياخد الطير لكامدن تاون، ودفع عربية أجرة عشان يوصل بسرعة.",
+  "He put on his coat and went out into the street, and the cold air felt good on his face.": "لبس بالطوه وخرج للشارع، والهوا البارد كان حلو على وشه.",
+  "He had walked down this street every day for years, but he had never looked at it before.": "كان بيمشي في الشارع ده كل يوم لسنين، بس عمره ما بص عليه قبل كده.",
+  "The shops were open, the children were playing in the snow, and the whole city was busy and happy.": "الدكاكين كانت مفتوحة، والعيال بتلعب في التلج، والمدينة كلها كانت مشغولة ومبسوطة."
+ }
+}

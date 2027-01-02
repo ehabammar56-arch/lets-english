@@ -1,0 +1,180 @@
+{
+ "title": "حكايات الحكمة",
+ "titleEn": "Stories About Wisdom",
+ "lines": [
+  [
+   "An Ox came down to a reedy pool to drink. As he splashed heavily into the water, he crushed a young Frog into the mud. The old Frog soon missed the little one and asked his brothers and sisters what had become of him. \"A great big monster,\" said one of them, \"stepped on little brother with one of his huge feet!\" \"Big, was he!\" said the old Frog, puffing herself up. \"Was he as big as this?\" \"Oh, much bigger!\" they cried. The Frog puffed up still more. \"He could not have been bigger than this,\" she said. But the little Frogs all declared that the monster was much, much bigger and the old Frog kept puffing herself out more and more until, all at once, she burst.",
+   "تور نزل يشرب من بركة وداس ضفدع صغير. أمه سألت إخوته، قالوا إن الوحش أكبر منها بكتير، فضلت تنفخ في نفسها لحد ما فرقعت."
+  ],
+  [
+   "A Dog and a Cock, who were the best of friends, wished very much to see something of the world. So they decided to leave the farmyard and to set out into the world along the road that led to the woods. The two comrades traveled along in the very best of spirits and without meeting any adventure to speak of. At nightfall the Cock, looking for a place to roost, as was his custom, spied nearby a hollow tree that he thought would do very nicely for a night's lodging. The Dog could creep inside and the Cock would fly up on one of the branches. So said, so done, and both slept very comfortably. With the first glimmer of dawn the Cock awoke. For the moment he forgot just where he was. He thought he was still in the farmyard where it had been his duty to arouse the household at daybreak. So standing on tip-toes he flapped his wings and crowed lustily. But instead of awakening the farmer, he awakened a Fox not far off in the wood. The Fox immediately had rosy visions of a very delicious breakfast. Hurrying to the tree where the Cock was roosting, he said very politely: \"A hearty welcome to our woods, honored sir. I cannot tell you how glad I am to see you here. I am quite sure we shall become the closest of friends.\" \"I feel highly flattered, kind sir,\" replied the Cock slyly. \"If you will please go around to the door of my house at the foot of the tree, my porter will let you in.\" The hungry but unsuspecting Fox, went around the tree as he was told, and in a twinkling the Dog had seized him.",
+   "كلب وديك صحاب سافروا يشوفوا الدنيا وباتوا جنب شجرة. الصبح صاح الديك فصحّى الثعلب، فحاول الثعلب يخدعه بالكلام المعسول، فرد عليه الديك إن البواب بتاعه تحت الشجرة، فطلع الكلب وخد الثعلب."
+  ],
+  [
+   "The Mice once called a meeting to decide on a plan to free themselves of their enemy, the Cat. At least they wished to find some way of knowing when she was coming, so they might have time to run away. Indeed, something had to be done, for they lived in such constant fear of her claws that they hardly dared stir from their dens by night or day. Many plans were discussed, but none of them was thought good enough. At last a very young Mouse got up and said: \"I have a plan that seems very simple, but I know it will be successful. All we have to do is to hang a bell about the Cat's neck. When we hear the bell ringing we will know immediately that our enemy is coming.\" All the Mice were much surprised that they had not thought of such a plan before. But in the midst of the rejoicing over their good fortune, an old Mouse arose and said: \"I will say that the plan of the young Mouse is very good. But let me ask one question: Who will bell the Cat?\" a different matter to do it.",
+   "الفيران اتعملوا اجتماع يدبروا خطة يهربوا بيها من القطة. واحد صغير قال نعلّق جرز في رقبتها، والكل فرح، لحد ما واحد عجوز سأل: مين اللي هيعلق الجرز؟"
+  ],
+  [
+   "A certain Father had a family of Sons, who were forever quarreling among themselves. No words he could say did the least good, so he cast about in his mind for some very striking example that should make them see that discord would lead them to misfortune. One day when the quarreling had been much more violent than usual and each of the Sons was moping in a surly manner, he asked one of them to bring him a bundle of sticks. Then handing the bundle to each of his Sons in turn he told them to try to break it. But although each one tried his best, none was able to do so. The Father then untied the bundle and gave the sticks to his Sons to break one by one. This they did very easily. \"My Sons,\" said the Father, \"do you not see how certain it is that if you agree with each other and help each other, it will be impossible for your enemies to injure you? But if you are divided among yourselves, you will be no stronger than a single stick in that bundle.\"",
+   "أب عنده ولاد بيتخانقوا على طول، فجاب حزمة عيش وخلاهم يحاولوا يكسروها وكلهم فشلوا، وبعدين فكّها واداهم عود عود فكسروها بسهولة، وقالهم: إنتو كده، لو اتحدتوا محدش يقدر عليكم."
+  ]
+ ],
+ "words": {
+  "ox": "تور",
+  "frog": "ضفدع",
+  "bell": "جرز",
+  "mice": "فيران",
+  "bundle": "حزمة",
+  "sticks": "عصي",
+  "quarreling": "بيتخانقوا",
+  "discord": "خلاف",
+  "misfortune": "سوء حظ",
+  "surly": "متجهم",
+  "untied": "فكّ",
+  "injure": "يأذي",
+  "divided": "متفرقين",
+  "striking": "لافت"
+ },
+ "quiz": [
+  {
+   "q": "What happened to the young Frog?",
+   "o": [
+    "An Ox stepped on him",
+    "A snake ate him",
+    "He jumped out of the pool",
+    "He got lost"
+   ],
+   "a": 0,
+   "why": "التور داسه وهو بينزل يشرب: An Ox crushed a young Frog into the mud."
+  },
+  {
+   "q": "What did the old Frog do?",
+   "o": [
+    "She puffed herself up until she burst",
+    "She asked the Ox for help",
+    "She jumped in the pool",
+    "She called the other frogs"
+   ],
+   "a": 0,
+   "why": "فضلت تنفخ في نفسها لحد ما فرقعت: The old Frog kept puffing herself out until she burst."
+  },
+  {
+   "q": "Where did the Dog and the Cock sleep?",
+   "o": [
+    "Near a hollow tree",
+    "In a farmhouse",
+    "On a road",
+    "In a cave"
+   ],
+   "a": 0,
+   "why": "باتوا جنب شجرة جوفاء: الديك فوق والكلب جوه: The Dog crept inside and the Cock flew up on a branch."
+  },
+  {
+   "q": "Why did the Fox go round the tree?",
+   "o": [
+    "The Cock told him the porter was there",
+    "He wanted to climb it",
+    "He heard the Dog",
+    "He saw a door"
+   ],
+   "a": 0,
+   "why": "الديك قاله البواب بتاعه عند باب البيت تحت الشجرة: The Cock said his porter would let him in at the foot of the tree."
+  },
+  {
+   "q": "What was the Mice's problem?",
+   "o": [
+    "They were afraid of the Cat",
+    "They had no food",
+    "They lost their home",
+    "They could not sleep"
+   ],
+   "a": 0,
+   "why": "كانوا عايشين في رعب من القطة: They lived in constant fear of her claws."
+  },
+  {
+   "q": "What was the young Mouse's plan?",
+   "o": [
+    "To hang a bell on the Cat's neck",
+    "To build a new hole",
+    "To fight the Cat",
+    "To leave the house"
+   ],
+   "a": 0,
+   "why": "يعلّقوا جرز في رقبة القطة: All we have to do is to hang a bell about the Cat's neck."
+  },
+  {
+   "q": "What was the old Mouse's question?",
+   "o": [
+    "Who will bell the Cat?",
+    "When will we start?",
+    "Where is the bell?",
+    "Why do we need it?"
+   ],
+   "a": 0,
+   "why": "سأل مين اللي هيعمل ده فعلاً: Who will bell the Cat?"
+  },
+  {
+   "q": "What did the Jackdaw try to do?",
+   "o": [
+    "Carry away a Ram like the Eagle",
+    "Build a nest",
+    "Fly to the sea",
+    "Fight the Eagle"
+   ],
+   "a": 0,
+   "why": "افتكر إنه قوي زي النسر وحاول يشيل كبش: He thought he was big enough to do as the Eagle had done."
+  }
+ ],
+ "tr": {
+  "An Ox came down to a reedy pool to drink.": "ثور نزل يشرب من بركة مليانة قصب.",
+  "As he splashed heavily into the water, he crushed a young Frog into the mud.": "وهو بينزل في الماية بقوة، داس على ضفدع صغير وحشره في الطين.",
+  "The old Frog soon missed the little one and asked his brothers and sisters what had become of him.": "الضفدعة الكبيرة افتقدته بسرعة وسألت أخواته وإخوته إيه اللي حصل له.",
+  "\"A great big monster,\" said one of them, \"stepped on little brother with one of his huge feet!\"": "«وحش كبير جدًا،» قال واحد منهم، «داس على أخونا الصغير برجله الضخمة!»",
+  "\"Big, was he!\"": "«كبير؟»",
+  "said the old Frog, puffing herself up.": "قالت الضفدعة الكبيرة وهي بتنفخ نفسها.",
+  "\"Was he as big as this?\"": "«كان قد كده؟»",
+  "\"Oh, much bigger!\"": "«لأ، أكبر بكتير!»",
+  "they cried.": "صرخوا.",
+  "The Frog puffed up still more.": "الضفدعة نفخت نفسها أكتر.",
+  "\"He could not have been bigger than this,\" she said.": "«ما ينفعش يكون أكبر من كده،» قالت.",
+  "But the little Frogs all declared that the monster was much, much bigger and the old Frog kept puffing herself out more and more until, all at once, she burst.": "لكن الضفادع الصغيرة كلهم أكدوا إن الوحش أكبر بكتير، والضفدعة الكبيرة فضلت تنفخ في نفسها أكتر وأكتر لحد ما فجأة اتفرقعت.",
+  "A Dog and a Cock, who were the best of friends, wished very much to see something of the world.": "كلب وديك كانوا أعز الأصحاب، وكانوا عايزين جدًا يشوفوا حاجة من الدنيا.",
+  "So they decided to leave the farmyard and to set out into the world along the road that led to the woods.": "فقرروا يسيبوا بيت المزرعة ويطلعوا للدنيا على الطريق اللي بيوصل للغابة.",
+  "The two comrades traveled along in the very best of spirits and without meeting any adventure to speak of.": "الصحابين سافروا وهم في أحسن مزاج، ومن غير ما يقابلوا أي مغامرة تستاهل الذكر.",
+  "At nightfall the Cock, looking for a place to roost, as was his custom, spied nearby a hollow tree that he thought would do very nicely for a night's lodging.": "مع المغرب، والديك بيدور على مكان ينام فيه زي عادته، شاف شجرة مجوفة قريبة وافتكر إنها تنفع تمامًا للمبيت ليلة.",
+  "The Dog could creep inside and the Cock would fly up on one of the branches.": "الكلب يقدر يزحف جوه، والديك يطير على واحد من الفروع.",
+  "So said, so done, and both slept very comfortably.": "اتقال واتعمل، والاتنين ناموا مرتاحين جدًا.",
+  "With the first glimmer of dawn the Cock awoke.": "مع أول ضوء الفجر الديك صحى.",
+  "For the moment he forgot just where he was.": "في اللحظة دي نسي هو فين بالظبط.",
+  "He thought he was still in the farmyard where it had been his duty to arouse the household at daybreak.": "افتكر إنه لسه في بيت المزرعة اللي كان واجبه فيه يصحي أهل البيت مع الفجر.",
+  "So standing on tip-toes he flapped his wings and crowed lustily.": "فوقف على أطراف صواحبه ورفرف بجناحيه وصاح بصوت عالي.",
+  "But instead of awakening the farmer, he awakened a Fox not far off in the wood.": "بس بدل ما يصحي الفلاح، صحى ثعلب كان قريب في الغابة.",
+  "The Fox immediately had rosy visions of a very delicious breakfast.": "الثعلب فورًا تخيل فطار لذيذ جدًا.",
+  "Hurrying to the tree where the Cock was roosting, he said very politely: \"A hearty welcome to our woods, honored sir.": "جرى للشجرة اللي الديك نايم عليها وقال بأدب شديد: «أهلًا بيك في غابتنا يا سيدي المحترم.",
+  "I cannot tell you how glad I am to see you here.": "مش قادر أقولك أنا مبسوط قد إيه إني شايفك هنا.",
+  "I am quite sure we shall become the closest of friends.\"": "أنا متأكد إننا هنبقى أعز الأصحاب.»",
+  "\"I feel highly flattered, kind sir,\" replied the Cock slyly.": "«ده شرف كبير ليا يا سيدي الطيب،» رد الديك بمكر.",
+  "\"If you will please go around to the door of my house at the foot of the tree, my porter will let you in.\"": "«لو سمحت لف حوالين باب بيتي عند قاعدة الشجرة، البواب بتاعي هيفتحلك.»",
+  "The hungry but unsuspecting Fox, went around the tree as he was told, and in a twinkling the Dog had seized him.": "الثعلب الجعان اللي مش شاكك في حاجة لف حوالين الشجرة زي ما اتقاله، وفي لمح البصر الكلب أمسكه.",
+  "The Mice once called a meeting to decide on a plan to free themselves of their enemy, the Cat.": "الفئران عملوا مرة اجتماع عشان يقرروا خطة يتخلصوا بيها من عدوهم القطة.",
+  "At least they wished to find some way of knowing when she was coming, so they might have time to run away.": "على الأقل كانوا عايزين يلاقوا طريقة يعرفوا بيها هي جاية إمتى، عشان يلاقوا وقت يهربوا.",
+  "Indeed, something had to be done, for they lived in such constant fear of her claws that they hardly dared stir from their dens by night or day.": "فعلًا لازم يتعمل حاجة، لأنهم عايشين في خوف دايم من مخالبها لدرجة إنهم بالعافية يتجرأوا يتحركوا من جحرهم ليل أو نهار.",
+  "Many plans were discussed, but none of them was thought good enough.": "اتناقشت خطط كتير، بس مفيش واحدة منهم اتشافت كفاية.",
+  "At last a very young Mouse got up and said: \"I have a plan that seems very simple, but I know it will be successful.": "في الآخر فار صغير جدًا قام وقال: «عندي خطة شكلها بسيط جدًا، بس أنا عارف إنها هتنجح.",
+  "All we have to do is to hang a bell about the Cat's neck.": "كل اللي علينا نعمله إننا نعلّق جرس في رقبة القطة.",
+  "When we hear the bell ringing we will know immediately that our enemy is coming.\"": "لما نسمع الجرس بيرن هنعرف فورًا إن عدونا جاي.»",
+  "All the Mice were much surprised that they had not thought of such a plan before.": "كل الفئران اندهشوا إنهم ما فكروش في خطة زي دي قبل كده.",
+  "But in the midst of the rejoicing over their good fortune, an old Mouse arose and said: \"I will say that the plan of the young Mouse is very good.": "بس في وسط الفرح بالحظ الحلو، فار عجوز قام وقال: «أنا هقول إن خطة الفار الصغير حلوة جدًا.",
+  "But let me ask one question: Who will bell the Cat?\"": "بس خلوني أسأل سؤال واحد: مين اللي هيعلّق الجرس في القطة؟»",
+  "a different matter to do it.": "ده كلام تاني خالص لما تيجي تعمله.",
+  "A certain Father had a family of Sons, who were forever quarreling among themselves.": "كان فيه أب عنده ولاد، وكانوا على طول بيتخانقوا مع بعض.",
+  "No words he could say did the least good, so he cast about in his mind for some very striking example that should make them see that discord would lead them to misfortune.": "كلامه ما كانش بينفع خالص، ففضل يفكر في مثال قوي يوريهم إن الخلاف هيوصلهم لسوء حال.",
+  "One day when the quarreling had been much more violent than usual and each of the Sons was moping in a surly manner, he asked one of them to bring him a bundle of sticks.": "يوم من الأيام والخناق كان أشد من العادة وكل واحد من الولاد قاعد متجهم، طلب من واحد فيهم يجيبله حزمة عصي.",
+  "Then handing the bundle to each of his Sons in turn he told them to try to break it.": "وبعدين ادى الحزمة لكل واحد منهم بالدور وقالهم حاولوا تكسروها.",
+  "But although each one tried his best, none was able to do so.": "بس مع إن كل واحد فيهم حاول بأقصى قوته، محدش قدر.",
+  "The Father then untied the bundle and gave the sticks to his Sons to break one by one.": "بعدها الأب فكّ الحزمة وادى العصي لولاده يكسرها عود عود.",
+  "This they did very easily.": "وعملوها بسهولة جدًا.",
+  "\"My Sons,\" said the Father, \"do you not see how certain it is that if you agree with each other and help each other, it will be impossible for your enemies to injure you?": "«يا ولادي،» قال الأب، «مش شايفين إنكم لو اتفقتوا مع بعض وساعدتوا بعض، مستحيل حد يعاديكم ويأذيكم؟",
+  "But if you are divided among yourselves, you will be no stronger than a single stick in that bundle.\"": "بس لو اتفرقتوا على بعض، هتكونوا قد عود واحد بس من الحزمة.»"
+ }
+}

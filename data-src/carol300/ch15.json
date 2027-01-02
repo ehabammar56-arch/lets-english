@@ -1,0 +1,113 @@
+{
+ "title": "إنسان جديد (15)",
+ "titleEn": "A New Man (15)",
+ "lines": [
+  [
+   "Then he dressed and went out. The street was full of people, and the air was cold and clean. He met one of the gentlemen who had asked him for money the day before, and he stopped him.",
+   ""
+  ],
+  [
+   "\"You came to my office yesterday,\" he said, and he smiled. \"How much did I refuse to give?\" The gentleman told him, and Scrooge gave him a much bigger sum.",
+   ""
+  ],
+  [
+   "\"A great many back payments are included in that,\" he added. The gentleman could not believe his ears. He walked to Fred's house in the afternoon.",
+   ""
+  ],
+  [
+   "Fred's wife opened the door, and when she saw him she was so surprised that she could not speak. \"I have come to dinner,\" said Scrooge. \"Will you have me?\"",
+   ""
+  ],
+  [
+   "Fred ran out of the room and took him by both hands, and in a minute he was sitting by the fire with a glass in his hand, and the whole family was talking at once. The next morning Scrooge was in the office before nine. Bob Cratchit came in late, and he was afraid.",
+   ""
+  ],
+  [
+   "Scrooge looked at him over his papers and said in a hard voice, \"What do you mean by coming here at this time of day?\" Bob said that he was very sorry, and that he would not do it again. Scrooge sat down at his desk and wrote a note to the man who sold the turkeys.",
+   ""
+  ],
+  [
+   "Then he put on his coat and walked out into the street, and he said good morning to everybody he met, and most of them did not know what to say to him.",
+   ""
+  ]
+ ],
+ "words": {
+  "turkey": "ديك رومي",
+  "shilling": "شلن",
+  "crown": "كراون (عملة)",
+  "cab": "عربية أجرة",
+  "sum": "مبلغ",
+  "salary": "مرتب",
+  "affairs": "شؤون",
+  "surprised": "مندهش",
+  "promised": "وعد",
+  "bowl": "طاسة"
+ },
+ "quiz": [
+  {
+   "q": "What did Scrooge do first that Christmas morning?",
+   "o": [
+    "He sent a big turkey to Bob Cratchit's family",
+    "He went to church",
+    "He counted his money",
+    "He wrote a letter to Belle"
+   ],
+   "a": 0,
+   "why": "أول حاجة عملها إنه بعت ديك رومي كبير لعيلة بوب: Go and buy it for me."
+  },
+  {
+   "q": "What did Scrooge do with the gentleman who had asked him for money?",
+   "o": [
+    "He gave him a much bigger sum than he had refused",
+    "He told him to go away",
+    "He asked him for money back",
+    "He pretended not to know him"
+   ],
+   "a": 0,
+   "why": "اداه مبلغ أكبر بكتير وقاله إن فيه مبالغ متأخرة داخلة في ده."
+  },
+  {
+   "q": "What did Scrooge say when Fred's wife opened the door?",
+   "o": [
+    "\"I have come to dinner. Will you have me?\"",
+    "\"I am sorry for what I said.\"",
+    "\"Where is my nephew?\"",
+    "\"I brought you a present.\""
+   ],
+   "a": 0,
+   "why": "قال: I have come to dinner. Will you have me?"
+  },
+  {
+   "q": "What did Scrooge say to everybody he met in the street?",
+   "o": [
+    "Good morning",
+    "Merry Christmas and a happy new year",
+    "Nothing at all",
+    "Please forgive me"
+   ],
+   "a": 0,
+   "why": "بقى يقول صباح الخير لكل واحد يقابله، وأغلبهم ما كانوش عارفين يردوا."
+  }
+ ],
+ "tr": {
+  "Then he dressed and went out.": "بعدها لبس وخرج.",
+  "The street was full of people, and the air was cold and clean.": "الشارع كان مليان ناس، والهوا بارد ونضيف.",
+  "He met one of the gentlemen who had asked him for money the day before, and he stopped him.": "قابل واحد من الرجالة اللي طلبوا منه فلوس اليوم اللي قبله، ووقفه.",
+  "\"You came to my office yesterday,\" he said, and he smiled.": "«إنت جيت مكتبي امبارح،» قال وهو بيبتسم.",
+  "\"How much did I refuse to give?\"": "«أنا رفضت أديك كام؟»",
+  "The gentleman told him, and Scrooge gave him a much bigger sum.": "الراجل قاله، وسكروج اداه مبلغ أكبر بكتير.",
+  "\"A great many back payments are included in that,\" he added.": "«فيه مبالغ كتير متأخرة داخلة في ده،» زاد.",
+  "The gentleman could not believe his ears.": "الراجل ما صدقش ودانه.",
+  "He walked to Fred's house in the afternoon.": "مشي لبيت فريد بعد الضهر.",
+  "Fred's wife opened the door, and when she saw him she was so surprised that she could not speak.": "مرات فريد فتحت الباب، ولما شافته اندهشت لدرجة إنها ما قدرتش تتكلم.",
+  "\"I have come to dinner,\" said Scrooge.": "«أنا جيت للعشا،» قال سكروج.",
+  "\"Will you have me?\"": "«تقبلوني؟»",
+  "Fred ran out of the room and took him by both hands, and in a minute he was sitting by the fire with a glass in his hand, and the whole family was talking at once.": "فريد جري من الأوضة ومسك إيديه الاتنين، وفي دقيقة كان قاعد جنب الدفاية وفي إيده كوباية، والعيلة كلها بتتكلم في نفس الوقت.",
+  "The next morning Scrooge was in the office before nine.": "تاني يوم الصبح سكروج كان في المكتب قبل التسعة.",
+  "Bob Cratchit came in late, and he was afraid.": "بوب كراتشيت جه متأخر، وكان خايف.",
+  "Scrooge looked at him over his papers and said in a hard voice, \"What do you mean by coming here at this time of day?\"": "سكروج بص له من فوق الورق وقال بصوت ناشف: «إيه معنى إنك تيجي الساعة دي؟»",
+  "Bob said that he was very sorry, and that he would not do it again.": "بوب قال إنه متأسف جدًا وإنه مش هيعملها تاني.",
+  "Scrooge sat down at his desk and wrote a note to the man who sold the turkeys.": "سكروج قعد على مكتبه وكتب ورقة للراجل اللي بيبيع الديك الرومي.",
+  "Then he put on his coat and walked out into the street, and he said good morning to everybody he met, and most of them did not know what to say to him.": "بعدها لبس بالطوه وخرج للشارع، وقال صباح الخير لكل واحد قابله، وأغلبهم ما كانوش عارفين يقولوله إيه."
+ }
+}

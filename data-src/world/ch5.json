@@ -1,0 +1,126 @@
+{
+ "title": "اليوم الزيادة",
+ "titleEn": "The Extra Day",
+ "lines": [
+  [
+   "Fogg reached London at nine in the evening. The bet was for eighty days, and this was the eighty-first day. He had lost. He went home and sat in his chair, and he did not speak.",
+   ""
+  ],
+  [
+   "He had lost twenty thousand pounds, and he had lost his good name. \"I am a ruined man,\" he said to Mrs Aouda. \"I have nothing to give you.\"",
+   ""
+  ],
+  [
+   "\"I do not want your money,\" she said. \"I want you.\" Fogg looked at her, and for the first time he smiled. \"Then we will be married tomorrow,\" he said.",
+   ""
+  ],
+  [
+   "Passepartout went out to arrange the wedding. He came back an hour later, and he was running and shouting. \"Sir! Sir! It is Saturday, not Sunday! We have one more day!\"",
+   ""
+  ],
+  [
+   "Nobody had thought about the date. They had travelled east, and every day the sun had come up a little earlier. The days on the ship and the trains had given them one extra day.",
+   ""
+  ],
+  [
+   "Fogg ran to the Reform Club. His friends were there, and they were looking at the clock. \"Here I am,\" said Fogg. \"I have come back.\"",
+   ""
+  ],
+  [
+   "It was a quarter to nine. He had won the bet with twenty minutes to spare. His friends could not believe it, and they shook his hand again and again.",
+   ""
+  ],
+  [
+   "Fogg gave half of the money to Passepartout and to Fix, who had lost his job. He kept the rest, and he married Mrs Aouda. They were happy, and they never travelled around the world again.",
+   ""
+  ]
+ ],
+ "words": {
+  "ruined": "خربان",
+  "married": "متجوز",
+  "arrange": "يرتب",
+  "date": "تاريخ",
+  "clock": "ساعة",
+  "spare": "فاضل",
+  "travelled": "سافر",
+  "happy": "مبسوط"
+ },
+ "quiz": [
+  {
+   "q": "Why did Fogg think he had lost the bet?",
+   "o": [
+    "He thought it was the eighty-first day",
+    "His ship was late",
+    "He had no money",
+    "His friends said so"
+   ],
+   "a": 0,
+   "why": "وصل لندن في اليوم الواحد وتمانين، فافتكر إنه خسر."
+  },
+  {
+   "q": "What did Passepartout discover?",
+   "o": [
+    "That it was Saturday, not Sunday - they had one more day",
+    "That the money was stolen",
+    "That Fix was the thief",
+    "That the ship had not arrived"
+   ],
+   "a": 0,
+   "why": "قاله النهاردة السبت مش الحد، فعندهم يوم كمان."
+  },
+  {
+   "q": "Why did they have an extra day?",
+   "o": [
+    "They had travelled east and gained a day",
+    "The bet was for eighty-one days",
+    "The club gave them a day",
+    "The ship was fast"
+   ],
+   "a": 0,
+   "why": "سافروا ناحية الشرق، فكل يوم الشمس طلعت بدري، وكسبوا يوم زيادة."
+  },
+  {
+   "q": "What did Fogg do with the money he won?",
+   "o": [
+    "He gave half to Passepartout and Fix, and married Mrs Aouda",
+    "He kept all of it",
+    "He gave it to the club",
+    "He bought a ship"
+   ],
+   "a": 0,
+   "why": "ادى نص الفلوس لباسبورتوه وفيكس، وساب الباقي، واتجوز مدام أودة."
+  }
+ ],
+ "tr": {
+  "Fogg reached London at nine in the evening.": "فوج وصل لندن الساعة تسعة بالليل.",
+  "The bet was for eighty days, and this was the eighty-first day.": "الرهان كان على تمانين يوم، وده كان اليوم الواحد وتمانين.",
+  "He had lost.": "كان خسر.",
+  "He went home and sat in his chair, and he did not speak.": "راح البيت وقعد على كرسيه وما اتكلمش.",
+  "He had lost twenty thousand pounds, and he had lost his good name.": "خسر عشرين ألف جنيه، وخسر سمعته.",
+  "\"I am a ruined man,\" he said to Mrs Aouda.": "«أنا راجل خربان،» قال لمدام أودة.",
+  "\"I have nothing to give you.\"": "«مافيش عندي حاجة أديهالك.»",
+  "\"I do not want your money,\" she said.": "«أنا مش عايزة فلوسك،» قالت.",
+  "\"I want you.\"": "«أنا عايزاك إنت.»",
+  "Fogg looked at her, and for the first time he smiled.": "فوج بص لها، وأول مرة ابتسم.",
+  "\"Then we will be married tomorrow,\" he said.": "«يبقى هنتجوز بكرة،» قال.",
+  "Passepartout went out to arrange the wedding.": "باسبورتوه خرج يرتب للفرح.",
+  "He came back an hour later, and he was running and shouting.": "رجع بعد ساعة وهو بيجري وبيصرخ.",
+  "We have one more day!\"": "عندنا يوم كمان!»",
+  "Nobody had thought about the date.": "محدش فكر في التاريخ.",
+  "They had travelled east, and every day the sun had come up a little earlier.": "كانوا سافروا ناحية الشرق، وكل يوم الشمس كانت بتطلع بدري شوية.",
+  "The days on the ship and the trains had given them one extra day.": "الأيام على السفن والقطارات ادتهم يوم زيادة.",
+  "Fogg ran to the Reform Club.": "فوج جري لنادي الريفورم.",
+  "His friends were there, and they were looking at the clock.": "أصحابه كانوا هناك وبصوا على الساعة.",
+  "\"Here I am,\" said Fogg.": "«أنا هنا،» قال فوج.",
+  "\"I have come back.\"": "«رجعت.»",
+  "It was a quarter to nine.": "كانت الساعة تمانية وتلات تربع.",
+  "He had won the bet with twenty minutes to spare.": "كسب الرهان وفاضل عشرين دقيقة.",
+  "His friends could not believe it, and they shook his hand again and again.": "أصحابه ما صدقوش، وسلّموا على إيده مرة ورا مرة.",
+  "Fogg gave half of the money to Passepartout and to Fix, who had lost his job.": "فوج ادى نص الفلوس لباسبورتوه ولفيكس اللي خسر شغله.",
+  "He kept the rest, and he married Mrs Aouda.": "ساب الباقي، واتجوز مدام أودة.",
+  "They were happy, and they never travelled around the world again.": "كانوا مبسوطين، وعمرهم ما لفوا الدنيا تاني.",
+  "\"Sir!": "«يا سيدي!",
+  "Sir!": "يا سيدي!",
+  "It is Saturday, not Sunday!": "النهاردة السبت مش الحد!"
+ }
+}

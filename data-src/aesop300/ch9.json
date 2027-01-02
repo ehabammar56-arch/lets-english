@@ -1,0 +1,142 @@
+{
+ "title": "حكايات الحكمة والصبر (9)",
+ "titleEn": "Stories of Wit and Patience (9)",
+ "lines": [
+  [
+   "A Lion lay asleep in the forest, his great head resting on his paws. A timid little Mouse came upon him unexpectedly, and in her fright and haste to get away, ran across the Lion's nose. Roused from his nap, the Lion laid his huge paw angrily on the tiny creature to kill her. \"Spare me!\" begged the poor Mouse. \"Please let me go and some day I will surely repay you.\" The Lion was much amused to think that a Mouse could ever help him. But he was generous and finally let the Mouse go. Some days later, while stalking his prey in the forest, the Lion was caught in the toils of a hunter's net. Unable to free himself, he filled the forest with his angry roaring. The Mouse knew the voice and quickly found the Lion struggling in the net. Running to one of the great ropes that bound him, she gnawed it until it parted, and soon the Lion was free. \"You laughed when I said I would repay you,\" said the Mouse. \"Now you see that even a Mouse can help a Lion.\"",
+   "أسد صحي من النوم على فأرة صغيرة وقعت على منخيره، سامحها لما رجته، وبعدها الفأرة قطعت الشبكة اللي كان الأسد متعلق فيها وخلّصته."
+  ],
+  [
+   "A Wolf had been feasting too greedily, and a bone had stuck crosswise in his throat. He could get it neither up nor down, and of course he could not eat a thing. Naturally that was an awful state of affairs for a greedy Wolf. So away he hurried to the Crane. He was sure that she, with her long neck and bill, would easily be able to reach the bone and pull it out. \"I will reward you very handsomely,\" said the Wolf, \"if you pull that bone out for me.\" The Crane, as you can imagine, was very uneasy about putting her head in a Wolf's throat.",
+   "ذئب اتنشبت في زوره عظمة وراح للكركي (طير طويل الرقبة) تشيلها له، ولما شالتها رفض يديلها المكافأة وقال إنه سايبها تطلّع راسها من بقه."
+  ]
+ ],
+ "words": {
+  "paws": "كفوف",
+  "timid": "خجول",
+  "haste": "عجلة",
+  "roused": "صحّى",
+  "nap": "قيلولة",
+  "spare": "يسيب / يرحم",
+  "begged": "ترجّى",
+  "repay": "يرد الجميل",
+  "amused": "مبسوط / متسلي",
+  "generous": "كريم",
+  "stalking": "بيتتبع",
+  "prey": "فريسة",
+  "toils": "شبكة",
+  "roaring": "زئير",
+  "struggling": "بيتصارع",
+  "gnawed": "قرض",
+  "parted": "اتقطّع",
+  "feasting": "ياكل كتير",
+  "greedily": "بشراهة",
+  "bone": "عظمة",
+  "throat": "زور",
+  "crane": "طير الكركي",
+  "reward": "مكافأة",
+  "handsomely": "بسخاء",
+  "uneasy": "مش مرتاح",
+  "grasping": "طمّاع",
+  "snarled": "زعق بغضب",
+  "whirling": "لف نفسه",
+  "snapping": "يقطّع",
+  "shepherd": "راعي",
+  "porker": "خنزير",
+  "squealed": "زعق",
+  "captured": "مسك",
+  "cruelly": "بقسوة",
+  "tucked": "حط تحت",
+  "butcher": "جزار",
+  "astonished": "مندهشين",
+  "charge": "اللي شايله",
+  "fuss": "زعيق",
+  "frantic": "مجنون",
+  "wool": "صوف",
+  "bacon": "لحم خنزير",
+  "purse": "كيس فلوس",
+  "companion": "رفيق",
+  "alike": "بالسواء",
+  "misfortunes": "مصائب",
+  "mob": "جماعة",
+  "armed": "مسلحين",
+  "clubs": "عصي",
+  "panic": "رعب",
+  "stick to": "التزم بـ",
+  "bustling": "بيتحركوا بنشاط",
+  "starving": "جعان جدًا",
+  "fiddle": "كمنجة",
+  "humbly": "بتواضع",
+  "whined": "بيتشكى",
+  "shrugged": "هزّ كتفه"
+ },
+ "quiz": [
+  {
+   "q": "Why did the Lion catch the Mouse?",
+   "o": [
+    "She ran across his nose and woke him up",
+    "She stole his food",
+    "She was playing with him",
+    "She called him names"
+   ],
+   "a": 0,
+   "why": "الفأرة جريت على منخير الأسد وهي خايفة، فصحّته."
+  },
+  {
+   "q": "What did the Mouse promise the Lion?",
+   "o": [
+    "That she would repay him some day",
+    "That she would leave the forest",
+    "That she would bring him food",
+    "That she would never come back"
+   ],
+   "a": 0,
+   "why": "وعدته إنها هترد له الجميل يوم من الأيام."
+  },
+  {
+   "q": "How did the Mouse free the Lion from the net?",
+   "o": [
+    "She gnawed the ropes until they parted",
+    "She pulled the net off",
+    "She called the hunter",
+    "She cut the net with a stone"
+   ],
+   "a": 0,
+   "why": "قرضت الحبل لحد ما اتقطّع، والأسد بقى حر."
+  },
+  {
+   "q": "What was stuck in the Wolf's throat?",
+   "o": [
+    "A bone",
+    "A stone",
+    "A fish",
+    "A stick"
+   ],
+   "a": 0,
+   "why": "عظمة اتنشبت في زور الذئب من كتر الأكل بشراهة."
+  }
+ ],
+ "tr": {
+  "A Lion lay asleep in the forest, his great head resting on his paws.": "أسد كان نايم في الغابة وراسه الكبير مرتاح على كفوفه.",
+  "A timid little Mouse came upon him unexpectedly, and in her fright and haste to get away, ran across the Lion's nose.": "فأرة صغيرة خجولة جت عليه من غير ما يتوقع، ومن خوفها وعجلتها عشان تهرب جريت على منخير الأسد.",
+  "Roused from his nap, the Lion laid his huge paw angrily on the tiny creature to kill her.": "الأسد صحي من قيلولته وحط كفه الضخم بغضب على المخلوق الصغير عشان يقتلها.",
+  "\"Spare me!\"": "«سيبني!»",
+  "begged the poor Mouse.": "ترجّت الفأرة المسكينة.",
+  "\"Please let me go and some day I will surely repay you.\"": "«لو سمحت سيبني، ويوم من الأيام هرد لك الجميل أكيد.»",
+  "The Lion was much amused to think that a Mouse could ever help him.": "الأسد ضحك من قلبه لما فكر إن فأرة ممكن تساعده يوم.",
+  "But he was generous and finally let the Mouse go.": "بس كان كريم وفي الآخر ساب الفأرة تمشي.",
+  "Some days later, while stalking his prey in the forest, the Lion was caught in the toils of a hunter's net.": "بعد كام يوم، وهو بيتتبع فريسته في الغابة، الأسد اتعلق في شبكة صياد.",
+  "Unable to free himself, he filled the forest with his angry roaring.": "ما قدرش يفك نفسه، فملّى الغابة بزئيره الغضبان.",
+  "The Mouse knew the voice and quickly found the Lion struggling in the net.": "الفأرة عرفت الصوت، ولقت الأسد بسرعة وهو بيتصارع في الشبكة.",
+  "Running to one of the great ropes that bound him, she gnawed it until it parted, and soon the Lion was free.": "جريت على واحد من الحبال الكبيرة اللي كانت رابطاه وقرضته لحد ما اتقطّع، وقريب الأسد بقى حر.",
+  "\"You laughed when I said I would repay you,\" said the Mouse.": "«إنت ضحكت لما قلتلك هرد لك الجميل،» قالت الفأرة.",
+  "\"Now you see that even a Mouse can help a Lion.\"": "«دلوقتي شايف إن حتى فأرة تقدر تساعد أسد.»",
+  "A Wolf had been feasting too greedily, and a bone had stuck crosswise in his throat.": "ذئب كان بياكل بشراهة زيادة، فعظمة اتنشبت في زوره بالعرض.",
+  "He could get it neither up nor down, and of course he could not eat a thing.": "ما قدرش يطلّعها ولا ينزّلها، وطبعًا ما قدرش ياكل أي حاجة.",
+  "Naturally that was an awful state of affairs for a greedy Wolf.": "وطبعًا ده كان وضع وحش جدًا لذئب شره.",
+  "So away he hurried to the Crane.": "فجرى على طول للكركي.",
+  "He was sure that she, with her long neck and bill, would easily be able to reach the bone and pull it out.": "كان متأكد إنها برقبتها الطويلة ومنقارها هتوصل للعظمة وتشيلها بسهولة.",
+  "\"I will reward you very handsomely,\" said the Wolf, \"if you pull that bone out for me.\"": "«هديك مكافأة كبيرة،» قال الذئب، «لو شيلتي العظمة دي ليّا.»",
+  "The Crane, as you can imagine, was very uneasy about putting her head in a Wolf's throat.": "الكركي، زي ما تتخيل، ما كانتش مرتاحة خالص إنها تحط راسها في زور ذئب."
+ }
+}

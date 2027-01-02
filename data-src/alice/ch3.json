@@ -1,0 +1,136 @@
+{
+ "title": "حديقة الملكة",
+ "titleEn": "The Queen's Garden",
+ "lines": [
+  [
+   "In the garden Alice saw three gardeners. They were cards, and they were painting white roses red. \"The Queen wants red roses,\" one of them said. \"If she sees white ones, she will be angry.\"",
+   ""
+  ],
+  [
+   "Then the Queen came. She was tall and proud, and her soldiers walked behind her. \"Who are you?\" she asked Alice.",
+   ""
+  ],
+  [
+   "\"My name is Alice, Your Majesty,\" said Alice. The Queen looked at her for a long time. Then she said, \"Can you play croquet?\"",
+   ""
+  ],
+  [
+   "\"Yes,\" said Alice. The Queen smiled, and it was not a kind smile. The croquet was strange. The balls were hedgehogs, and the mallets were flamingos, and the hoops were soldiers.",
+   ""
+  ],
+  [
+   "Nobody could play well, and the Queen was angry with everybody. \"Off with his head!\" she shouted, again and again. The soldiers took people away, but Alice saw that nobody was really killed.",
+   ""
+  ],
+  [
+   "\"You are not afraid of me,\" said the Queen. \"Why not?\" \"Because you are only a card,\" said Alice. \"And I am a real girl.\" The Queen's face went red.",
+   ""
+  ],
+  [
+   "Then a soldier came and said that there was a trial. Somebody had stolen the Queen's tarts, and the King wanted to find the thief.",
+   ""
+  ],
+  [
+   "\"Come with me,\" said the Queen. \"You will see what happens to people who steal.\" Alice followed her to a big room with a throne and a long table.",
+   ""
+  ],
+  [
+   "Everybody in the room was shouting, and the King was banging on the table with a small hammer. Alice did not like it at all.",
+   ""
+  ]
+ ],
+ "words": {
+  "gardeners": "جنينة (بستاني)",
+  "roses": "ورد",
+  "queen": "ملكة",
+  "majesty": "جلالة",
+  "croquet": "كروكيه",
+  "hedgehogs": "قنافذ",
+  "mallets": "عصاية اللعب",
+  "flamingos": "فلامنجو",
+  "hoops": "حلقات",
+  "trial": "محاكمة",
+  "tarts": "تورتات",
+  "thief": "حرامي",
+  "throne": "كرسي ملكي"
+ },
+ "quiz": [
+  {
+   "q": "Why were the gardeners painting the roses?",
+   "o": [
+    "The Queen wanted red roses, not white ones",
+    "They liked red",
+    "The roses were broken",
+    "Alice asked them to"
+   ],
+   "a": 0,
+   "why": "الملكة عايزة ورد أحمر، وخافوا تغضب لو شافت الأبيض."
+  },
+  {
+   "q": "What was strange about the croquet game?",
+   "o": [
+    "The balls were hedgehogs and the mallets were flamingos",
+    "The balls were stones",
+    "Nobody had a mallet",
+    "The Queen did not play"
+   ],
+   "a": 0,
+   "why": "الكور كانت قنافذ والعصاية فلامنجو والحلقات عساكر."
+  },
+  {
+   "q": "Why was Alice not afraid of the Queen?",
+   "o": [
+    "She said the Queen was only a card and she was a real girl",
+    "The Queen was kind",
+    "The soldiers helped her",
+    "She was too big"
+   ],
+   "a": 0,
+   "why": "قالت للملكة إنها كوتشينة بس، وهي بنت حقيقية."
+  },
+  {
+   "q": "What had happened to the Queen's tarts?",
+   "o": [
+    "Somebody had stolen them",
+    "They were eaten by the King",
+    "They were lost in the garden",
+    "Alice took them"
+   ],
+   "a": 0,
+   "why": "حد سرق التورتات، والملك عايز يلاقي الحرامي، فكان فيه محاكمة."
+  }
+ ],
+ "tr": {
+  "In the garden Alice saw three gardeners.": "في الجنينة أليس شافت تلات جنينة.",
+  "They were cards, and they were painting white roses red.": "كانوا كوتشينة، وكانوا بيصبغوا ورد أبيض باللون الأحمر.",
+  "\"The Queen wants red roses,\" one of them said.": "«الملكة عايزة ورد أحمر،» قال واحد فيهم.",
+  "\"If she sees white ones, she will be angry.\"": "«لو شافت أبيض هتغضب.»",
+  "Then the Queen came.": "وبعدها جت الملكة.",
+  "She was tall and proud, and her soldiers walked behind her.": "كانت طويلة ومتكبرة، وعساكرها ماشيين وراها.",
+  "\"My name is Alice, Your Majesty,\" said Alice.": "«اسمي أليس يا صاحبة الجلالة،» قالت أليس.",
+  "The Queen looked at her for a long time.": "الملكة بصت عليها وقت طويل.",
+  "Then she said, \"Can you play croquet?\"": "وبعدها قالت: «تعرفي تلعبي كروكيه؟»",
+  "\"Yes,\" said Alice.": "«أيوه،» قالت أليس.",
+  "The Queen smiled, and it was not a kind smile.": "الملكة ابتسمت، وكانت ابتسامة مش طيبة.",
+  "The croquet was strange.": "لعبة الكروكيه كانت غريبة.",
+  "The balls were hedgehogs, and the mallets were flamingos, and the hoops were soldiers.": "الكور كانت قنافذ، والعصاية كانت فلامنجو، والحلقات كانت عساكر.",
+  "Nobody could play well, and the Queen was angry with everybody.": "محدش كان بيلعب كويس، والملكة كانت غضبانة على الكل.",
+  "The soldiers took people away, but Alice saw that nobody was really killed.": "العساكر كانوا بياخدوا الناس، بس أليس شافت إن محدش اتقتل بجد.",
+  "\"You are not afraid of me,\" said the Queen.": "«إنتي مش خايفة مني،» قالت الملكة.",
+  "\"Why not?\"": "«ليه؟»",
+  "\"Because you are only a card,\" said Alice.": "«لأنك كوتشينة بس،» قالت أليس.",
+  "\"And I am a real girl.\"": "«وأنا بنت حقيقية.»",
+  "The Queen's face went red.": "وش الملكة احمرّ.",
+  "Then a soldier came and said that there was a trial.": "وبعدها جه عسكري وقال إن فيه محاكمة.",
+  "Somebody had stolen the Queen's tarts, and the King wanted to find the thief.": "حد سرق تورتات الملكة، والملك عايز يلاقي الحرامي.",
+  "\"Come with me,\" said the Queen.": "«تعالي معايا،» قالت الملكة.",
+  "\"You will see what happens to people who steal.\"": "«هتشوفي بيحصل إيه للناس اللي بتسرق.»",
+  "Alice followed her to a big room with a throne and a long table.": "أليس مشيت وراها لأوضة كبيرة فيها كرسي ملكي وطربيزة طويلة.",
+  "Everybody in the room was shouting, and the King was banging on the table with a small hammer.": "كل اللي في الأوضة كانوا بيصرخوا، والملك كان بيخبط على الطربيزة بشاكوش صغير.",
+  "Alice did not like it at all.": "أليس ما عجبها الوضع خالص.",
+  "\"Who are you?\"": "«إنتي مين؟»",
+  "she asked Alice.": "سألت أليس.",
+  "\"Off with his head!\"": "«اقطعوا راسه!»",
+  "she shouted, again and again.": "كانت تصرخ مرة ورا مرة."
+ }
+}

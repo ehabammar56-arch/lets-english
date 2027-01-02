@@ -1,0 +1,142 @@
+{
+ "title": "المحاكمة",
+ "titleEn": "The Trial",
+ "lines": [
+  [
+   "The Knave of Hearts stood in front of the King. He looked afraid. \"Did you steal the tarts?\" asked the King. \"No,\" said the Knave. \"I did not.\"",
+   ""
+  ],
+  [
+   "The first witness was the Hatter. He came in with his teacup in his hand. The King asked him questions, but his answers made no sense. \"Take off your hat,\" said the King. \"It is not mine,\" said the Hatter.",
+   ""
+  ],
+  [
+   "Then the cook came. She said that the tarts were made of pepper, and everybody began to sneeze. The King was angry, and the room was very loud.",
+   ""
+  ],
+  [
+   "Then the White Rabbit read a letter. Nobody knew who wrote it, and nobody could understand it. The King said, \"If there is no meaning, that saves a lot of trouble.\"",
+   ""
+  ],
+  [
+   "Alice was growing bigger and bigger. She stood up, and her head hit the roof of the room. \"You are a very big girl,\" said the Queen. \"You should be afraid of me.\"",
+   ""
+  ],
+  [
+   "\"I am not afraid of you,\" said Alice. \"You are only a pack of cards!\" Everybody looked at her. The cards flew up in the air, and they came down on her like leaves.",
+   ""
+  ],
+  [
+   "Alice put her hands in front of her face. Then she opened her eyes. She was under the tree again, and her sister was beside her.",
+   ""
+  ],
+  [
+   "\"Wake up, Alice,\" said her sister. \"You have been asleep for a long time.\" Alice sat up and looked around. There was no rabbit, and no Queen, and no tea party.",
+   ""
+  ],
+  [
+   "\"I had a strange dream,\" said Alice. \"There was a rabbit with a watch, and a cat that smiled, and a Queen who wanted to cut off everybody's head.\"",
+   ""
+  ],
+  [
+   "Her sister smiled. \"Come,\" she said, \"it is time to go home.\" Alice took her hand, and they walked home through the warm afternoon.",
+   ""
+  ]
+ ],
+ "words": {
+  "witness": "شاهد",
+  "knave": "خادم / ولد",
+  "pepper": "فلفل",
+  "sneeze": "يعطس",
+  "letter": "خطاب",
+  "meaning": "معنى",
+  "pack of cards": "مجموعة كوتشينة",
+  "asleep": "نايم",
+  "dream": "حلم"
+ },
+ "quiz": [
+  {
+   "q": "Who was the first witness?",
+   "o": [
+    "The Hatter",
+    "The cook",
+    "The White Rabbit",
+    "Alice"
+   ],
+   "a": 0,
+   "why": "أول شاهد كان صاحب القبعة، ودخل وفنجان الشاي في إيده."
+  },
+  {
+   "q": "What did the cook say about the tarts?",
+   "o": [
+    "That they were made of pepper",
+    "That she did not make them",
+    "That the Knave took them",
+    "That they were in the garden"
+   ],
+   "a": 0,
+   "why": "قالت إن التورتات معمولة من فلفل، والناس بدأت تعطس."
+  },
+  {
+   "q": "What happened when Alice said \"You are only a pack of cards\"?",
+   "o": [
+    "The cards flew up and came down on her",
+    "The Queen laughed",
+    "Everybody left",
+    "The King said she was right"
+   ],
+   "a": 0,
+   "why": "الكوتشينة طارت في الهوا ونزلت عليها زي ورق الشجر."
+  },
+  {
+   "q": "Where was Alice at the end?",
+   "o": [
+    "Under the tree beside her sister",
+    "In the Queen's garden",
+    "In the palace",
+    "At the tea party"
+   ],
+   "a": 0,
+   "why": "فتحت عينيها ولقت نفسها تحت الشجرة وأختها جنبها."
+  }
+ ],
+ "tr": {
+  "The Knave of Hearts stood in front of the King.": "ولد الكوتشينة (الخادم) وقف قدام الملك.",
+  "He looked afraid.": "كان شكله خايف.",
+  "\"No,\" said the Knave.": "«لأ،» قال الخادم.",
+  "\"I did not.\"": "«أنا ما سرقتش.»",
+  "The first witness was the Hatter.": "أول شاهد كان صاحب القبعة.",
+  "He came in with his teacup in his hand.": "دخل وفنجان الشاي في إيده.",
+  "The King asked him questions, but his answers made no sense.": "الملك سأله أسئلة، بس إجاباته ما كانش ليها معنى.",
+  "\"Take off your hat,\" said the King.": "«اقلع قبعاتك،» قال الملك.",
+  "\"It is not mine,\" said the Hatter.": "«هي مش بتاعتي،» قال صاحب القبعة.",
+  "Then the cook came.": "وبعدها جت الطباخة.",
+  "She said that the tarts were made of pepper, and everybody began to sneeze.": "قالت إن التورتات كانت معمولة من فلفل، وكل الناس بدأت تعطس.",
+  "The King was angry, and the room was very loud.": "الملك غضب، والأوضة بقت دوشة جدًا.",
+  "Then the White Rabbit read a letter.": "وبعدها الأرنب الأبيض قرأ خطاب.",
+  "Nobody knew who wrote it, and nobody could understand it.": "محدش عرف مين كتبه، ومحدش فهمه.",
+  "The King said, \"If there is no meaning, that saves a lot of trouble.\"": "الملك قال: «لو مفيش معنى، ده يوفر مشاكل كتير.»",
+  "Alice was growing bigger and bigger.": "أليس كانت بتكبر أكتر وأكتر.",
+  "She stood up, and her head hit the roof of the room.": "قامت، وراسها خبطت في سقف الأوضة.",
+  "\"You are a very big girl,\" said the Queen.": "«إنتي بنت كبيرة جدًا،» قالت الملكة.",
+  "\"You should be afraid of me.\"": "«لازم تخافي مني.»",
+  "\"I am not afraid of you,\" said Alice.": "«أنا مش خايفة منك،» قالت أليس.",
+  "\"You are only a pack of cards!\"": "«إنتو كوتشينة بس!»",
+  "Everybody looked at her.": "كلهم بصوا عليها.",
+  "The cards flew up in the air, and they came down on her like leaves.": "الكوتشينة طارت في الهوا، ونزلت عليها زي ورق الشجر.",
+  "Alice put her hands in front of her face.": "أليس حطت إيديها قدام وشها.",
+  "Then she opened her eyes.": "وبعدها فتحت عينيها.",
+  "She was under the tree again, and her sister was beside her.": "كانت تحت الشجرة تاني، وأختها جنبها.",
+  "\"Wake up, Alice,\" said her sister.": "«اصحي يا أليس،» قالت أختها.",
+  "\"You have been asleep for a long time.\"": "«إنتي نايمة من وقت طويل.»",
+  "Alice sat up and looked around.": "أليس قعدت وبصت حوالين نفسها.",
+  "There was no rabbit, and no Queen, and no tea party.": "ما كانش فيه أرنب ولا ملكة ولا حفلة شاي.",
+  "\"I had a strange dream,\" said Alice.": "«شفت حلم غريب،» قالت أليس.",
+  "\"There was a rabbit with a watch, and a cat that smiled, and a Queen who wanted to cut off everybody's head.\"": "«كان فيه أرنب بساعة، وقطة بتبتسم، وملكة عايزة تقطع راس كل واحد.»",
+  "Her sister smiled.": "أختها ابتسمت.",
+  "\"Come,\" she said, \"it is time to go home.\"": "«تعالي،» قالت، «الوقت جه نروح البيت.»",
+  "Alice took her hand, and they walked home through the warm afternoon.": "أليس مسكت إيدها، ومشيوا للبيت في الضهر الدافي.",
+  "\"Did you steal the tarts?\"": "«إنت سرقت التورتات؟»",
+  "asked the King.": "سأل الملك."
+ }
+}

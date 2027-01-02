@@ -1,0 +1,131 @@
+{
+ "title": "ابن الملك",
+ "titleEn": "The King's Son",
+ "lines": [
+  [
+   "A soldier opened the door and looked at the boy in the prince's clothes. He did not know that this was Tom. He thought it was the prince. \"Your Highness,\" he said, \"the king is very ill. He is asking for you.\"",
+   ""
+  ],
+  [
+   "Tom did not know what to say. He wanted to tell the soldier the truth, but he was afraid. Edward was not there, and nobody would believe a boy from Offal Court.",
+   ""
+  ],
+  [
+   "The soldier took Tom through long rooms and up a wide stair. The walls were covered with gold, and the floors were soft under his feet. Tom had never seen anything like it.",
+   ""
+  ],
+  [
+   "At the door of the king's room, a doctor stopped them. \"The king is very weak,\" he said. \"You must be quiet.\"",
+   ""
+  ],
+  [
+   "The king lay in a big bed. His face was white, and his eyes were closed. When he heard the door, he opened his eyes and looked at Tom.",
+   ""
+  ],
+  [
+   "\"Come here, my son,\" said the king. \"I am going to die, and you will be king after me. Promise me that you will be good to my people.\"",
+   ""
+  ],
+  [
+   "Tom's heart was beating fast. He opened his mouth, but no words came. He wanted to say, \"I am not your son. I am Tom Canty, and I am nobody.\" But the king was so ill, and so sad, that Tom could not say it.",
+   ""
+  ],
+  [
+   "\"I will be good to them,\" Tom said at last. \"I promise.\"",
+   ""
+  ],
+  [
+   "The king smiled, and closed his eyes. Tom stood by the bed for a long time. He was a poor boy from a narrow street, and now everybody in the palace called him prince.",
+   ""
+  ]
+ ],
+ "words": {
+  "soldier": "عسكري",
+  "highness": "سمو",
+  "truth": "حقيقة",
+  "stair": "سلم",
+  "weak": "ضعيف",
+  "promise": "يوعد",
+  "people": "شعب",
+  "beating": "بيدق",
+  "quiet": "هادي"
+ },
+ "quiz": [
+  {
+   "q": "What did the soldier think when he saw Tom?",
+   "o": [
+    "That Tom was the prince",
+    "That Tom was a thief",
+    "That Tom was a doctor",
+    "That Tom was the king's son's friend"
+   ],
+   "a": 0,
+   "why": "افتكر إن توم هو الأمير لأنه كان لابس هدوم الأمير."
+  },
+  {
+   "q": "What did the doctor say at the king's door?",
+   "o": [
+    "That the king was very weak and they must be quiet",
+    "That the king was well",
+    "That nobody could enter",
+    "That the king wanted food"
+   ],
+   "a": 0,
+   "why": "قال إن الملك ضعيف جدًا ولازم يكونوا هاديين."
+  },
+  {
+   "q": "What did the king ask Tom to promise?",
+   "o": [
+    "To be good to his people",
+    "To find Edward",
+    "To leave the palace",
+    "To bring him a doctor"
+   ],
+   "a": 0,
+   "why": "طلب منه يوعد إنه يبقى طيب مع شعبه."
+  },
+  {
+   "q": "Why could Tom not tell the king the truth?",
+   "o": [
+    "The king was too ill and sad",
+    "The soldier stopped him",
+    "He forgot the words",
+    "He was too happy"
+   ],
+   "a": 0,
+   "why": "الملك كان عيان وحزين لدرجة إن توم ما قدرش يقول الحقيقة."
+  }
+ ],
+ "tr": {
+  "A soldier opened the door and looked at the boy in the prince's clothes.": "عسكري فتح الباب وبص على الولد اللي لابس هدوم الأمير.",
+  "He did not know that this was Tom.": "ما كانش عارف إن ده توم.",
+  "He thought it was the prince.": "افتكر إنه الأمير.",
+  "Tom did not know what to say.": "توم ما كانش عارف يقول إيه.",
+  "He wanted to tell the soldier the truth, but he was afraid.": "كان عايز يقول للعسكري الحقيقة، بس كان خايف.",
+  "Edward was not there, and nobody would believe a boy from Offal Court.": "إدوارد ما كانش موجود، ومحدش هيصدق ولد من أوفال كورت.",
+  "The soldier took Tom through long rooms and up a wide stair.": "العسكري خد توم في أوض طويلة وطلع سلم واسع.",
+  "The walls were covered with gold, and the floors were soft under his feet.": "الحيطان كانت مغطاة بالدهب، والأرض ناعمة تحت رجليه.",
+  "Tom had never seen anything like it.": "توم عمره ما شاف حاجة زي كده.",
+  "At the door of the king's room, a doctor stopped them.": "عند باب أوضة الملك، دكتور وقفهم.",
+  "\"The king is very weak,\" he said.": "«الملك ضعيف جدًا،» قال.",
+  "\"You must be quiet.\"": "«لازم تكونوا هاديين.»",
+  "The king lay in a big bed.": "الملك كان نايم في سرير كبير.",
+  "His face was white, and his eyes were closed.": "وشه كان أبيض وعيونه مقفولة.",
+  "When he heard the door, he opened his eyes and looked at Tom.": "لما سمع الباب فتح عيونه وبص على توم.",
+  "\"Come here, my son,\" said the king.": "«تعالى هنا يا ابني،» قال الملك.",
+  "\"I am going to die, and you will be king after me.": "«أنا هموت، وإنت هتبقى الملك بعدي.",
+  "Promise me that you will be good to my people.\"": "وعدني إنك هتكون طيب مع شعبي.»",
+  "Tom's heart was beating fast.": "قلب توم كان بيدق بسرعة.",
+  "He opened his mouth, but no words came.": "فتح بقه، بس مفيش كلام طلع.",
+  "He wanted to say, \"I am not your son.": "كان عايز يقول: «أنا مش ابنك.",
+  "I am Tom Canty, and I am nobody.\"": "أنا توم كانتـي ومش حد.»",
+  "But the king was so ill, and so sad, that Tom could not say it.": "بس الملك كان عيان وحزين لدرجة إن توم ما قدرش يقولها.",
+  "\"I will be good to them,\" Tom said at last.": "«هكون طيب معاهم،» قال توم في الآخر.",
+  "\"I promise.\"": "«أوعدك.»",
+  "The king smiled, and closed his eyes.": "الملك ابتسم وقفل عينيه.",
+  "Tom stood by the bed for a long time.": "توم وقف جنب السرير وقت طويل.",
+  "He was a poor boy from a narrow street, and now everybody in the palace called him prince.": "كان ولد فقير من شارع ضيق، ودلوقتي كل اللي في القصر بينادوله أمير.",
+  "\"Your Highness,\" he said, \"the king is very ill.": "«يا صاحب السمو،» قال، «الملك عيان جدًا.",
+  "He is asking for you.\"": "وبيطلبك.»"
+ }
+}

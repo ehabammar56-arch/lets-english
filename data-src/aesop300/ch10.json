@@ -1,0 +1,152 @@
+{
+ "title": "حكايات الحكمة والصبر (10)",
+ "titleEn": "Stories of Wit and Patience (10)",
+ "lines": [
+  [
+   "But she was grasping in nature, so she did what the Wolf asked her to do. When the Wolf felt that the bone was gone, he started to walk away. \"But what about my reward!\" called the Crane anxiously. \"What now!\" snarled the Wolf, whirling around. \"Haven't you got it? Isn't it enough that I let you take your head out of my mouth without snapping it off?\"",
+   "ذئب اتنشبت في زوره عظمة وراح للكركي (طير طويل الرقبة) تشيلها له، ولما شالتها رفض يديلها المكافأة وقال إنه سايبها تطلّع راسها من بقه."
+  ],
+  [
+   "One day a shepherd discovered a fat Pig in the meadow where his Sheep were pastured. He very quickly captured the porker, which squealed at the top of its voice the moment the Shepherd laid his hands on it. You would have thought, to hear the loud squealing, that the Pig was being cruelly hurt. But in spite of its squeals and struggles to escape, the Shepherd tucked his prize under his arm and started off to the butcher's in the market place. The Sheep in the pasture were much astonished and amused at the Pig's behavior, and followed the Shepherd and his charge to the pasture gate. \"What makes you squeal like that?\" asked one of the Sheep. \"The Shepherd often catches and carries off one of us. But we should feel very much ashamed to make such a terrible fuss about it like you do.\" \"That is all very well,\" replied the Pig, with a squeal and a frantic kick. \"When he catches you he is only after your wool. But he wants my bacon! gree-ee-ee!\"",
+   "خروف سأل خنزير ليه بيزعق كده لما الراعي يمسكه، فالخنزير رد إن الراعي بياخد من الخروف صوفه بس، لكن منه هو عايز لحمه."
+  ],
+  [
+   "Two men were traveling in company along the road when one of them picked up a well-filled purse. \"How lucky I am!\" he said. \"I have found a purse. Judging by its weight it must be full of gold.\" \"Do not say 'I have found a purse,'\" said his companion.",
+   "اتنين مسافرين لقوا كيس فلوس، واحد قال «أنا لقيت»، والتاني قاله «قول إحنا لقينا». ولما الناس جريت وراهم، الأول قال «إحنا هنتقبض»، فرد عليه: «قول أنا هتقبض»."
+  ]
+ ],
+ "words": {
+  "paws": "كفوف",
+  "timid": "خجول",
+  "haste": "عجلة",
+  "roused": "صحّى",
+  "nap": "قيلولة",
+  "spare": "يسيب / يرحم",
+  "begged": "ترجّى",
+  "repay": "يرد الجميل",
+  "amused": "مبسوط / متسلي",
+  "generous": "كريم",
+  "stalking": "بيتتبع",
+  "prey": "فريسة",
+  "toils": "شبكة",
+  "roaring": "زئير",
+  "struggling": "بيتصارع",
+  "gnawed": "قرض",
+  "parted": "اتقطّع",
+  "feasting": "ياكل كتير",
+  "greedily": "بشراهة",
+  "bone": "عظمة",
+  "throat": "زور",
+  "crane": "طير الكركي",
+  "reward": "مكافأة",
+  "handsomely": "بسخاء",
+  "uneasy": "مش مرتاح",
+  "grasping": "طمّاع",
+  "snarled": "زعق بغضب",
+  "whirling": "لف نفسه",
+  "snapping": "يقطّع",
+  "shepherd": "راعي",
+  "porker": "خنزير",
+  "squealed": "زعق",
+  "captured": "مسك",
+  "cruelly": "بقسوة",
+  "tucked": "حط تحت",
+  "butcher": "جزار",
+  "astonished": "مندهشين",
+  "charge": "اللي شايله",
+  "fuss": "زعيق",
+  "frantic": "مجنون",
+  "wool": "صوف",
+  "bacon": "لحم خنزير",
+  "purse": "كيس فلوس",
+  "companion": "رفيق",
+  "alike": "بالسواء",
+  "misfortunes": "مصائب",
+  "mob": "جماعة",
+  "armed": "مسلحين",
+  "clubs": "عصي",
+  "panic": "رعب",
+  "stick to": "التزم بـ",
+  "bustling": "بيتحركوا بنشاط",
+  "starving": "جعان جدًا",
+  "fiddle": "كمنجة",
+  "humbly": "بتواضع",
+  "whined": "بيتشكى",
+  "shrugged": "هزّ كتفه"
+ },
+ "quiz": [
+  {
+   "q": "What did the Wolf promise the Crane?",
+   "o": [
+    "A handsome reward if she pulled the bone out",
+    "A new nest",
+    "A fish every day",
+    "Nothing at all"
+   ],
+   "a": 0,
+   "why": "وعدها بمكافأة كبيرة لو شالت العظمة."
+  },
+  {
+   "q": "What did the Wolf say when the Crane asked for her reward?",
+   "o": [
+    "That letting her keep her head was reward enough",
+    "That he had no money",
+    "That she would get it later",
+    "That the Crane had lied"
+   ],
+   "a": 0,
+   "why": "قالها: مش كفاية إني سبتك تطلّعي راسك من بقي؟"
+  },
+  {
+   "q": "What did the first traveller say when he found the purse?",
+   "o": [
+    "\"I have found a purse.\"",
+    "\"We have found a purse.\"",
+    "\"Let us share it.\"",
+    "\"Let us leave it.\""
+   ],
+   "a": 0,
+   "why": "قال «أنا لقيت كيس فلوس»، فرفيقه اعترض على كلمة أنا."
+  },
+  {
+   "q": "What did his companion tell him to say instead?",
+   "o": [
+    "We have found a purse",
+    "I will keep the purse",
+    "Let us hide the purse",
+    "Give the purse back"
+   ],
+   "a": 0,
+   "why": "قاله قول «إحنا لقينا كيس فلوس» و«إحنا محظوظين»."
+  }
+ ],
+ "tr": {
+  "But she was grasping in nature, so she did what the Wolf asked her to do.": "بس طبعها كان طمع، فعملت اللي الذئب طلبه منها.",
+  "When the Wolf felt that the bone was gone, he started to walk away.": "لما الذئب حس إن العظمة مشيت، بدأ يمشي.",
+  "\"But what about my reward!\"": "«ومكافأتي؟!»",
+  "called the Crane anxiously.": "نادت الكركي بقلق.",
+  "\"What now!\"": "«إيه ده!»",
+  "snarled the Wolf, whirling around.": "زعق الذئب وهو بيلف حوالين نفسه.",
+  "\"Haven't you got it?": "«ماخدتيهاش؟",
+  "Isn't it enough that I let you take your head out of my mouth without snapping it off?\"": "مش كفاية إني سبتك تطلّعي راسك من بقي من غير ما أقطعه؟»",
+  "One day a shepherd discovered a fat Pig in the meadow where his Sheep were pastured.": "يوم من الأيام راعي لقى خنزير تخين في المرج اللي بيرعى فيه خرافه.",
+  "He very quickly captured the porker, which squealed at the top of its voice the moment the Shepherd laid his hands on it.": "مسك الخنزير بسرعة، والخنزير زعق بأعلى صوته في اللحظة اللي حط الراعي إيديه عليه.",
+  "You would have thought, to hear the loud squealing, that the Pig was being cruelly hurt.": "كنت هتفتكر من الزعيق العالي إن الخنزير بيتعذب بقسوة.",
+  "But in spite of its squeals and struggles to escape, the Shepherd tucked his prize under his arm and started off to the butcher's in the market place.": "بس مع كل زعيقه ومحاولاته يهرب، الراعي حط غنيمته تحت دراعه ومشي للجزار في السوق.",
+  "The Sheep in the pasture were much astonished and amused at the Pig's behavior, and followed the Shepherd and his charge to the pasture gate.": "الخراف في المرج اندهشوا واتسلو من تصرف الخنزير، ومشوا ورا الراعي واللي شايله لحد باب المرج.",
+  "\"What makes you squeal like that?\"": "«إيه اللي بيخليك تزعق كده؟»",
+  "asked one of the Sheep.": "سأل خروف منهم.",
+  "\"The Shepherd often catches and carries off one of us.": "«الراعي كتير بيمسك واحد فينا ويشيله.",
+  "But we should feel very much ashamed to make such a terrible fuss about it like you do.\"": "بس إحنا هنكسف جدًا لو عملنا الزعيق الرهيب ده زي ما إنت بتعمل.»",
+  "\"That is all very well,\" replied the Pig, with a squeal and a frantic kick.": "«الكلام ده حلو،» رد الخنزير بزعيقة ورفسة مجنونة.",
+  "\"When he catches you he is only after your wool.": "«لما يمسكك هو عايز صوفك بس.",
+  "But he wants my bacon!": "لكن مني هو عايز لحمي!",
+  "gree-ee-ee!\"": "«جريييع!»",
+  "Two men were traveling in company along the road when one of them picked up a well-filled purse.": "اتنين رجال كانوا مسافرين مع بعض على الطريق، وواحد فيهم لقى كيس فلوس مليان.",
+  "\"How lucky I am!\"": "«أنا محظوظ قد إيه!»",
+  "he said.": "قال.",
+  "\"I have found a purse.": "«أنا لقيت كيس فلوس.",
+  "Judging by its weight it must be full of gold.\"": "من وزنه أكيد مليان دهب.»",
+  "\"Do not say 'I have found a purse,'\" said his companion.": "«متقولش أنا لقيت كيس فلوس،» قال رفيقه."
+ }
+}

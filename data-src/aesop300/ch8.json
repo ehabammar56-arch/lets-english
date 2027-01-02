@@ -1,0 +1,121 @@
+{
+ "title": "حكايات الغرور (8)",
+ "titleEn": "Stories About Pride (8)",
+ "lines": [
+  [
+   "\"I hear you,\" said the Wolf, \"and I haven't the least grudge against you for what you say or do. When you are up there it is the roof that's talking, not you.\"",
+   "جدي صغير كان واقف على سطح سقيفة، فقعد يتريق على ذئب. الذئب قاله أنا سامعك، بس اللي بيتكلم دلوقتي هو السطح مش إنت."
+  ],
+  [
+   "A Gnat flew over the meadow with much buzzing for so small a creature and settled on the tip of one of the horns of a Bull. After he had rested a short time, he made ready to fly away. But before he left he begged the Bull's pardon for having used his horn for a resting place. \"You must be very glad to have me go now,\" he said. \"It's all the same to me,\" replied the Bull. \"I did not even know you were there.\"",
+   ""
+  ],
+  [
+   "Two Travellers, walking in the noonday sun, sought the shade of a widespreading tree to rest. As they lay looking up among the pleasant leaves, they saw that it was a Plane Tree. \"How useless is the Plane!\" said one of them. \"It bears no fruit whatever, and only serves to litter the ground with leaves.\" \"Ungrateful creatures!\" said a voice from the Plane Tree. \"You lie here in my cooling shade, and yet you say I am useless! Thus ungratefully, O Jupiter, do men receive their blessings!\"",
+   ""
+  ],
+  [
+   "A Wolf left his lair one evening in fine spirits and an excellent appetite. As he ran, the setting sun cast his shadow far out on the ground, and it looked as if the wolf were a hundred times bigger than he really was. \"Why,\" exclaimed the Wolf proudly, \"see how big I am! Fancy me running away from a puny Lion! I'll show him who is fit to be king, he or I.\" Just then an immense shadow blotted him out entirely, and the next instant a Lion struck him down with a single blow.",
+   "ذئب شاف خياله طويل على الأرض في الغروب فافتكر إنه بقى عملاق وقرر يتحدى الأسد، وفي نفس اللحظة ظل أكبر غطاه والأسد ضربه ضربة واحدة وقعته."
+  ]
+ ],
+ "words": {
+  "eagle": "نسر",
+  "claws": "مخالب",
+  "wool": "صوف",
+  "wagon": "عربية",
+  "gnat": "بعوضة",
+  "bull": "ثور",
+  "sting": "لسعة",
+  "horn": "قرن",
+  "horns": "قرون",
+  "buzzed": "طنّ",
+  "shadow": "خيال",
+  "branch": "فرع",
+  "branches": "فروع",
+  "plane": "دلب",
+  "leaves": "أوراق",
+  "trunk": "جذع",
+  "lair": "عرين",
+  "spirits": "مزاج",
+  "appetite": "شهية",
+  "setting": "غايب",
+  "proudly": "بفخر",
+  "puny": "ضعيف",
+  "fit": "يستاهل",
+  "immense": "ضخم",
+  "blotted": "غطّى",
+  "blow": "ضربة"
+ },
+ "quiz": [
+  {
+   "q": "What did the Gnat do to the Bull?",
+   "o": [
+    "It rested on his horn and then asked his pardon",
+    "It stung him",
+    "It woke him up",
+    "It ate his food"
+   ],
+   "a": 0,
+   "why": "البعوضة استريحت على قرن الثور وطلبت السماح قبل ما تمشي."
+  },
+  {
+   "q": "How did the Bull answer the Gnat?",
+   "o": [
+    "He said he did not even know it was there",
+    "He said he was angry",
+    "He asked it to stay",
+    "He tried to hit it"
+   ],
+   "a": 0,
+   "why": "الثور قاله: ما كنتش عارف إنك هنا أصلاً."
+  },
+  {
+   "q": "Why did the Wolf think he was huge?",
+   "o": [
+    "Because his shadow in the setting sun looked a hundred times bigger",
+    "Because he had eaten a lot",
+    "Because he was the strongest animal",
+    "Because the Lion told him"
+   ],
+   "a": 0,
+   "why": "خياله في الغروب كان شكله أكبر منه بمية مرة."
+  },
+  {
+   "q": "What happened to the Wolf in the end?",
+   "o": [
+    "A Lion struck him down with a single blow",
+    "He became king",
+    "He ran away",
+    "He found a bigger shadow"
+   ],
+   "a": 0,
+   "why": "خيال ضخم غطاه، والأسد ضربه ضربة واحدة ووقّعه."
+  }
+ ],
+ "tr": {
+  "\"I hear you,\" said the Wolf, \"and I haven't the least grudge against you for what you say or do.": "«أنا سامعك،» قال الذئب، «ومش شايل منك أي غل على اللي بتقوله أو بتعمله.",
+  "When you are up there it is the roof that's talking, not you.\"": "وإنت فوق هناك، اللي بيتكلم هو السطح مش إنت.»",
+  "A Gnat flew over the meadow with much buzzing for so small a creature and settled on the tip of one of the horns of a Bull.": "بعوضة طارت فوق المرج بطنين كتير بالنسبة لكائن صغير كده، وقعدت على طرف واحد من قرون ثور.",
+  "After he had rested a short time, he made ready to fly away.": "بعد ما ارتاحت شوية، استعدت إنها تطير.",
+  "But before he left he begged the Bull's pardon for having used his horn for a resting place.": "بس قبل ما تمشي اعتذرت من الثور إنها استخدمت قرنه مكان راحة.",
+  "\"You must be very glad to have me go now,\" he said.": "«أكيد إنت مبسوط إني همشي دلوقتي،» قالت.",
+  "\"It's all the same to me,\" replied the Bull.": "«ده كله زي بعضه بالنسبة ليا،» رد الثور.",
+  "\"I did not even know you were there.\"": "«أنا أصلاً ما كنتش عارف إنك هنا.»",
+  "Two Travellers, walking in the noonday sun, sought the shade of a widespreading tree to rest.": "مسافرين كانوا ماشيين في شمس نص النهار، ودوروا على ظل شجرة كبيرة منتشرة يستريحوا فيه.",
+  "As they lay looking up among the pleasant leaves, they saw that it was a Plane Tree.": "وهم نايمين بيبصوا لفوق بين الورق الجميل، شافوا إنها شجرة دلب.",
+  "\"How useless is the Plane!\"": "«شجرة الدلب دي بلا فايدة!»",
+  "said one of them.": "قال واحد منهم.",
+  "\"It bears no fruit whatever, and only serves to litter the ground with leaves.\"": "«ما بتطلعش فاكهة خالص، وكل فايدتها إنها تبعزق ورق على الأرض.»",
+  "\"Ungrateful creatures!\"": "«يا كائنات ناكرة للجميل!»",
+  "said a voice from the Plane Tree.": "قال صوت من شجرة الدلب.",
+  "\"You lie here in my cooling shade, and yet you say I am useless!": "«إنتوا نايمين هنا في ظلي البارد، وبعدين تقولوا إني بلا فايدة!",
+  "Thus ungratefully, O Jupiter, do men receive their blessings!\"": "كده يا زيوس الناس بتستقبل نعمك بنكران الجميل!»",
+  "A Wolf left his lair one evening in fine spirits and an excellent appetite.": "ذئب خرج من عرينه مسا يوم وهو مبسوط ومزاجه حلو وشهيته مفتوحة.",
+  "As he ran, the setting sun cast his shadow far out on the ground, and it looked as if the wolf were a hundred times bigger than he really was.": "وهو بيجري، الشمس اللي بتغيب رمت خياله بعيد على الأرض، وشكله كان زي ذئب أكبر من حجمه بمية مرة.",
+  "\"Why,\" exclaimed the Wolf proudly, \"see how big I am!": "«ليه،» صرخ الذئب بفخر، «شوفوني أنا قد إيه كبير!",
+  "Fancy me running away from a puny Lion!": "تخيلوا إني أجري من أسد ضعيف!",
+  "I'll show him who is fit to be king, he or I.\"": "هَوريه مين يستاهل يبقى ملك، هو ولا أنا.»",
+  "Just then an immense shadow blotted him out entirely, and the next instant a Lion struck him down with a single blow.": "وفي اللحظة دي خيال ضخم غطاه كله، وفي الثانية اللي بعدها أسد ضربه ضربة واحدة ووقّعه."
+ }
+}

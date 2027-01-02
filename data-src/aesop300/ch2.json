@@ -1,0 +1,97 @@
+{
+ "title": "حكايات الحيوان والذئب (2)",
+ "titleEn": "Animals and the Wolf (2)",
+ "lines": [
+  [
+   "They say that Jupiter punished him so, because he was such a lazy stay-at-home that he would not go to Jupiter's wedding, even when especially invited. After many years, Tortoise began to wish he had gone to that wedding. When he saw how gaily the birds flew about and how the Hare and the Chipmunk and all the other animals ran nimbly by, always eager to see everything there was to be seen, the Tortoise felt very sad and discontented. He wanted to see the world too, and there he was with a house on his back and little short legs that could hardly drag him along. One day he met a pair of Ducks and told them all his trouble. \"We can help you to see the world,\" said the Ducks. \"Take hold of this stick with your teeth and we will carry you far up in the air where you can see the whole countryside. But keep quiet or you will be sorry.\" The Tortoise was very glad indeed. He seized the stick firmly with his teeth, the two Ducks took hold of it one at each end, and away they sailed up toward the clouds. Just then a Crow flew by. He was very much astonished at the strange sight and cried: \"This must surely be the King of Tortoises!\" \"Why certainly----\" began the Tortoise. But as he opened his mouth to say these foolish words he lost his hold on the stick, and down he fell to the ground, where he was dashed to pieces on a rock.",
+   "السلحفاة كانت شايلة بيتها على ضهرها ومش قادرة تسافر. بطتين عرضوا يطيروا بيها وهي ماسكة عصاية بسنّها بشرط تسكت. لما الغراب ناداها ملك السلاحف ردّت وفتحت بقها، فوقعت."
+  ],
+  [
+   "\"Why in the world do you walk sideways like that?\" said a Mother Crab to her son. \"You should always walk straight forward with your toes turned out.\"",
+   "أم السلطعون قالت لابنها امشي عدل مش بالعرض، فقال لها ورّيني. حاولت وحاولت، بس مقدرتش غير تمشي بالعرض زي ابنها، ووقعت على وشها."
+  ]
+ ],
+ "words": {
+  "kid": "جدي",
+  "flock": "قطيع",
+  "shepherd": "راعي",
+  "pasture": "مرعى",
+  "vine": "شجرة عنب متسلقة",
+  "ripe": "مستوي",
+  "bunch": "عنقود",
+  "juice": "عصير",
+  "watered": "سال لعابه",
+  "longingly": "بشوق",
+  "leap": "نطة",
+  "vain": "من غير فايدة",
+  "disgust": "قرف",
+  "fool": "أهبل",
+  "sour": "حامي",
+  "scornfully": "باحتقار"
+ },
+ "quiz": [
+  {
+   "q": "What did the Ducks tell the Tortoise to do to see the world?",
+   "o": [
+    "Hold a stick in his teeth while they carried him",
+    "Climb on their backs",
+    "Swim behind them",
+    "Close his eyes and jump"
+   ],
+   "a": 0,
+   "why": "قالوا له يمسك عصاية بسنانه وهما هيطيروا بيه، بشرط يسكت."
+  },
+  {
+   "q": "Why did the Tortoise fall?",
+   "o": [
+    "He opened his mouth to answer the Crow",
+    "The stick broke",
+    "The Ducks dropped him",
+    "The wind was too strong"
+   ],
+   "a": 0,
+   "why": "الغراب ناداه «ملك السلاحف»، ففتح بقّه يرد ووقع."
+  },
+  {
+   "q": "What did the Mother Crab tell her son?",
+   "o": [
+    "To walk straight forward with his toes turned out",
+    "To walk faster",
+    "To stay near the sea",
+    "To hide from the birds"
+   ],
+   "a": 0,
+   "why": "قالت له يمشي عدل ورجليه للقدام، مش بالعرض."
+  },
+  {
+   "q": "Why did the Tortoise want to see the world?",
+   "o": [
+    "He was tired of staying at home with a house on his back",
+    "He wanted to find Jupiter",
+    "He was looking for food",
+    "The Ducks asked him to teach them"
+   ],
+   "a": 0,
+   "why": "السلحفاة زهقت من القعدة في البيت وحبت تشوف الدنيا زي الطيور والأرنب."
+  }
+ ],
+ "tr": {
+  "They say that Jupiter punished him so, because he was such a lazy stay-at-home that he would not go to Jupiter's wedding, even when especially invited.": "بيقولوا إن زيوس عاقبه كده، لأنه كان كسول وملازم البيت لدرجة إنه رفض يروح فرح زيوس حتى لما اتعزم مخصوص.",
+  "After many years, Tortoise began to wish he had gone to that wedding.": "بعد سنين كتير، السلحفاة بدأت تتمنى إنها كانت راحت الفرح ده.",
+  "When he saw how gaily the birds flew about and how the Hare and the Chipmunk and all the other animals ran nimbly by, always eager to see everything there was to be seen, the Tortoise felt very sad and discontented.": "لما شاف الطيور بتطير بمرح، والأرنب والسنجاب وكل الحيوانات التانية بيجروا بخفة، دايمًا متلهفين يشوفوا كل حاجة، السلحفاة حسّت بحزن وعدم رضا.",
+  "He wanted to see the world too, and there he was with a house on his back and little short legs that could hardly drag him along.": "هو كمان كان عايز يشوف الدنيا، وهو قاعد ببيت على ضهره ورجلين قصيرين بالعافية يسحبوه.",
+  "One day he met a pair of Ducks and told them all his trouble.": "في يوم قابله بطتين وحكالهم على مشكلته كلها.",
+  "\"We can help you to see the world,\" said the Ducks.": "«إحنا نقدر نساعدك تشوف الدنيا،» قالت البطتين.",
+  "\"Take hold of this stick with your teeth and we will carry you far up in the air where you can see the whole countryside.": "«امسك العصاية دي بسنانك وإحنا هنطير بيك عالي في الهوا تشوف الريف كله.",
+  "But keep quiet or you will be sorry.\"": "بس اسكت خالص وإلا هتندم.»",
+  "The Tortoise was very glad indeed.": "السلحفاة كانت سعيدة جدًا.",
+  "He seized the stick firmly with his teeth, the two Ducks took hold of it one at each end, and away they sailed up toward the clouds.": "مسك العصاية بسنانها بقوة، والبطتين مسكوا فيها من الطرفين، وطاروا لفوق ناحية السحاب.",
+  "Just then a Crow flew by.": "في اللحظة دي غراب طار جنبهم.",
+  "He was very much astonished at the strange sight and cried: \"This must surely be the King of Tortoises!\"": "اندهش جدًا من المنظر الغريب وصاح: «ده أكيد ملك السلاحف!»",
+  "\"Why certainly----\" began the Tortoise.": "«طبعًا ليه لأ—» بدأ السلحفاة.",
+  "But as he opened his mouth to say these foolish words he lost his hold on the stick, and down he fell to the ground, where he was dashed to pieces on a rock.": "لكن أول ما فتح بقه يقول الكلمتين الحمق، ساب العصاية، ووقع على الأرض واتكسر على صخرة.",
+  "\"Why in the world do you walk sideways like that?\"": "«إيه اللي يخليك تمشي جانبي كده؟»",
+  "said a Mother Crab to her son.": "قالت أم سلطعون لابنها.",
+  "\"You should always walk straight forward with your toes turned out.\"": "«المفروض تمشي دايمًا لقدام مستقيم وأصابع رجلك مفرودة للخارج.»"
+ }
+}

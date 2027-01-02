@@ -1,0 +1,139 @@
+{
+ "title": "الكنز",
+ "titleEn": "The Treasure",
+ "lines": [
+  [
+   "In the morning the pirates came to the hill. They had guns in their hands, and they were shouting. The captain, the doctor, the squire and I stood behind the rocks near the cave.",
+   ""
+  ],
+  [
+   "\"Do not shoot until I tell you,\" said the captain. His voice was quiet, and his hands were steady.",
+   ""
+  ],
+  [
+   "The pirates came closer. Then Ben Gunn stood up on the rocks and shouted, \"Stop! I know this island better than you!\" The pirates stopped and looked at him.",
+   ""
+  ],
+  [
+   "In that moment the captain gave the order, and we fired. Two pirates fell, and the others ran back down the hill.",
+   ""
+  ],
+  [
+   "Long John Silver was not with them. He was hiding in the trees, and he had a rope around my arm. \"You will come with me, boy,\" he said. \"You know where the gold is.\"",
+   ""
+  ],
+  [
+   "I took Silver to the place on the map. The hill was there, and the cross was there, and the hole under the tree was there. But the hole was empty. The treasure was gone.",
+   ""
+  ],
+  [
+   "Silver's face went white. \"Somebody has taken it,\" he said. Then he looked at me, and I looked at him, and I said nothing.",
+   ""
+  ],
+  [
+   "Then the doctor and the squire came out of the trees with their guns. The pirates ran away, and Silver put down his knife. \"I am your prisoner,\" he said.",
+   ""
+  ],
+  [
+   "We found the gold in Ben Gunn's cave. He had carried it there three years before, piece by piece. There was gold, and silver, and a great many coins, and we filled the small boat again and again.",
+   ""
+  ],
+  [
+   "We sailed home with the treasure. Silver escaped on the way, and we never saw him again. I am older now, and I have a little money, but I still dream about the island, and the sea, and the man with one leg.",
+   ""
+  ]
+ ],
+ "words": {
+  "guns": "بنادق",
+  "steady": "ثابت",
+  "closer": "أقرب",
+  "fired": "ضرب نار",
+  "fell": "وقع",
+  "rope": "حبل",
+  "hole": "حفرة",
+  "empty": "فاضي",
+  "prisoner": "أسير",
+  "coins": "عملات",
+  "escaped": "هرب",
+  "dream": "يحلم"
+ },
+ "quiz": [
+  {
+   "q": "What did Ben Gunn shout to the pirates?",
+   "o": [
+    "That he knew the island better than they did",
+    "That the treasure was gone",
+    "That he was the captain",
+    "That they should go home"
+   ],
+   "a": 0,
+   "why": "صرخ إنه عارف الجزيرة أكتر منهم، وده شغلهم لحظة."
+  },
+  {
+   "q": "What happened when the captain gave the order?",
+   "o": [
+    "They fired and two pirates fell",
+    "The pirates ran away at once",
+    "Silver gave up",
+    "Ben Gunn was hurt"
+   ],
+   "a": 0,
+   "why": "ضربوا نار، واتنين قراصنة وقعوا، والباقي جري."
+  },
+  {
+   "q": "What did Silver and Jim find at the place on the map?",
+   "o": [
+    "The hole was empty - the treasure was gone",
+    "The gold was there",
+    "A new ship",
+    "Ben Gunn waiting"
+   ],
+   "a": 0,
+   "why": "التل والصليب والحفرة كانوا موجودين، بس الحفرة كانت فاضية."
+  },
+  {
+   "q": "Where was the gold?",
+   "o": [
+    "In Ben Gunn's cave",
+    "On the ship",
+    "Under the hill",
+    "With the pirates"
+   ],
+   "a": 0,
+   "why": "بن جان كان شاله للكهف حتة حتة من تلات سنين."
+  }
+ ],
+ "tr": {
+  "In the morning the pirates came to the hill.": "الصبح القراصنة جم للتل.",
+  "They had guns in their hands, and they were shouting.": "كان في إيديهم بنادق، وكانوا بيصرخوا.",
+  "The captain, the doctor, the squire and I stood behind the rocks near the cave.": "الكابتن والدكتور والسكوير وأنا وقفنا ورا الصخور جنب الكهف.",
+  "\"Do not shoot until I tell you,\" said the captain.": "«ماتضربوش نار لحد ما أقولكم،» قال الكابتن.",
+  "His voice was quiet, and his hands were steady.": "صوته كان هادي وإيديه ثابتة.",
+  "The pirates came closer.": "القراصنة قرّبوا.",
+  "Then Ben Gunn stood up on the rocks and shouted, \"Stop!": "وبعدها بن جان وقف على الصخور وصرخ: «استنوا!",
+  "I know this island better than you!\"": "أنا عارف الجزيرة دي أكتر منكم!»",
+  "The pirates stopped and looked at him.": "القراصنة وقفوا وبصوا عليه.",
+  "In that moment the captain gave the order, and we fired.": "وفي اللحظة دي الكابتن أصدر الأمر وضربنا نار.",
+  "Two pirates fell, and the others ran back down the hill.": "اتنين قراصنة وقعوا، والباقي جريوا نازلين التل.",
+  "Long John Silver was not with them.": "لونج جون سيلفر ما كانش معاهم.",
+  "He was hiding in the trees, and he had a rope around my arm.": "كان مستخبي في الشجر، وكان لافف حبل على دراعي.",
+  "\"You will come with me, boy,\" he said.": "«إنت هتيجي معايا يا ولد،» قال.",
+  "\"You know where the gold is.\"": "«إنت عارف الدهب فين.»",
+  "I took Silver to the place on the map.": "خدت سيلفر للمكان اللي في الخريطة.",
+  "The hill was there, and the cross was there, and the hole under the tree was there.": "التل كان موجود، والصليب كان موجود، والحفرة تحت الشجرة كانت موجودة.",
+  "But the hole was empty.": "بس الحفرة كانت فاضية.",
+  "The treasure was gone.": "الكنز مشي.",
+  "Silver's face went white.": "وش سيلفر ابيض.",
+  "\"Somebody has taken it,\" he said.": "«حد خده،» قال.",
+  "Then he looked at me, and I looked at him, and I said nothing.": "وبعدها بص لي، وأنا بصيت له، وما قلتش حاجة.",
+  "Then the doctor and the squire came out of the trees with their guns.": "وبعدها الدكتور والسكوير طلعوا من الشجر بالبنادق.",
+  "The pirates ran away, and Silver put down his knife.": "القراصنة جريوا، وسيلفر حط سكينته.",
+  "\"I am your prisoner,\" he said.": "«أنا أسيركم،» قال.",
+  "We found the gold in Ben Gunn's cave.": "لقينا الدهب في كهف بن جان.",
+  "He had carried it there three years before, piece by piece.": "هو كان شاله هناك من تلات سنين، حتة حتة.",
+  "There was gold, and silver, and a great many coins, and we filled the small boat again and again.": "كان فيه دهب وفضة وعملات كتير جدًا، وملينا المركب الصغير مرة ورا مرة.",
+  "We sailed home with the treasure.": "أبحرنا للبيت بالكنز.",
+  "Silver escaped on the way, and we never saw him again.": "سيلفر هرب في السكة، وعمرنا ما شفناه تاني.",
+  "I am older now, and I have a little money, but I still dream about the island, and the sea, and the man with one leg.": "أنا كبرت دلوقتي، وعندي شوية فلوس، بس لسه بحلم بالجزيرة والبحر والراجل اللي برجل واحدة."
+ }
+}

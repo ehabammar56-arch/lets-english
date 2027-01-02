@@ -1,0 +1,115 @@
+{
+ "title": "التمثال",
+ "titleEn": "The Statue",
+ "lines": [
+  [
+   "High above the city, on a tall column, stood the statue of the Happy Prince. He was covered with thin leaves of gold, and he had two bright sapphires for eyes. A big red ruby was in his sword.",
+   ""
+  ],
+  [
+   "Everybody in the city liked the statue. \"He is as beautiful as the weather-cock,\" said one of the town councillors. \"But not so useful,\" he added, because he was afraid people would think he was not practical.",
+   ""
+  ],
+  [
+   "One night a little Swallow flew over the city. He was flying to Egypt, where his friends were waiting. He saw the statue and came down to rest between its feet.",
+   ""
+  ],
+  [
+   "Then a drop of water fell on him. He looked up. The statue was crying. \"Who are you?\" asked the Swallow.",
+   ""
+  ],
+  [
+   "\"I am the Happy Prince,\" said the statue. \"When I was alive, I had a heart, and I did not know what tears were. Now I am dead, and they have put me up here, and I can see all the unhappiness of the city.\"",
+   ""
+  ],
+  [
+   "\"There is a poor woman in a little house,\" said the Prince. \"Her son is ill, and he wants an orange. Take the ruby from my sword and give it to her.\"",
+   ""
+  ],
+  [
+   "\"My friends are waiting for me in Egypt,\" said the Swallow. But the Prince looked so sad that the Swallow took the ruby and flew to the poor woman's house.",
+   ""
+  ]
+ ],
+ "words": {
+  "statue": "تمثال",
+  "column": "عمود",
+  "sapphires": "ياقوت أزرق",
+  "ruby": "ياقوتة حمرا",
+  "sword": "سيف",
+  "councillor": "عضو مجلس",
+  "swallow": "عصفور سنونو",
+  "tears": "دموع",
+  "unhappiness": "حزن"
+ },
+ "quiz": [
+  {
+   "q": "What was the statue made of?",
+   "o": [
+    "Thin leaves of gold, with sapphires for eyes and a ruby in his sword",
+    "Stone and wood",
+    "Silver and glass",
+    "Marble only"
+   ],
+   "a": 0,
+   "why": "كان مغطى بورق دهب، وعيونه ياقوت أزرق، وفي سيفه ياقوتة حمرا."
+  },
+  {
+   "q": "Why was the statue crying?",
+   "o": [
+    "He could see all the unhappiness of the city",
+    "He was cold",
+    "He wanted to go home",
+    "The bird woke him"
+   ],
+   "a": 0,
+   "why": "قال إنه بقى شايف كل حزن المدينة وهو ميت ومحطوط فوق."
+  },
+  {
+   "q": "What did the Prince ask the Swallow to do?",
+   "o": [
+    "Take the ruby to a poor woman with a sick son",
+    "Find his friends",
+    "Fly home",
+    "Sing for him"
+   ],
+   "a": 0,
+   "why": "طلب منه ياخد الياقوتة للست الفقيرة اللي ابنها عيان."
+  },
+  {
+   "q": "Why did the Swallow stay?",
+   "o": [
+    "The Prince looked so sad",
+    "He was too tired",
+    "He liked the city",
+    "His wing was hurt"
+   ],
+   "a": 0,
+   "why": "الأمير كان حزين لدرجة إن السنونو خد الياقوتة وطار بيها."
+  }
+ ],
+ "tr": {
+  "High above the city, on a tall column, stood the statue of the Happy Prince.": "عالي فوق المدينة، على عمود طويل، كان واقف تمثال الأمير السعيد.",
+  "He was covered with thin leaves of gold, and he had two bright sapphires for eyes.": "كان مغطى بورق دهب رفيع، وعنده ياقوتين أزرق لامعين مكان العيون.",
+  "A big red ruby was in his sword.": "وكان فيه ياقوتة حمرا كبيرة في سيفه.",
+  "Everybody in the city liked the statue.": "كل اللي في المدينة كان بيحب التمثال.",
+  "\"He is as beautiful as the weather-cock,\" said one of the town councillors.": "«هو حلو زي ديك الرياح،» قال واحد من أعضاء المجلس.",
+  "\"But not so useful,\" he added, because he was afraid people would think he was not practical.": "«بس مش مفيد زييه،» زاد، لأنه كان خايف الناس تفتكر إنه مش عملي.",
+  "One night a little Swallow flew over the city.": "في ليلة من الليالي عصفور سنونو صغير طار فوق المدينة.",
+  "He was flying to Egypt, where his friends were waiting.": "كان طاير لمصر، وأصحابه مستنيينه هناك.",
+  "He saw the statue and came down to rest between its feet.": "شاف التمثال ونزل يستريح بين رجليه.",
+  "Then a drop of water fell on him.": "وبعدها نقطة مية وقعت عليه.",
+  "He looked up.": "بص لفوق.",
+  "The statue was crying.": "التمثال كان بيعيّط.",
+  "\"I am the Happy Prince,\" said the statue.": "«أنا الأمير السعيد،» قال التمثال.",
+  "\"When I was alive, I had a heart, and I did not know what tears were.": "«وأنا عايش كان عندي قلب، وما كنتش أعرف الدموع إيه.",
+  "Now I am dead, and they have put me up here, and I can see all the unhappiness of the city.\"": "دلوقتي أنا ميت، وحطوني هنا فوق، وبقيت أشوف كل حزن المدينة.»",
+  "\"There is a poor woman in a little house,\" said the Prince.": "«فيه ست فقيرة في بيت صغير،» قال الأمير.",
+  "\"Her son is ill, and he wants an orange.": "«ابنها عيان وعايز برتقانة.",
+  "Take the ruby from my sword and give it to her.\"": "خد الياقوتة من سيفي واديها لها.»",
+  "\"My friends are waiting for me in Egypt,\" said the Swallow.": "«أصحابي مستنييني في مصر،» قال السنونو.",
+  "But the Prince looked so sad that the Swallow took the ruby and flew to the poor woman's house.": "بس الأمير كان حزين لدرجة إن السنونو خد الياقوتة وطار لبيت الست الفقيرة.",
+  "\"Who are you?\"": "«إنت مين؟»",
+  "asked the Swallow.": "سأل السنونو."
+ }
+}

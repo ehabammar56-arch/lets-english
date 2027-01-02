@@ -1,0 +1,109 @@
+{
+ "title": "حكايات الحيوان والذئب (3)",
+ "titleEn": "Animals and the Wolf (3)",
+ "lines": [
+  [
+   "\"Show me how to walk, mother dear,\" answered the little Crab obediently, \"I want to learn.\" So the old Crab tried and tried to walk straight forward. But she could walk sideways only, like her son. And when she wanted to turn her toes out she tripped and fell on her nose.",
+   "أم السلطعون قالت لابنها امشي عدل مش بالعرض، فقال لها ورّيني. حاولت وحاولت، بس مقدرتش غير تمشي بالعرض زي ابنها، ووقعت على وشها."
+  ],
+  [
+   "A Fox one day spied a beautiful bunch of ripe grapes hanging from a vine trained along the branches of a tree. The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them. The bunch hung from a high branch, and the Fox had to jump for it. The first time he jumped he missed it by a long way. So he walked off a short distance and took a running leap at it, only to fall short once more. Again and again he tried, but in vain. Now he sat down and looked at the grapes in disgust. \"What a fool I am,\" he said. \"Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for.\" And off he walked very, very scornfully.",
+   "تعلب شاف عنقود عنب مستوي عالي على الشجرة وحاول يوصله كتير وما قدرش، ففي الآخر مشي وهو بيقول إن العنب حامي أصلاً ومش مستاهل."
+  ],
+  [
+   "An Ox came down to a reedy pool to drink. As he splashed heavily into the water, he crushed a young Frog into the mud. The old Frog soon missed the little one and asked his brothers and sisters what had become of him. \"A great big monster,\" said one of them, \"stepped on little brother with one of his huge feet!\" \"Big, was he!\" said the old Frog, puffing herself up. \"Was he as big as this?\" \"Oh, much bigger!\" they cried. The Frog puffed up still more. \"He could not have been bigger than this,\" she said.",
+   "تور نزل يشرب من بركة وداس ضفدع صغير. أمه سألت إخوته، قالوا إن الوحش أكبر منها بكتير، فضلت تنفخ في نفسها لحد ما فرقعت."
+  ]
+ ],
+ "words": {
+  "kid": "جدي",
+  "flock": "قطيع",
+  "shepherd": "راعي",
+  "pasture": "مرعى",
+  "vine": "شجرة عنب متسلقة",
+  "ripe": "مستوي",
+  "bunch": "عنقود",
+  "juice": "عصير",
+  "watered": "سال لعابه",
+  "longingly": "بشوق",
+  "leap": "نطة",
+  "vain": "من غير فايدة",
+  "disgust": "قرف",
+  "fool": "أهبل",
+  "sour": "حامي",
+  "scornfully": "باحتقار"
+ },
+ "quiz": [
+  {
+   "q": "What did the little Crab ask his mother?",
+   "o": [
+    "To show him how to walk straight",
+    "To carry him",
+    "To find him food",
+    "To leave him alone"
+   ],
+   "a": 0,
+   "why": "قال لأمه: Show me how to walk, mother dear."
+  },
+  {
+   "q": "What did the old Crab find out?",
+   "o": [
+    "She could only walk sideways herself",
+    "That walking straight is easy",
+    "That her son was lazy",
+    "That crabs cannot walk at all"
+   ],
+   "a": 0,
+   "why": "حاولت تمشي عدل كتير بس ما قدرتش، لأنها بتعرف تمشي بالعرض بس زي ابنها."
+  },
+  {
+   "q": "What did the Frogs ask the old Frog about the Ox?",
+   "o": [
+    "Whether the monster was bigger than her",
+    "Where the Ox lived",
+    "What the Ox ate",
+    "How old the Ox was"
+   ],
+   "a": 0,
+   "why": "الضفادع كانت بتقول للضفدعة الكبيرة إن الوحش أكبر منها، وهي بقت تتنفخ."
+  },
+  {
+   "q": "What happened to the old Frog in the end?",
+   "o": [
+    "She burst",
+    "She became as big as the Ox",
+    "She ran away",
+    "She laughed"
+   ],
+   "a": 0,
+   "why": "فضلت تتنفخ لحد ما انفجرت."
+  }
+ ],
+ "tr": {
+  "\"Show me how to walk, mother dear,\" answered the little Crab obediently, \"I want to learn.\"": "«وريني إزاي أمشي يا أمي،» رد السلطعون الصغير بطاعة، «أنا عايز أتعلم.»",
+  "So the old Crab tried and tried to walk straight forward.": "فالأم حاولت وحاولت تمشي مستقيم لقدام.",
+  "But she could walk sideways only, like her son.": "بس ما كانتش تعرف تمشي غير جانبي، زي ابنها.",
+  "And when she wanted to turn her toes out she tripped and fell on her nose.": "ولما حاولت تلف أصابعها للخارج، اتعثرت ووقعت على وشها.",
+  "A Fox one day spied a beautiful bunch of ripe grapes hanging from a vine trained along the branches of a tree.": "يوم من الأيام تعلب شاف عنقود عنب حلو ومستوي متعلق في شجرة عنب متسلقة على فروع شجرة.",
+  "The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them.": "العنب شكله كان هيوقع من كتر العصير، وبق التعلب سال لعابه وهو بيبص عليه بشوق.",
+  "The bunch hung from a high branch, and the Fox had to jump for it.": "العنقود كان متعلق في فرع عالي، والتعلب كان لازم ينط عشان يوصله.",
+  "The first time he jumped he missed it by a long way.": "أول مرة نط، بعُد عنه بمسافة كبيرة.",
+  "So he walked off a short distance and took a running leap at it, only to fall short once more.": "فبعد شوية خطوات ورا واخد نفسه وجري ونط عليه، برضه ما وصلهوش.",
+  "Again and again he tried, but in vain.": "حاول تاني وتالت، بس من غير فايدة.",
+  "Now he sat down and looked at the grapes in disgust.": "في الآخر قعد يبص على العنب بقرف.",
+  "\"What a fool I am,\" he said.": "«أنا أهبل إزاي،» قال.",
+  "\"Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for.\"": "«أنا بتعب نفسي عشان عنقود عنب حامي مش مستاهل إني أبحلق فيه.»",
+  "And off he walked very, very scornfully.": "ومشي وهو باصص عليه باحتقار شديد.",
+  "An Ox came down to a reedy pool to drink.": "ثور نزل يشرب من بركة مليانة قصب.",
+  "As he splashed heavily into the water, he crushed a young Frog into the mud.": "وهو بينزل في الماية بقوة، داس على ضفدع صغير وحشره في الطين.",
+  "The old Frog soon missed the little one and asked his brothers and sisters what had become of him.": "الضفدعة الكبيرة افتقدته بسرعة وسألت أخواته وإخوته إيه اللي حصل له.",
+  "\"A great big monster,\" said one of them, \"stepped on little brother with one of his huge feet!\"": "«وحش كبير جدًا،» قال واحد منهم، «داس على أخونا الصغير برجله الضخمة!»",
+  "\"Big, was he!\"": "«كبير؟»",
+  "said the old Frog, puffing herself up.": "قالت الضفدعة الكبيرة وهي بتنفخ نفسها.",
+  "\"Was he as big as this?\"": "«كان قد كده؟»",
+  "\"Oh, much bigger!\"": "«لأ، أكبر بكتير!»",
+  "they cried.": "صرخوا.",
+  "The Frog puffed up still more.": "الضفدعة نفخت نفسها أكتر.",
+  "\"He could not have been bigger than this,\" she said.": "«ما ينفعش يكون أكبر من كده،» قالت."
+ }
+}

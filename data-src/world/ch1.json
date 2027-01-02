@@ -1,0 +1,128 @@
+{
+ "title": "الرهان",
+ "titleEn": "The Bet",
+ "lines": [
+  [
+   "Phileas Fogg was a quiet man. He lived alone in a big house in London, and he did the same thing every day. He got up at eight, ate breakfast at nine, and read the newspaper until noon.",
+   ""
+  ],
+  [
+   "He was rich, but nobody knew where his money came from. He never visited anybody, and he never went to the theatre. His friends at the Reform Club were the only people he talked to.",
+   ""
+  ],
+  [
+   "One evening in October, Fogg was at the club with his friends. They were talking about a robbery. A thief had taken fifty-five thousand pounds from a bank, and nobody could find him.",
+   ""
+  ],
+  [
+   "\"The thief will never get away,\" said one of the men. \"The world is very big. He could go anywhere.\"",
+   ""
+  ],
+  [
+   "\"The world is not so big,\" said Fogg. \"A man can go around it in eighty days.\"",
+   ""
+  ],
+  [
+   "The other men laughed. \"Impossible!\" said one. \"You could not do it in eighty days, not with trains and ships.\"",
+   ""
+  ],
+  [
+   "\"I think I could,\" said Fogg. \"And I will prove it. I will leave tonight, and I will be back in this room in eighty days at this same time.\"",
+   ""
+  ],
+  [
+   "\"You are joking,\" said the men. \"No,\" said Fogg. \"I will bet twenty thousand pounds of my own money that I can do it.\"",
+   ""
+  ],
+  [
+   "The men looked at each other. Then they agreed. Fogg went home, put a few clothes in a bag, and told his servant, Passepartout, to be ready in ten minutes.",
+   ""
+  ]
+ ],
+ "words": {
+  "quiet": "هادي",
+  "rich": "غني",
+  "robbery": "سرقة",
+  "thief": "حرامي",
+  "bet": "رهان",
+  "prove": "يثبت",
+  "servant": "خادم",
+  "newspaper": "جرنال",
+  "theatre": "مسرح"
+ },
+ "quiz": [
+  {
+   "q": "What did the men at the club talk about?",
+   "o": [
+    "A robbery at a bank",
+    "A new ship",
+    "The weather",
+    "A horse race"
+   ],
+   "a": 0,
+   "why": "كانوا بيتكلموا عن سرقة خمسة وخمسين ألف جنيه من بنك."
+  },
+  {
+   "q": "What did Fogg say about the world?",
+   "o": [
+    "That a man can go around it in eighty days",
+    "That it is too big to travel",
+    "That it is full of thieves",
+    "That he had seen it all"
+   ],
+   "a": 0,
+   "why": "قال إن الراجل يقدر يلف الدنيا في تمانين يوم."
+  },
+  {
+   "q": "What did Fogg bet?",
+   "o": [
+    "Twenty thousand pounds of his own money",
+    "His house",
+    "His servant",
+    "Nothing"
+   ],
+   "a": 0,
+   "why": "راهن بعشرين ألف جنيه من فلوسه إنه هيلف الدنيا في تمانين يوم."
+  },
+  {
+   "q": "Who was Passepartout?",
+   "o": [
+    "Fogg's servant",
+    "Fogg's friend",
+    "A policeman",
+    "A banker"
+   ],
+   "a": 0,
+   "why": "باسبورتوه كان خادم فوج، وقاله يبقى جاهز في عشر دقايق."
+  }
+ ],
+ "tr": {
+  "Phileas Fogg was a quiet man.": "فيلياس فوج كان راجل هادي.",
+  "He lived alone in a big house in London, and he did the same thing every day.": "كان عايش لوحده في بيت كبير في لندن، وبيعمل نفس الحاجة كل يوم.",
+  "He got up at eight, ate breakfast at nine, and read the newspaper until noon.": "كان يصحى الساعة تمانية، يفطر الساعة تسعة، ويقرأ الجرانيل لحد الضهر.",
+  "He was rich, but nobody knew where his money came from.": "كان غني، بس محدش كان عارف فلوسه منين.",
+  "He never visited anybody, and he never went to the theatre.": "عمره ما زار حد، وعمره ما راح مسرح.",
+  "His friends at the Reform Club were the only people he talked to.": "أصحابه في نادي الريفورم كانوا الناس الوحيدين اللي بيتكلم معاهم.",
+  "One evening in October, Fogg was at the club with his friends.": "مسا يوم في أكتوبر، فوج كان في النادي مع أصحابه.",
+  "They were talking about a robbery.": "كانوا بيتكلموا عن سرقة.",
+  "A thief had taken fifty-five thousand pounds from a bank, and nobody could find him.": "حرامي خد خمسة وخمسين ألف جنيه إسترليني من بنك، ومحدش قدر يلاقيه.",
+  "\"The thief will never get away,\" said one of the men.": "«الحرامي مش هيهرب،» قال واحد منهم.",
+  "\"The world is very big.": "«الدنيا كبيرة جدًا.",
+  "He could go anywhere.\"": "ممكن يروح أي مكان.»",
+  "\"The world is not so big,\" said Fogg.": "«الدنيا مش كبيرة أوي،» قال فوج.",
+  "\"A man can go around it in eighty days.\"": "«الراجل يقدر يلفها في تمانين يوم.»",
+  "The other men laughed.": "الرجالة التانيين ضحكوا.",
+  "\"You could not do it in eighty days, not with trains and ships.\"": "«مش هتقدر تعملها في تمانين يوم، ولا بالقطر ولا بالسفينة.»",
+  "\"I think I could,\" said Fogg.": "«أنا أفتكر إني أقدر،» قال فوج.",
+  "\"And I will prove it.": "«وهثبت كده.",
+  "I will leave tonight, and I will be back in this room in eighty days at this same time.\"": "هسافر النهاردة بالليل، وهكون راجع للأوضة دي بعد تمانين يوم في نفس الوقت ده.»",
+  "\"You are joking,\" said the men.": "«إنت بتهزر،» قالوا.",
+  "\"No,\" said Fogg.": "«لأ،» قال فوج.",
+  "\"I will bet twenty thousand pounds of my own money that I can do it.\"": "«هراهن بعشرين ألف جنيه من فلوسي إني هعملها.»",
+  "The men looked at each other.": "الرجالة بصوا لبعض.",
+  "Then they agreed.": "وبعدها وافقوا.",
+  "Fogg went home, put a few clothes in a bag, and told his servant, Passepartout, to be ready in ten minutes.": "فوج راح البيت، حط شوية هدوم في شنطة، وقال لخادمه باسبورتوه يبقى جاهز في عشر دقايق.",
+  "\"Impossible!\"": "«مستحيل!»",
+  "said one.": "قال واحد."
+ }
+}

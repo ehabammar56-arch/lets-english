@@ -1,0 +1,123 @@
+{
+ "title": "كريسماس بوب كراتشيت (8)",
+ "titleEn": "Bob Cratchit's Christmas (8)",
+ "lines": [
+  [
+   "Mrs Cratchit said that he worked too hard, and he said that he did not mind, because he had a good family. Then they all sat closer to the fire and told stories. After dinner the children played, and the house was full of noise again.",
+   ""
+  ],
+  [
+   "Peter wore his father's shirt, and the two little Cratchits danced round the table, and Mrs Cratchit laughed until she had to sit down. Bob looked at them all and said that he was the happiest man in London. The family sat down and ate their dinner.",
+   ""
+  ],
+  [
+   "It was not a big dinner, and the pudding was small, but everybody said it was the best Christmas they had ever had. Then Bob filled the glasses and said, \"A Merry Christmas to us all, my dears. God bless us!\"",
+   ""
+  ],
+  [
+   "\"God bless us every one!\" said Tiny Tim, and the whole family said it with him. Scrooge watched them and felt strange.",
+   ""
+  ],
+  [
+   "He did not laugh at their small pudding any more. He wanted to know if Tiny Tim would live, and the spirit told him that the boy would die if nothing changed. At last the spirit grew older.",
+   ""
+  ],
+  [
+   "His hair turned grey, and his face became tired. \"Are there no prisons?\" he said in a strange voice.",
+   ""
+  ],
+  [
+   "\"Are there no workhouses?\" Then he was gone, and a third spirit was coming. Scrooge had never been inside this house before, and he had never seen the inside of any house like it.",
+   ""
+  ],
+  [
+   "There was not much food, and the chairs were old, but nobody was unhappy. He thought of his own rooms, dark and empty, and of the cold office where Bob worked, and he did not speak for a long time. The second spirit was a giant, and he was laughing when Scrooge came into the room.",
+   ""
+  ]
+ ],
+ "words": {
+  "giant": "عملاق",
+  "holly": "شجر الكريسماس",
+  "crown": "تاج",
+  "pudding": "بودينج",
+  "lame": "أعرج",
+  "beggars": "شحاته",
+  "priest": "قس",
+  "wooden": "خشبي",
+  "thin": "نحيف",
+  "narrow": "ضيق",
+  "bless": "يبارك"
+ },
+ "quiz": [
+  {
+   "q": "What did Mrs Cratchit say about Bob's work?",
+   "o": [
+    "That he worked too hard",
+    "That he did not work enough",
+    "That he should change jobs",
+    "That he should ask for less money"
+   ],
+   "a": 0,
+   "why": "مرات بوب قالت إنه بيشتغل أكتر من اللازم، وهو قال إنه مش متضايق عشان عنده عيلة كويسة."
+  },
+  {
+   "q": "What did the family do after dinner?",
+   "o": [
+    "They sat closer to the fire and told stories, and the children played",
+    "They went to church",
+    "They went to bed at once",
+    "They cleaned the house"
+   ],
+   "a": 0,
+   "why": "قعدوا قريب من الدفاية وحكوا حكايات، وبعدها العيال لعبوا."
+  },
+  {
+   "q": "What did the second spirit look like?",
+   "o": [
+    "A giant who was laughing",
+    "A small child with a candle",
+    "A silent figure in black",
+    "An old woman"
+   ],
+   "a": 0,
+   "why": "الروح التانية كانت عملاق بيضحك لما سكروج دخل."
+  },
+  {
+   "q": "How did Scrooge feel when he saw Tiny Tim was ill?",
+   "o": [
+    "He did not speak for a long time",
+    "He laughed",
+    "He asked to leave at once",
+    "He did not notice"
+   ],
+   "a": 0,
+   "why": "سكروج ما اتكلمش وقت طويل لما شاف إن تيم عيان."
+  }
+ ],
+ "tr": {
+  "Mrs Cratchit said that he worked too hard, and he said that he did not mind, because he had a good family.": "مدام كراتشيت قالت إنه بيشتغل كتير، وهو قال إنه مش متضايق، لأن عنده عيلة كويسة.",
+  "Then they all sat closer to the fire and told stories.": "بعدها كلهم قربوا من الدفاية وحكوا حكايات.",
+  "After dinner the children played, and the house was full of noise again.": "بعد العشاء العيال لعبوا، والبيت رجع مليان دوشة.",
+  "Peter wore his father's shirt, and the two little Cratchits danced round the table, and Mrs Cratchit laughed until she had to sit down.": "بيتر لبس قميص أبوه، والاتنين الصغيرين رقصوا حوالين الطربيزة، ومدام كراتشيت ضحكت لحد ما اضطرت تقعد.",
+  "Bob looked at them all and said that he was the happiest man in London.": "بوب بص لهم كلهم وقال إنه أسعد راجل في لندن.",
+  "The family sat down and ate their dinner.": "العيلة قعدت واكلت عشاها.",
+  "It was not a big dinner, and the pudding was small, but everybody said it was the best Christmas they had ever had.": "ما كانش عشاء كبير، والبودينج كان صغير، بس كلهم قالوا إنه أحلى كريسماس عملوه في حياتهم.",
+  "Then Bob filled the glasses and said, \"A Merry Christmas to us all, my dears.": "بعدها بوب ملا الكوبايات وقال: «كريسماس سعيد لينا كلنا يا حبايب قلبي.",
+  "God bless us!\"": "ربنا يبارك فينا!»",
+  "\"God bless us every one!\"": "«ربنا يبارك في كل واحد فينا!»",
+  "said Tiny Tim, and the whole family said it with him.": "قال تيم الصغير، والعيلة كلها قالت معاه.",
+  "Scrooge watched them and felt strange.": "سكروج بص لهم وحس بإحساس غريب.",
+  "He did not laugh at their small pudding any more.": "ما بقاش يضحك على البودينج الصغير بتاعهم.",
+  "He wanted to know if Tiny Tim would live, and the spirit told him that the boy would die if nothing changed.": "كان عايز يعرف إذا كان تيم الصغير هيعيش، والروح قالته إن الولد هيموت لو مفيش حاجة اتغيرت.",
+  "At last the spirit grew older.": "في الآخر الروح كبرت.",
+  "His hair turned grey, and his face became tired.": "شعره بقى رمادي، ووشه بقى تعبان.",
+  "\"Are there no prisons?\"": "«ما فيش سجون؟»",
+  "he said in a strange voice.": "قال بصوت غريب.",
+  "\"Are there no workhouses?\"": "«ما فيش دور فقرا؟»",
+  "Then he was gone, and a third spirit was coming.": "بعدها مشي، وروح تالتة كانت جاية.",
+  "Scrooge had never been inside this house before, and he had never seen the inside of any house like it.": "سكروج عمره ما دخل البيت ده قبل كده، وعمره ما شاف بيت زي ده من جوه.",
+  "There was not much food, and the chairs were old, but nobody was unhappy.": "ما كانش فيه أكل كتير، والكراسي كانت قديمة، بس محدش كان زعلان.",
+  "He thought of his own rooms, dark and empty, and of the cold office where Bob worked, and he did not speak for a long time.": "افتكر أوضه بتاعته، مظلمة وفاضية، والمكتب البارد اللي بوب بيشتغل فيه، وما اتكلمش لفترة طويلة.",
+  "The second spirit was a giant, and he was laughing when Scrooge came into the room.": "الروح التانية كانت عملاق، وكان بيضحك لما سكروج دخل الأوضة."
+ }
+}

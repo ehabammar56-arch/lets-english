@@ -1,0 +1,115 @@
+{
+ "title": "الدهب",
+ "titleEn": "The Gold",
+ "lines": [
+  [
+   "Now the Prince was blind, and the Swallow stayed with him. \"I will not leave you,\" he said. \"You cannot see, and I can.\"",
+   ""
+  ],
+  [
+   "Every day the Swallow flew over the city and came back to tell the Prince what he had seen. He told him about the rich men in their warm houses and the poor children in the cold streets.",
+   ""
+  ],
+  [
+   "\"I am covered with gold,\" said the Prince. \"Take the gold, leaf by leaf, and give it to the poor.\" The Swallow took the gold and gave it to the poor, and the children laughed and played in the street.",
+   ""
+  ],
+  [
+   "Then the winter came. The snow fell, and the water turned to ice. The Swallow was cold, but he did not want to leave the Prince.",
+   ""
+  ],
+  [
+   "One day he knew that he could not fly any more. He came to the Prince and said, \"Goodbye, dear Prince. Will you let me kiss your hand?\"",
+   ""
+  ],
+  [
+   "\"I am glad that you are going to Egypt at last,\" said the Prince. \"You will be warm there.\" \"I am not going to Egypt,\" said the Swallow. \"I am going to die. But I am happy.\"",
+   ""
+  ],
+  [
+   "He kissed the Prince and fell down at his feet. He was dead. At that moment there was a strange sound inside the statue, as if something had broken. The Prince's lead heart had cracked.",
+   ""
+  ]
+ ],
+ "words": {
+  "leave": "يسيب",
+  "rich": "غني",
+  "leaf": "ورقة",
+  "ice": "تلج",
+  "goodbye": "وداعًا",
+  "die": "يموت",
+  "lead": "رصاص",
+  "cracked": "اتشرخ"
+ },
+ "quiz": [
+  {
+   "q": "Why did the Swallow stay with the Prince?",
+   "o": [
+    "The Prince could not see and the Swallow could",
+    "He was too tired to fly",
+    "He liked the cold",
+    "He had no friends"
+   ],
+   "a": 0,
+   "why": "قاله إنت مش شايف وأنا شايف، فمش هسيبه."
+  },
+  {
+   "q": "What did the Prince tell the Swallow to do with the gold?",
+   "o": [
+    "Take it leaf by leaf and give it to the poor",
+    "Keep it for himself",
+    "Sell it in Egypt",
+    "Put it back on the statue"
+   ],
+   "a": 0,
+   "why": "قاله ياخد الدهب ورقة ورقة وياديه للفقرا."
+  },
+  {
+   "q": "What happened to the Swallow at the end?",
+   "o": [
+    "He died at the Prince's feet",
+    "He flew to Egypt",
+    "He found a warm house",
+    "He went home"
+   ],
+   "a": 0,
+   "why": "باس الأمير ووقع عند رجليه ومات."
+  },
+  {
+   "q": "What strange sound came from the statue?",
+   "o": [
+    "The Prince's lead heart had cracked",
+    "The gold fell off",
+    "The sword broke",
+    "The column moved"
+   ],
+   "a": 0,
+   "why": "كان صوت حاجة اتكسرت جوه التمثال — قلبه الرصاصي اتشرخ."
+  }
+ ],
+ "tr": {
+  "Now the Prince was blind, and the Swallow stayed with him.": "دلوقتي الأمير بقى أعمى، والسنونو فضل معاه.",
+  "\"I will not leave you,\" he said.": "«مش هسيبك،» قال.",
+  "\"You cannot see, and I can.\"": "«إنت مش شايف، وأنا شايف.»",
+  "Every day the Swallow flew over the city and came back to tell the Prince what he had seen.": "كل يوم السنونو كان بيطير فوق المدينة ويرجع يحكي للأمير اللي شافه.",
+  "He told him about the rich men in their warm houses and the poor children in the cold streets.": "كان بيحكيله عن الأغنياء في بيوتهم الدافية والعيال الفقرا في الشوارع الباردة.",
+  "\"I am covered with gold,\" said the Prince.": "«أنا مغطى بالدهب،» قال الأمير.",
+  "\"Take the gold, leaf by leaf, and give it to the poor.\"": "«خد الدهب ورقة ورقة واديه للفقرا.»",
+  "The Swallow took the gold and gave it to the poor, and the children laughed and played in the street.": "السنونو خد الدهب واداه للفقرا، والعيال ضحكوا ولعبوا في الشارع.",
+  "Then the winter came.": "وبعدها جه الشتا.",
+  "The snow fell, and the water turned to ice.": "التلج نزل، والمية بقت تلج.",
+  "The Swallow was cold, but he did not want to leave the Prince.": "السنونو كان بردان، بس ما كانش عايز يسيب الأمير.",
+  "One day he knew that he could not fly any more.": "يوم من الأيام عرف إنه مش قادر يطير تاني.",
+  "He came to the Prince and said, \"Goodbye, dear Prince.": "جه للأمير وقال: «وداعًا يا أميري العزيز.",
+  "Will you let me kiss your hand?\"": "تسمح لي أبوس إيدك؟»",
+  "\"I am glad that you are going to Egypt at last,\" said the Prince.": "«أنا مبسوط إنك أخيرًا رايح مصر،» قال الأمير.",
+  "\"You will be warm there.\"": "«هتكون دافي هناك.»",
+  "\"I am not going to Egypt,\" said the Swallow.": "«أنا مش رايح مصر،» قال السنونو.",
+  "\"I am going to die.": "«أنا هموت.",
+  "But I am happy.\"": "بس أنا مبسوط.»",
+  "He kissed the Prince and fell down at his feet.": "باس الأمير ووقع عند رجليه.",
+  "He was dead.": "كان ميت.",
+  "At that moment there was a strange sound inside the statue, as if something had broken.": "وفي اللحظة دي كان فيه صوت غريب جوه التمثال، كأن حاجة اتكسرت.",
+  "The Prince's lead heart had cracked.": "قلب الأمير الرصاصي اتشرخ."
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "title": "نابليون وهو بيعدّي جبال الألب",
+ "titleEn": "How Napoleon crossed the Alps",
+ "lines": [
+  [
+   "About a hundred years ago there lived a great general whose name was Napoleon Bonaparte. He was the leader of the French army; and France was at war with nearly all the countries around.",
+   ""
+  ],
+  [
+   "He wanted very much to take his soldiers into Italy; but between France and Italy there are high mountains called the Alps, the tops of which are covered with snow. \"Is it possible to cross the Alps?\" said Napoleon. The men who had been sent to look at the passes over the mountains shook their heads.",
+   ""
+  ],
+  [
+   "Then one of them said, \"It may be possible, but\"-- \"Let me hear no more,\" he said. \"Forward to Italy!\"",
+   ""
+  ],
+  [
+   "People laughed at the thought of an army of sixty thousand men crossing the Alps where there was no road. But Napoleon waited only to see that everything was in good order, and then he gave the order to march.",
+   ""
+  ],
+  [
+   "The long line of soldiers and horses and cannon stretched for twenty miles. When they came to a steep place where there seemed to be no way to go farther, the trumpets sounded \"Charge!\"",
+   ""
+  ],
+  [
+   "Then every man did his best, and the whole army moved right onward. Soon they were safe over the Alps. In four days they were marching on the plains of Italy.",
+   ""
+  ],
+  [
+   "\"The man who has made up his mind to win,\" said Napoleon, \"will never say 'Impossible.'\"",
+   ""
+  ]
+ ],
+ "words": {
+  "general": "قائد عسكري",
+  "army": "جيش",
+  "war": "حرب",
+  "passes": "ممرات جبلية",
+  "steep": "صعب / شديد الانحدار",
+  "trumpets": "أبواق",
+  "charge": "هجوم",
+  "cannon": "مدافع",
+  "stretched": "امتد",
+  "onward": "لقدام",
+  "plains": "سهول",
+  "impossible": "مستحيل"
+ },
+ "quiz": [
+  {
+   "q": "Why did people laugh at Napoleon's plan?",
+   "o": [
+    "He wanted an army to cross the Alps where there was no road",
+    "He wanted to go to England",
+    "He had no soldiers",
+    "He had no horses"
+   ],
+   "a": 0,
+   "why": "الناس ضحكوا لأن جيش من ستين ألف راجل هيعدّي جبال من غير طريق."
+  },
+  {
+   "q": "What did the men who looked at the passes do?",
+   "o": [
+    "They shook their heads",
+    "They said it was easy",
+    "They built a road",
+    "They refused to go"
+   ],
+   "a": 0,
+   "why": "هزّوا روسهم يعني الأمر صعب."
+  },
+  {
+   "q": "How long was the line of soldiers, horses and cannon?",
+   "o": [
+    "Twenty miles",
+    "Two miles",
+    "A hundred miles",
+    "Ten miles"
+   ],
+   "a": 0,
+   "why": "الصف امتد عشرين ميل."
+  },
+  {
+   "q": "How long did it take them to reach the plains of Italy?",
+   "o": [
+    "Four days",
+    "Four weeks",
+    "One day",
+    "Ten days"
+   ],
+   "a": 0,
+   "why": "في أربع أيام كانوا بيمشوا في سهول إيطاليا."
+  }
+ ],
+ "tr": {
+  "About a hundred years ago there lived a great general whose name was Napoleon Bonaparte.": "من حوالي مية سنة عاش قائد عسكري كبير اسمه نابليون بونابرت.",
+  "He was the leader of the French army; and France was at war with nearly all the countries around.": "كان قائد الجيش الفرنساوي، وفرنسا كانت في حرب مع تقريبًا كل البلاد اللي حواليها.",
+  "He wanted very much to take his soldiers into Italy; but between France and Italy there are high mountains called the Alps, the tops of which are covered with snow.": "كان عايز جدًا ياخد عساكره لإيطاليا، بس بين فرنسا وإيطاليا فيه جبال عالية اسمها الألب وقممها مغطاة بالتلج.",
+  "\"Is it possible to cross the Alps?\"": "«ينفع نعدّي جبال الألب؟»",
+  "said Napoleon.": "قال نابليون.",
+  "The men who had been sent to look at the passes over the mountains shook their heads.": "الرجالة اللي اتبعتوا يشوفوا الممرات فوق الجبال هزّوا روسهم.",
+  "\"Forward to Italy!\"": "«لقدام على إيطاليا!»",
+  "People laughed at the thought of an army of sixty thousand men crossing the Alps where there was no road.": "الناس ضحكوا على فكرة إن جيش من ستين ألف راجل يعدّي جبال الألب من غير طريق.",
+  "But Napoleon waited only to see that everything was in good order, and then he gave the order to march.": "بس نابليون استنى بس يتأكد إن كل حاجة جاهزة، وبعدها أصدر أمر المسير.",
+  "The long line of soldiers and horses and cannon stretched for twenty miles.": "الصف الطويل من العساكر والخيول والمدافع امتد عشرين ميل.",
+  "When they came to a steep place where there seemed to be no way to go farther, the trumpets sounded \"Charge!\"": "ولما وصلوا لمكان صعب شكله مفيش منه طريق، الأبواق دقت «هجوم!»",
+  "Then every man did his best, and the whole army moved right onward.": "وكل راجل عمل أقصى ما عنده، والجيش كله كمل لقدام.",
+  "Soon they were safe over the Alps.": "وقريب عدّوا جبال الألب بأمان.",
+  "In four days they were marching on the plains of Italy.": "وفي أربع أيام كانوا بيمشوا في سهول إيطاليا.",
+  "\"The man who has made up his mind to win,\" said Napoleon, \"will never say 'Impossible.'\"": "«الراجل اللي قرر يكسب،» قال نابليون، «عمره ما هيقول مستحيل.»",
+  "Then one of them said, \"It may be possible, but\"-- \"Let me hear no more,\" he said.": "وبعدها واحد فيهم قال: «ممكن يكون ينفع، بس—» فقال: «مش عايز أسمع أكتر من كده.»"
+ }
+}

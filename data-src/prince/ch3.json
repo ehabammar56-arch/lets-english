@@ -1,0 +1,146 @@
+{
+ "title": "في الشارع",
+ "titleEn": "In the Street",
+ "lines": [
+  [
+   "Edward walked out of the gate in Tom's old clothes. The sun was warm, and the street was full of people. Nobody looked at him. Nobody opened a door for him.",
+   ""
+  ],
+  [
+   "He walked for a long time, and he began to feel hungry. In the palace there was always food, but here there was nothing. He did not know that food costs money.",
+   ""
+  ],
+  [
+   "A boy ran past him and laughed. \"Look at the prince in his fine clothes!\" the boy shouted. Two men laughed too. Edward's face went red, and he walked faster.",
+   ""
+  ],
+  [
+   "Near a small shop, a big man caught his arm. It was Tom's father. He looked at Edward's face and did not understand. \"Tom!\" he said. \"Where have you been? Give me your money!\"",
+   ""
+  ],
+  [
+   "\"I am not Tom,\" said Edward. \"I am the prince.\" The man hit him hard on the head. \"Do not play games with me!\" he shouted.",
+   ""
+  ],
+  [
+   "Edward fell, and the man hit him again. People walked past and did not stop. In the palace, nobody could touch the prince. In the street, anybody could.",
+   ""
+  ],
+  [
+   "Then a tall man with a sword at his side pushed through the crowd. His name was Miles Hendon. \"Leave the boy alone!\" he said. The man looked at the sword, and ran away.",
+   ""
+  ],
+  [
+   "Miles helped Edward to stand. \"Are you hurt, my boy?\" he asked. Edward looked at him. He was tired, and hungry, and his head hurt. But he was still a prince.",
+   ""
+  ],
+  [
+   "\"I am Edward, the king's son,\" he said. \"You have helped me, and I will not forget it.\"",
+   ""
+  ],
+  [
+   "Miles smiled. He did not believe the boy, but he liked him. \"Then I will stay with you, my prince,\" he said, \"until you find your way home.\"",
+   ""
+  ]
+ ],
+ "words": {
+  "hungry": "جعان",
+  "costs": "يتكلف",
+  "crowd": "زحمة",
+  "sword": "سيف",
+  "hurt": "مجروح",
+  "forget": "ينسى",
+  "believe": "يصدق"
+ },
+ "quiz": [
+  {
+   "q": "Why did nobody open a door for Edward in the street?",
+   "o": [
+    "He looked like a poor boy in old clothes",
+    "He was too young",
+    "The doors were locked",
+    "He was in the wrong street"
+   ],
+   "a": 0,
+   "why": "كان لابس هدوم قديمة وشكله زي ولد فقير، فمحدش عرفه."
+  },
+  {
+   "q": "Who caught Edward's arm near the shop?",
+   "o": [
+    "Tom's father",
+    "A soldier",
+    "Miles Hendon",
+    "A doctor"
+   ],
+   "a": 0,
+   "why": "أبو توم مسكه من دراعه وطلب فلوس."
+  },
+  {
+   "q": "What did Miles Hendon do?",
+   "o": [
+    "He pushed through the crowd and stopped the man",
+    "He called the soldiers",
+    "He laughed at Edward",
+    "He ran away"
+   ],
+   "a": 0,
+   "why": "زق نفسه وسط الناس وقال للراجل يسيب الولد، والراجل جري من السيف."
+  },
+  {
+   "q": "Why did Miles stay with Edward?",
+   "o": [
+    "He liked the boy, even though he did not believe him",
+    "He wanted money",
+    "The king asked him to",
+    "He was a soldier"
+   ],
+   "a": 0,
+   "why": "ما صدقش إنه أمير، بس عجبه وقرر يفضل معاه."
+  }
+ ],
+ "tr": {
+  "Edward walked out of the gate in Tom's old clothes.": "إدوارد خرج من البوابة لابس هدوم توم القديمة.",
+  "The sun was warm, and the street was full of people.": "الشمس كانت دافية، والشارع مليان ناس.",
+  "Nobody looked at him.": "محدش بص عليه.",
+  "Nobody opened a door for him.": "ومحدش فتحله باب.",
+  "He walked for a long time, and he began to feel hungry.": "مشي وقت طويل وحس إنه جعان.",
+  "In the palace there was always food, but here there was nothing.": "في القصر كان فيه أكل دايمًا، لكن هنا مفيش حاجة.",
+  "He did not know that food costs money.": "ما كانش عارف إن الأكل بيتكلف فلوس.",
+  "A boy ran past him and laughed.": "ولد جري جنبه وضحك.",
+  "Two men laughed too.": "اتنين رجالة ضحكوا كمان.",
+  "Edward's face went red, and he walked faster.": "وش إدوارد احمرّ، ومشي أسرع.",
+  "Near a small shop, a big man caught his arm.": "جنب دكان صغير، راجل كبير مسك دراعه.",
+  "It was Tom's father.": "كان أبو توم.",
+  "He looked at Edward's face and did not understand.": "بص على وش إدوارد وما فهمش.",
+  "\"Where have you been?": "«كنت فين؟",
+  "Give me your money!\"": "إديني فلوسك!»",
+  "\"I am not Tom,\" said Edward.": "«أنا مش توم،» قال إدوارد.",
+  "\"I am the prince.\"": "«أنا الأمير.»",
+  "The man hit him hard on the head.": "الراجل ضربه بشدة على راسه.",
+  "Edward fell, and the man hit him again.": "إدوارد وقع، والراجل ضربه تاني.",
+  "People walked past and did not stop.": "الناس كانت بتعدي وما بتوقفش.",
+  "In the palace, nobody could touch the prince.": "في القصر، محدش يقدر يلمس الأمير.",
+  "In the street, anybody could.": "وفي الشارع، أي حد يقدر.",
+  "Then a tall man with a sword at his side pushed through the crowd.": "وبعدها راجل طويل بسيف على جنبه زق نفسه وسط الناس.",
+  "His name was Miles Hendon.": "اسمه مايلز هيندون.",
+  "The man looked at the sword, and ran away.": "الراجل بص على السيف وجري.",
+  "Miles helped Edward to stand.": "مايلز ساعد إدوارد يقف.",
+  "Edward looked at him.": "إدوارد بص له.",
+  "He was tired, and hungry, and his head hurt.": "كان تعبان وجعان وراسه بتوجعه.",
+  "But he was still a prince.": "بس كان لسه أمير.",
+  "\"I am Edward, the king's son,\" he said.": "«أنا إدوارد ابن الملك،» قال.",
+  "\"You have helped me, and I will not forget it.\"": "«إنت ساعدتني، وأنا مش هنسى ده.»",
+  "Miles smiled.": "مايلز ابتسم.",
+  "He did not believe the boy, but he liked him.": "ما صدقش الولد، بس عجبه.",
+  "\"Then I will stay with you, my prince,\" he said, \"until you find your way home.\"": "«يبقى هفضل معاك يا أميري،» قال، «لحد ما تلاقي طريقك للبيت.»",
+  "\"Look at the prince in his fine clothes!\"": "«بصوا على الأمير في هدومه الحلوة!»",
+  "the boy shouted.": "صرخ الولد.",
+  "\"Tom!\"": "«توم!»",
+  "he said.": "قال.",
+  "\"Do not play games with me!\"": "«متلاعبش معايا!»",
+  "he shouted.": "صرخ.",
+  "\"Leave the boy alone!\"": "«سيب الولد في حاله!»",
+  "\"Are you hurt, my boy?\"": "«إنت مجروح يا ولدي؟»",
+  "he asked.": "سأل."
+ }
+}

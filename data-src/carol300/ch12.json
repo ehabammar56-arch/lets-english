@@ -1,0 +1,127 @@
+{
+ "title": "روح الكريسماس اللي جاي (12)",
+ "titleEn": "The Third Spirit (12)",
+ "lines": [
+  [
+   "People walked past them in the street, and nobody looked at Scrooge. Scrooge stood still and waited. He had learned by now that the spirits did not answer questions, and that they showed him only what they chose to show.",
+   ""
+  ],
+  [
+   "The first place was a shop where a man was selling old clothes and furniture. Three people came in with bags, and one of them had a coat, a pen and a bed curtain. Scrooge knew the coat.",
+   ""
+  ],
+  [
+   "It was his own. The people laughed and said that the old man had died alone and that nobody had come to his funeral. Then they were in a street where three businessmen stood together.",
+   ""
+  ],
+  [
+   "One of them said that the old man had died at last, and another asked what he had done with his money. Nobody knew, and nobody cared. \"It will be a very cheap funeral,\" said the first man, and they laughed and walked on.",
+   ""
+  ],
+  [
+   "Scrooge turned to the spirit. \"I know what you are showing me,\" he said. \"This is what will happen after my death.",
+   ""
+  ],
+  [
+   "But tell me, is there anyone who is sorry?\" The spirit pointed again, and they were in a small room where a woman sat with her children. She was happy, because a man she owed money to was dead and she had more time to pay.",
+   ""
+  ],
+  [
+   "Then the spirit took him to Bob Cratchit's house. It was quiet, and the children were sitting still. Bob sat by the fire with his hands on his knees, and Mrs Cratchit held his arm.",
+   ""
+  ],
+  [
+   "\"You went to the churchyard today,\" she said. Bob did not answer. After a long time he said, \"My little, little child.\"",
+   ""
+  ],
+  [
+   "Inside the house there was a small stool near the fire and a little wooden crutch beside it.",
+   ""
+  ]
+ ],
+ "words": {
+  "hood": "قلنسوة",
+  "churchyard": "مقابر",
+  "funeral": "جنازة",
+  "knees": "ركب",
+  "begged": "توسل",
+  "grass": "عشب",
+  "stone": "حجر",
+  "owing": "مستحق",
+  "curtain": "ستارة",
+  "silently": "بصمت"
+ },
+ "quiz": [
+  {
+   "q": "Why did the spirit not answer Scrooge's questions?",
+   "o": [
+    "It showed him only what it chose to show",
+    "It could not speak English",
+    "It was angry with him",
+    "It had forgotten the answers"
+   ],
+   "a": 0,
+   "why": "سكروج اتعلم إن الأرواح ما بتردش على الأسئلة وبتوري بس اللي هي عايزة توريه."
+  },
+  {
+   "q": "What was the first place the third spirit showed him?",
+   "o": [
+    "A street where people were talking about a death",
+    "Fred's party",
+    "The school",
+    "A ship at sea"
+   ],
+   "a": 0,
+   "why": "أول مكان كان شارع ناس فيه بتتكلم عن حد مات."
+  },
+  {
+   "q": "What did Scrooge hope when he heard the people talk?",
+   "o": [
+    "That they were talking about someone else, not him",
+    "That they were talking about Marley",
+    "That they would stop talking",
+    "That Bob was there"
+   ],
+   "a": 0,
+   "why": "سكروج كان بيتمنى إنهم ما بيتكلموش عنه هو."
+  },
+  {
+   "q": "What did the spirit show him inside the Cratchit house?",
+   "o": [
+    "A small stool near the fire and a little wooden crutch beside it",
+    "A big Christmas dinner",
+    "A new house",
+    "Bob's new job"
+   ],
+   "a": 0,
+   "why": "جوه البيت كان فيه كرسي صغير جنب الدفاية وعكاز خشب صغير جنبه."
+  }
+ ],
+ "tr": {
+  "People walked past them in the street, and nobody looked at Scrooge.": "الناس كانت بتعدي جنبهم في الشارع، ومحدش بص على سكروج.",
+  "Scrooge stood still and waited.": "سكروج وقف مكانه واستنى.",
+  "He had learned by now that the spirits did not answer questions, and that they showed him only what they chose to show.": "كان اتعلم لحد دلوقتي إن الأرواح ما بتردش على الأسئلة، وإنها بتوريه بس اللي هي عايزة توريه.",
+  "The first place was a shop where a man was selling old clothes and furniture.": "أول مكان كان دكان راجل بيبيع هدوم وأثاث قديم.",
+  "Three people came in with bags, and one of them had a coat, a pen and a bed curtain.": "تلاتة دخلوا بشنط، وواحد منهم كان معاه بالطو وقلم وستارة سرير.",
+  "Scrooge knew the coat.": "سكروج عرف البالطو.",
+  "It was his own.": "كان بتاعه هو.",
+  "The people laughed and said that the old man had died alone and that nobody had come to his funeral.": "الناس ضحكوا وقالوا إن العجوز مات لوحده ومحدش جه جنازته.",
+  "Then they were in a street where three businessmen stood together.": "بعدها بقوا في شارع تلات تجار واقفين مع بعض.",
+  "One of them said that the old man had died at last, and another asked what he had done with his money.": "واحد منهم قال إن العجوز مات خلاص، والتاني سأل عمل إيه في فلوسه.",
+  "Nobody knew, and nobody cared.": "محدش عرف، ومحدش اهتم.",
+  "\"It will be a very cheap funeral,\" said the first man, and they laughed and walked on.": "«هتبقى جنازة رخيصة جدًا،» قال الأول، وضحكوا وكملوا مشي.",
+  "Scrooge turned to the spirit.": "سكروج اتلفت للروح.",
+  "\"I know what you are showing me,\" he said.": "«أنا عارف إنت بتوريني إيه،» قال.",
+  "\"This is what will happen after my death.": "«ده اللي هيحصل بعد موتي.",
+  "But tell me, is there anyone who is sorry?\"": "بس قوللي، فيه حد زعلان؟»",
+  "The spirit pointed again, and they were in a small room where a woman sat with her children.": "الروح شاورت تاني، وبقوا في أوضة صغيرة ست قاعدة فيها مع عيالها.",
+  "She was happy, because a man she owed money to was dead and she had more time to pay.": "كانت مبسوطة، لأن راجل كانت مديونة له مات وبقى عندها وقت أكتر تدفع.",
+  "Then the spirit took him to Bob Cratchit's house.": "بعدها الروح خدته لبيت بوب كراتشيت.",
+  "It was quiet, and the children were sitting still.": "كان ساكت، والعيال قاعدين ماسكين نفسهم.",
+  "Bob sat by the fire with his hands on his knees, and Mrs Cratchit held his arm.": "بوب قعد جنب الدفاية وإيديه على ركبه، ومدام كراتشيت ماسكة دراعه.",
+  "\"You went to the churchyard today,\" she said.": "«إنت رحت المقابر النهاردة،» قالت.",
+  "Bob did not answer.": "بوب ما ردش.",
+  "After a long time he said, \"My little, little child.\"": "بعد وقت طويل قال: «يا صغيري، يا صغيري.»",
+  "Inside the house there was a small stool near the fire and a little wooden crutch beside it.": "جوه البيت كان فيه كرسي صغير جنب الدفاية وعكاز خشب صغير جنبه."
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "title": "إنقاذ",
+ "titleEn": "The Rescue",
+ "lines": [
+  [
+   "In India, the railway stopped in the middle of the country. There were no more trains, and Fogg had no time to wait. \"We will buy an elephant,\" he said.",
+   ""
+  ],
+  [
+   "The elephant was slow, but it was the only way. They rode through the hot forest with a guide, and at night they heard the drums of a village.",
+   ""
+  ],
+  [
+   "Near a temple, they saw a crowd of men. A young woman was with them, and she was crying. The guide said, \"Her husband is dead. They will burn her with him. It is the old custom.\"",
+   ""
+  ],
+  [
+   "\"That is murder,\" said Fogg. \"We will save her.\" He waited until it was dark, and then he and Passepartout went into the temple. They took the woman away and carried her to the elephant.",
+   ""
+  ],
+  [
+   "The woman was Mrs Aouda. She was tired and afraid, but she was free. \"Thank you,\" she said. \"You have saved my life.\"",
+   ""
+  ],
+  [
+   "\"We have no time to lose,\" said Fogg. \"We must catch the next ship.\" They reached the coast at night, and they found a ship that was going to Hong Kong.",
+   ""
+  ],
+  [
+   "On the ship, Fix was still with them. He watched Fogg every day, and he wrote letters to the police in London. But Fogg did not know, and he did not care. He only looked at his watch.",
+   ""
+  ]
+ ],
+ "words": {
+  "railway": "سكة حديد",
+  "elephant": "فيل",
+  "guide": "دليل",
+  "temple": "معبد",
+  "crowd": "جماعة",
+  "murder": "قتل",
+  "custom": "عرف",
+  "save": "ينقذ",
+  "coast": "ساحل"
+ },
+ "quiz": [
+  {
+   "q": "Why did Fogg buy an elephant?",
+   "o": [
+    "The railway stopped and he had no time to wait",
+    "He liked elephants",
+    "The ship was late",
+    "The guide asked him to"
+   ],
+   "a": 0,
+   "why": "القطر وقف في وسط الهند وما كانش فيه وقت يستنى."
+  },
+  {
+   "q": "Why was the young woman in danger?",
+   "o": [
+    "They wanted to burn her with her dead husband",
+    "She was lost",
+    "She had no money",
+    "She was ill"
+   ],
+   "a": 0,
+   "why": "العرف القديم كان هيحرقوها مع جوزها الميت."
+  },
+  {
+   "q": "Who did Fogg save?",
+   "o": [
+    "Mrs Aouda",
+    "Fix",
+    "Passepartout",
+    "The guide"
+   ],
+   "a": 0,
+   "why": "هو وباسبورتوه دخلوا المعبد وخدوا مدام أودة."
+  },
+  {
+   "q": "What was Fix doing on the ship?",
+   "o": [
+    "Watching Fogg and writing to the police",
+    "Helping the crew",
+    "Looking for the treasure",
+    "Playing cards"
+   ],
+   "a": 0,
+   "why": "كان بيراقب فوج وبيكتب خطابات لبوليس لندن."
+  }
+ ],
+ "tr": {
+  "In India, the railway stopped in the middle of the country.": "في الهند، القطر وقف في وسط البلد.",
+  "There were no more trains, and Fogg had no time to wait.": "ما كانش فيه قطارات تانية، وفوج ما كانش عنده وقت يستنى.",
+  "\"We will buy an elephant,\" he said.": "«هنشتري فيل،» قال.",
+  "The elephant was slow, but it was the only way.": "الفيل كان بطيء، بس كان الطريقة الوحيدة.",
+  "They rode through the hot forest with a guide, and at night they heard the drums of a village.": "ركبوا في الغابة الحر مع دليل، وبالليل سمعوا طبول قرية.",
+  "Near a temple, they saw a crowd of men.": "جنب معبد شافوا جماعة رجالة.",
+  "A young woman was with them, and she was crying.": "كانت معاهم ست شابة بتعيّط.",
+  "The guide said, \"Her husband is dead.": "الدليل قال: «جوزها مات.",
+  "They will burn her with him.": "هيحرقوها معاه.",
+  "It is the old custom.\"": "ده العرف القديم.»",
+  "\"That is murder,\" said Fogg.": "«ده قتل،» قال فوج.",
+  "\"We will save her.\"": "«هننقذها.»",
+  "He waited until it was dark, and then he and Passepartout went into the temple.": "استنى لحد ما الدنيا تظلم، وبعدها هو وباسبورتوه دخلوا المعبد.",
+  "They took the woman away and carried her to the elephant.": "خدوا الست وطلعوا بيها على الفيل.",
+  "The woman was Mrs Aouda.": "الست كانت مدام أودة.",
+  "She was tired and afraid, but she was free.": "كانت تعبانة وخايفة، بس كانت حرة.",
+  "\"Thank you,\" she said.": "«شكرًا،» قالت.",
+  "\"You have saved my life.\"": "«إنتو خلّصتوا حياتي.»",
+  "\"We have no time to lose,\" said Fogg.": "«مافيش وقت نضيعه،» قال فوج.",
+  "\"We must catch the next ship.\"": "«لازم نلحق السفينة اللي بعدها.»",
+  "They reached the coast at night, and they found a ship that was going to Hong Kong.": "وصلوا الساحل بالليل ولاقوا سفينة رايحة هونج كونج.",
+  "On the ship, Fix was still with them.": "على السفينة، فيكس كان لسه معاهم.",
+  "He watched Fogg every day, and he wrote letters to the police in London.": "كان بيراقب فوج كل يوم، وبيكتب خطابات لبوليس لندن.",
+  "But Fogg did not know, and he did not care.": "بس فوج ما كانش عارف، وما كانش مهتم.",
+  "He only looked at his watch.": "كان بيبص على ساعته بس."
+ }
+}

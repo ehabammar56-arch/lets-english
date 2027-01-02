@@ -1,0 +1,155 @@
+{
+ "title": "شبح مارلي (2)",
+ "titleEn": "Marley's Ghost (2)",
+ "lines": [
+  [
+   "Bob said thank you and ran out into the cold street. He had six children at home, and one of them was very ill. After Fred left, two gentlemen came in.",
+   ""
+  ],
+  [
+   "They were collecting money for poor people who had no food or warm clothes. \"Many people are cold and hungry tonight,\" one of them said. \"Will you give something, Mr Scrooge?\"",
+   ""
+  ],
+  [
+   "Scrooge shook his head. \"I pay for the prisons and the workhouses,\" he said. \"Poor people should go there.\"",
+   ""
+  ],
+  [
+   "The two men left without a penny. That night Scrooge walked home through the cold streets. His house was old and dark, and he lived there alone.",
+   ""
+  ],
+  [
+   "His partner, Jacob Marley, had died seven years before, and nobody else came to the house. When Scrooge put his key in the door, he stopped. The door knocker was not a knocker any more.",
+   ""
+  ],
+  [
+   "It was Marley's face, white and sad, looking at him. Scrooge closed the door quickly and went up the stairs. He lit a small candle and sat down by the fire.",
+   ""
+  ],
+  [
+   "Then he heard a sound. Chains were moving in the room below, and they came closer and closer. A man came through the heavy door.",
+   ""
+  ],
+  [
+   "It was Marley, and long chains of boxes and keys and money boxes were tied to his body. \"Marley!\" cried Scrooge.",
+   ""
+  ],
+  [
+   "\"Why do you come to me?\" The ghost was cold and tired. \"I must walk the earth,\" he said, \"and see the things I could have done when I was alive.",
+   ""
+  ],
+  [
+   "I was like you, Scrooge. I thought only about money, and now I cannot rest.\" Scrooge's hands were shaking.",
+   ""
+  ],
+  [
+   "\"Can you help me?\" he asked. The fire in his room was very small.",
+   ""
+  ],
+  [
+   "Scrooge sat close to it with his coat on and thought about the next day.",
+   ""
+  ]
+ ],
+ "words": {
+  "mean": "بخيل وشرير",
+  "clerk": "موظف",
+  "copied": "نسخ",
+  "coal": "فحم",
+  "nephew": "ابن الأخ",
+  "waste": "مضيعة",
+  "collecting": "بيجمعوا",
+  "prisons": "سجون",
+  "workhouses": "دور الفقرا",
+  "penny": "قرش",
+  "partner": "شريك",
+  "knocker": "مقرعة الباب",
+  "chains": "سلاسل",
+  "ghost": "شبح",
+  "warn": "ينذر",
+  "spirits": "أرواح",
+  "strikes": "يدق"
+ },
+ "quiz": [
+  {
+   "q": "What did the two gentlemen come to the office for?",
+   "o": [
+    "To collect money for poor people",
+    "To sell Scrooge a new chair",
+    "To ask about Bob Cratchit",
+    "To invite Scrooge to a party"
+   ],
+   "a": 0,
+   "why": "كانوا بيجمعوا فلوس للفقرا اللي ماعندهمش أكل ولا هدوم: collecting money for poor people."
+  },
+  {
+   "q": "How did Scrooge answer the gentlemen?",
+   "o": [
+    "He said he already paid for the prisons and the workhouses",
+    "He gave them a large amount of money",
+    "He asked them to come back later",
+    "He said he had no money at all"
+   ],
+   "a": 0,
+   "why": "قال إنه بيدفع للبرisons ودور الفقرا وإن الفقرا المفروض يروحوا هناك."
+  },
+  {
+   "q": "What did Scrooge see on the door of his house?",
+   "o": [
+    "Marley's face in the door knocker",
+    "A letter from Fred",
+    "A Christmas wreath",
+    "A picture of Bob"
+   ],
+   "a": 0,
+   "why": "شاف وش مارلي في طرقاعة الباب، وبعد لحظة رجع طرقاعة عادي."
+  },
+  {
+   "q": "How did Scrooge feel when he went up the stairs?",
+   "o": [
+    "Uneasy, and he lit a candle and sat by the fire",
+    "Happy and ready to sleep",
+    "Angry at Bob",
+    "Excited about Christmas"
+   ],
+   "a": 0,
+   "why": "قفل الباب بسرعة وطلع السلم، ولّع شمعة وقعد جنب الدفاية وهو مش مرتاح."
+  }
+ ],
+ "tr": {
+  "Bob said thank you and ran out into the cold street.": "بوب شكره وجرى في الشارع البارد.",
+  "He had six children at home, and one of them was very ill.": "كان عنده ست عيال في البيت، وواحد منهم كان تعبان جدًا.",
+  "After Fred left, two gentlemen came in.": "بعد ما فريد مشي، دخل راجلين محترمين.",
+  "They were collecting money for poor people who had no food or warm clothes.": "كانوا بيجمعوا فلوس للفقرا اللي ماعندهمش أكل ولا هدوم دافية.",
+  "\"Many people are cold and hungry tonight,\" one of them said.": "«ناس كتير بردانه وجعانه الليلة دي،» قال واحد منهم.",
+  "\"Will you give something, Mr Scrooge?\"": "«مش هتساهم بحاجة يا مستر سكروج؟»",
+  "Scrooge shook his head.": "سكروج هز راسه بالرفض.",
+  "\"I pay for the prisons and the workhouses,\" he said.": "«أنا بدفع للسجون ودور الفقرا،» قال.",
+  "\"Poor people should go there.\"": "«الفقرا المفروض يروحوا هناك.»",
+  "The two men left without a penny.": "الراجلين مشيوا من غير ما ياخدوا قرش.",
+  "That night Scrooge walked home through the cold streets.": "بالليل سكروج مشي للبيت في شوارع باردة.",
+  "His house was old and dark, and he lived there alone.": "بيته كان قديم ومظلم، وكان عايش فيه لوحده.",
+  "His partner, Jacob Marley, had died seven years before, and nobody else came to the house.": "شريكه، جيكوب مارلي، مات قبل كده بسبع سنين، ومحدش تاني كان بييجي البيت.",
+  "When Scrooge put his key in the door, he stopped.": "لما سكروج حط المفتاح في الباب، وقف.",
+  "The door knocker was not a knocker any more.": "مقرعة الباب ما بقتش مقرعة.",
+  "It was Marley's face, white and sad, looking at him.": "بقت وش مارلي، أبيض وحزين، بيبص له.",
+  "Scrooge closed the door quickly and went up the stairs.": "سكروج قفل الباب بسرعة وطلع السلم.",
+  "He lit a small candle and sat down by the fire.": "ولّع شمعة صغيرة وقعد جنب الدفاية.",
+  "Then he heard a sound.": "بعدها سمع صوت.",
+  "Chains were moving in the room below, and they came closer and closer.": "سلاسل كانت بتتحرك في الأوضة اللي تحت، وكانت بتقرب أكتر وأكتر.",
+  "A man came through the heavy door.": "راجل عدّى من الباب التقيل.",
+  "It was Marley, and long chains of boxes and keys and money boxes were tied to his body.": "كان مارلي، وسلاسل طويلة من صناديق ومفاتيح وصناديق فلوس كانت مربوطة في جسمه.",
+  "\"Marley!\"": "«مارلي!»",
+  "cried Scrooge.": "صرخ سكروج.",
+  "\"Why do you come to me?\"": "«إنت جاي لي ليه؟»",
+  "The ghost was cold and tired.": "الشبح كان بارد وتعبان.",
+  "\"I must walk the earth,\" he said, \"and see the things I could have done when I was alive.": "«لازم أمشي في الدنيا،» قال، «وأشوف الحاجات اللي كان ممكن أعملها وأنا عايش.",
+  "I was like you, Scrooge.": "أنا كنت زيك يا سكروج.",
+  "I thought only about money, and now I cannot rest.\"": "ما فكرتش غير في الفلوس، ودلوقتي مش قادر أرتاح.»",
+  "Scrooge's hands were shaking.": "إيدين سكروج كانوا بيرتجفوا.",
+  "\"Can you help me?\"": "«تقدر تساعدني؟»",
+  "he asked.": "سأل.",
+  "The fire in his room was very small.": "الدفاية في أوضته كانت صغيرة جدًا.",
+  "Scrooge sat close to it with his coat on and thought about the next day.": "سكروج قعد جنبها بالبالطو بتاعه وفكر في اليوم اللي بعده."
+ }
+}

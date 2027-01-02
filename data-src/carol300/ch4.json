@@ -1,0 +1,141 @@
+{
+ "title": "روح الكريسماس الماضي (4)",
+ "titleEn": "The First Spirit (4)",
+ "lines": [
+  [
+   "It carried a small cap under its arm. \"I am the Ghost of Christmas Past,\" it said. \"Come with me.\"",
+   ""
+  ],
+  [
+   "The spirit's light filled the whole room, and Scrooge could see every corner of it. He could also see the streets of his own town, but not as they were now. The shops were smaller, the people wore different clothes, and the horses in the road were tired and slow.",
+   ""
+  ],
+  [
+   "\"These are shadows of the things that have been,\" said the spirit. \"They cannot see us and they cannot hear us.\" Scrooge was afraid, but he could not say no.",
+   ""
+  ],
+  [
+   "The spirit took his hand, and suddenly they were standing in a country road. It was cold and quiet. Scrooge saw a school with a low wall and one small light in a window.",
+   ""
+  ],
+  [
+   "\"I know this place,\" he said. \"I was a boy here.\" They went inside.",
+   ""
+  ],
+  [
+   "A small boy sat alone at a desk in a big, empty room. The other children had gone home for Christmas, but the boy stayed at school. He had no friends there, and he read his book and looked out of the window.",
+   ""
+  ],
+  [
+   "\"Poor boy,\" said Scrooge. He began to cry. The little boy in the empty room became a young man.",
+   ""
+  ],
+  [
+   "He sat at the same desk, and a girl stood next to him with a cup of hot drink in her hand. She was his sister Fan, and she had grown up now. \"You work too much, brother,\" she said.",
+   ""
+  ],
+  [
+   "\"Come home with me. Your nephew asks about you every week.\" Then the room changed.",
+   ""
+  ],
+  [
+   "The door opened and a young girl ran in. She was the boy's sister, Fan, and she was laughing. \"Brother!",
+   ""
+  ],
+  [
+   "I have come to take you home,\" she said.",
+   ""
+  ]
+ ],
+ "words": {
+  "striking": "يدق",
+  "figure": "شكل / هيئة",
+  "cap": "طاقية",
+  "curtains": "ستاير",
+  "spirit": "روح",
+  "master": "المعلم / صاحب العمل",
+  "band": "فرقة موسيقى",
+  "joy": "فرحة",
+  "clerk": "موظف",
+  "ring": "خاتم"
+ },
+ "quiz": [
+  {
+   "q": "What was the name of the first spirit?",
+   "o": [
+    "The Ghost of Christmas Past",
+    "The Ghost of Christmas Present",
+    "The Ghost of Christmas Yet to Come",
+    "The Ghost of Marley"
+   ],
+   "a": 0,
+   "why": "قال عن نفسه: I am the Ghost of Christmas Past."
+  },
+  {
+   "q": "Where did the spirit take Scrooge first?",
+   "o": [
+    "To the school where he was a boy",
+    "To Fred's house",
+    "To the office",
+    "To a ship at sea"
+   ],
+   "a": 0,
+   "why": "خده لمدرسته اللي كان فيها ولد صغير."
+  },
+  {
+   "q": "Who ran in to take the young Scrooge home?",
+   "o": [
+    "His sister Fan",
+    "His mother",
+    "Bob Cratchit",
+    "His teacher"
+   ],
+   "a": 0,
+   "why": "أخته فان هي اللي دخلت جري وقالت: I have come to take you home."
+  },
+  {
+   "q": "Why did Scrooge feel sad at the school?",
+   "o": [
+    "He remembered being left alone there at Christmas",
+    "He did not like the teacher",
+    "He lost his books",
+    "The school was closed"
+   ],
+   "a": 0,
+   "why": "افتكر إنه كان بيتساب لوحده في المدرسة في الكريسماس."
+  }
+ ],
+ "tr": {
+  "It carried a small cap under its arm.": "كانت شايلة طاقية صغيرة تحت دراعها.",
+  "\"I am the Ghost of Christmas Past,\" it said.": "«أنا شبح الكريسماس الماضي،» قالت.",
+  "\"Come with me.\"": "«تعالى معايا.»",
+  "The spirit's light filled the whole room, and Scrooge could see every corner of it.": "نور الروح ملي الأوضة كلها، وسكروج قدر يشوف كل ركن فيها.",
+  "He could also see the streets of his own town, but not as they were now.": "قدر كمان يشوف شوارع بلده، بس مش زي ما هي دلوقتي.",
+  "The shops were smaller, the people wore different clothes, and the horses in the road were tired and slow.": "الدكاكين كانت أصغر، والناس لابسة هدوم تانية، والحصنة في الطريق كانت تعبانة وبطيئة.",
+  "\"These are shadows of the things that have been,\" said the spirit.": "«دي ظلال لحاجات كانت زمان،» قالت الروح.",
+  "\"They cannot see us and they cannot hear us.\"": "«ما بيشوفوناش وما بيسمعوش صوتنا.»",
+  "Scrooge was afraid, but he could not say no.": "سكروج كان خايف، بس ما قدرش يقول لأ.",
+  "The spirit took his hand, and suddenly they were standing in a country road.": "الروح مسكت إيده، وفجأة لقوا نفسهم واقفين في طريق ريفي.",
+  "It was cold and quiet.": "كان بارد وساكت.",
+  "Scrooge saw a school with a low wall and one small light in a window.": "سكروج شاف مدرسة بحيطة واطية ونور صغير في شباك واحد.",
+  "\"I know this place,\" he said.": "«أنا أعرف المكان ده،» قال.",
+  "\"I was a boy here.\"": "«أنا كنت ولد هنا.»",
+  "They went inside.": "دخلوا جوه.",
+  "A small boy sat alone at a desk in a big, empty room.": "ولد صغير كان قاعد لوحده على مكتب في أوضة كبيرة فاضية.",
+  "The other children had gone home for Christmas, but the boy stayed at school.": "الأولاد التانيين راحوا بيوتهم للكريسماس، بس الولد فضل في المدرسة.",
+  "He had no friends there, and he read his book and looked out of the window.": "ما كانش عنده أصحاب هناك، وكان بيقرا كتابه ويبص من الشباك.",
+  "\"Poor boy,\" said Scrooge.": "«يا حرام،» قال سكروج.",
+  "He began to cry.": "بدأ يعيط.",
+  "The little boy in the empty room became a young man.": "الولد الصغير في الأوضة الفاضية بقى شاب.",
+  "He sat at the same desk, and a girl stood next to him with a cup of hot drink in her hand.": "قعد على نفس المكتب، وبنت وقفت جنبه وفي إيدها كوباية مشروب سخن.",
+  "She was his sister Fan, and she had grown up now.": "كانت أخته فان، وكانت كبرت خلاص.",
+  "\"You work too much, brother,\" she said.": "«إنت بتشتغل كتير يا أخويا،» قالت.",
+  "\"Come home with me.": "«تعالى معايا البيت.",
+  "Your nephew asks about you every week.\"": "ابن أختك بيسأل عليك كل أسبوع.»",
+  "Then the room changed.": "بعدها الأوضة اتغيرت.",
+  "The door opened and a young girl ran in.": "الباب اتفتح وبنت صغيرة جريت داخلة.",
+  "She was the boy's sister, Fan, and she was laughing.": "كانت أخت الولد، فان، وكانت بتضحك.",
+  "\"Brother!": "«أخويا!",
+  "I have come to take you home,\" she said.": "أنا جيت أخدك البيت،» قالت."
+ }
+}

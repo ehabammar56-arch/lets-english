@@ -1,0 +1,135 @@
+{
+ "title": "الأرنب الأبيض",
+ "titleEn": "The White Rabbit",
+ "lines": [
+  [
+   "Alice was a girl with long hair and a lot of questions. One hot afternoon she sat under a tree with her sister. Her sister read a book, and Alice was bored.",
+   ""
+  ],
+  [
+   "Then she saw a white rabbit in a coat. The rabbit looked at its watch and said, \"Oh dear! Oh dear! I shall be late!\" Alice jumped up and ran after it.",
+   ""
+  ],
+  [
+   "The rabbit went into a hole under the tree. Alice went in too. She fell down and down. It was a very long way, and she had time to think.",
+   ""
+  ],
+  [
+   "At last she landed on a big pile of leaves. She stood up and looked around. There was a long room with many doors, and all the doors were locked.",
+   ""
+  ],
+  [
+   "On a small table there was a little gold key, and a bottle with a paper on it. The paper said, \"DRINK ME.\" Alice was a careful girl, so she looked at the bottle for a long time.",
+   ""
+  ],
+  [
+   "Then she drank. She became smaller and smaller until she was only ten inches high. \"Now I can go through the little door,\" she said.",
+   ""
+  ],
+  [
+   "But the key was on the table, and the table was too high for her. She sat down and cried. Her tears made a big pool on the floor.",
+   ""
+  ],
+  [
+   "Then she found a small cake with the words \"EAT ME\" on it. She ate it, and she became big again. She was so big that her head hit the ceiling.",
+   ""
+  ],
+  [
+   "\"This is a strange place,\" said Alice, \"and I am a strange girl today.\" She took the key, opened the little door, and looked into a beautiful garden.",
+   ""
+  ]
+ ],
+ "words": {
+  "rabbit": "أرنب",
+  "hole": "جحر",
+  "pile": "كومة",
+  "leaves": "ورق شجر",
+  "locked": "مقفول",
+  "key": "مفتاح",
+  "bottle": "زجاجة",
+  "inches": "بوصة",
+  "tears": "دموع",
+  "pool": "بركة",
+  "cake": "كيكة",
+  "ceiling": "سقف",
+  "garden": "جنينة",
+  "bored": "زهقان"
+ },
+ "quiz": [
+  {
+   "q": "What did the white rabbit say?",
+   "o": [
+    "\"Oh dear! I shall be late!\"",
+    "\"Come with me!\"",
+    "\"Where is my coat?\"",
+    "\"I am hungry.\""
+   ],
+   "a": 0,
+   "why": "الأرنب بص على ساعته وقال إنه هيتأخر."
+  },
+  {
+   "q": "What did Alice do when she saw the rabbit?",
+   "o": [
+    "She ran after it into a hole",
+    "She called her sister",
+    "She went home",
+    "She read her book"
+   ],
+   "a": 0,
+   "why": "نطت وجريت ورا الأرنب ودخلت الجحر."
+  },
+  {
+   "q": "What did the paper on the bottle say?",
+   "o": [
+    "DRINK ME",
+    "EAT ME",
+    "OPEN ME",
+    "TAKE ME"
+   ],
+   "a": 0,
+   "why": "الزجاجة كان مكتوب عليها «اشربيني»، فلما شربت بقت صغيرة."
+  },
+  {
+   "q": "Why did Alice cry?",
+   "o": [
+    "The key was on the table and the table was too high",
+    "She was lost",
+    "The rabbit ran away",
+    "She was hungry"
+   ],
+   "a": 0,
+   "why": "بقت صغيرة والمفتاح على طربيزة عالية عليها."
+  }
+ ],
+ "tr": {
+  "Alice was a girl with long hair and a lot of questions.": "أليس كانت بنت بشعر طويل وأسئلة كتير.",
+  "One hot afternoon she sat under a tree with her sister.": "في ضهر يوم حر قعدت تحت شجرة مع أختها.",
+  "Her sister read a book, and Alice was bored.": "أختها كانت بتقرأ كتاب، وأليس كانت زهقانة.",
+  "Then she saw a white rabbit in a coat.": "وبعدها شافت أرنب أبيض لابس بالطو.",
+  "Alice jumped up and ran after it.": "أليس نطت وجريت وراه.",
+  "The rabbit went into a hole under the tree.": "الأرنب دخل جحر تحت الشجرة.",
+  "Alice went in too.": "أليس دخلت كمان.",
+  "She fell down and down.": "وقعت ووقعت لتحت.",
+  "It was a very long way, and she had time to think.": "كانت مسافة طويلة جدًا، وكان عندها وقت تفكر.",
+  "At last she landed on a big pile of leaves.": "في الآخر وقعت على كومة ورق كبيرة.",
+  "She stood up and looked around.": "قامت وبصت حوالين نفسها.",
+  "There was a long room with many doors, and all the doors were locked.": "كان فيه أوضة طويلة فيها أبواب كتير، وكل الأبواب كانت مقفولة.",
+  "On a small table there was a little gold key, and a bottle with a paper on it.": "على طربيزة صغيرة كان فيه مفتاح دهب صغير، وزجاجة عليها ورقة.",
+  "The paper said, \"DRINK ME.\"": "الورقة كان مكتوب عليها: «اشربيني».",
+  "Alice was a careful girl, so she looked at the bottle for a long time.": "أليس كانت بنت حريصة، فبصت على الزجاجة وقت طويل.",
+  "Then she drank.": "وبعدها شربت.",
+  "She became smaller and smaller until she was only ten inches high.": "بقت أصغر وأصغر لحد ما طولها بقى عشر بوصات بس.",
+  "\"Now I can go through the little door,\" she said.": "«دلوقتي أقدر أعدي من الباب الصغير،» قالت.",
+  "But the key was on the table, and the table was too high for her.": "بس المفتاح كان على الطربيزة، والطربيزة كانت عالية عليها.",
+  "She sat down and cried.": "قعدت وعيّطت.",
+  "Her tears made a big pool on the floor.": "دموعها عملت بركة كبيرة على الأرض.",
+  "Then she found a small cake with the words \"EAT ME\" on it.": "وبعدها لقت كيكة صغيرة مكتوب عليها «كوليني».",
+  "She ate it, and she became big again.": "اكلتها وبقت كبيرة تاني.",
+  "She was so big that her head hit the ceiling.": "بقت كبيرة لدرجة إن راسها خبطت في السقف.",
+  "\"This is a strange place,\" said Alice, \"and I am a strange girl today.\"": "«المكان ده غريب،» قالت أليس، «وأنا بنت غريبة النهاردة.»",
+  "She took the key, opened the little door, and looked into a beautiful garden.": "خدت المفتاح وفتحت الباب الصغير وبصت على جنينة جميلة.",
+  "The rabbit looked at its watch and said, \"Oh dear!": "الأرنب بص على ساعته وقال: «يا إلهي!",
+  "Oh dear!": "يا إلهي!",
+  "I shall be late!\"": "هتأخر!»"
+ }
+}

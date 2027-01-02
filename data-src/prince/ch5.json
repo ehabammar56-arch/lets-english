@@ -1,0 +1,133 @@
+{
+ "title": "التاج",
+ "titleEn": "The Crown",
+ "lines": [
+  [
+   "On the day of the coronation, the great church was full of people. Tom stood by the door in his fine clothes, and his hands were cold. Soon the crown would be on his head.",
+   ""
+  ],
+  [
+   "Then there was a noise at the door. A boy in old clothes pushed through the crowd. \"Stop!\" he shouted. \"I am the prince! I am Edward!\"",
+   ""
+  ],
+  [
+   "The soldiers caught him, and the people laughed. But Tom looked at the boy's face, and his heart jumped. He knew that face. It was his own face.",
+   ""
+  ],
+  [
+   "\"Let him come,\" said Tom. \"He is the prince. I am Tom Canty, and I am not a king.\" The church went quiet. Everybody looked at the two boys, and nobody could tell them apart.",
+   ""
+  ],
+  [
+   "\"Ask me a question,\" said Edward. \"Ask me about the palace, or about the seal, or about my father.\" The lords asked, and Edward answered every question. Then they looked at Tom, and Tom told them the truth about the street and the palace.",
+   ""
+  ],
+  [
+   "The lords believed him at last. Edward was the king, and Tom was a poor boy from Offal Court. But Edward did not send Tom away.",
+   ""
+  ],
+  [
+   "\"You were good to my people when I was not here,\" said Edward. \"You will always be my friend.\" Tom stayed at the palace that day, and he sat near the new king.",
+   ""
+  ],
+  [
+   "Miles Hendon was given a place at the court, and he sat with the king every day. Tom went home to his mother and his sisters, and they had a warm house and food on the table.",
+   ""
+  ],
+  [
+   "Edward was a good king. He was kind to poor people, because he remembered the street, and the cold, and the man who hit him. He never forgot the day he wore Tom's old clothes.",
+   ""
+  ]
+ ],
+ "words": {
+  "coronation": "تتويج",
+  "church": "كنيسة",
+  "crown": "تاج",
+  "seal": "ختم",
+  "court": "بلاط",
+  "believed": "صدّق",
+  "truth": "حقيقة",
+  "kind": "طيب"
+ },
+ "quiz": [
+  {
+   "q": "What happened at the church door?",
+   "o": [
+    "A boy in old clothes said he was the prince",
+    "The crown was lost",
+    "The king came back",
+    "The soldiers closed the door"
+   ],
+   "a": 0,
+   "why": "ولد بهدوم قديمة زق نفسه وقال إنه الأمير إدوارد."
+  },
+  {
+   "q": "How did the lords find out who was the real prince?",
+   "o": [
+    "They asked Edward questions and he answered every one",
+    "Tom told them",
+    "Miles Hendon said so",
+    "The soldiers knew"
+   ],
+   "a": 0,
+   "why": "سألوه أسئلة عن القصر والختم وأبوه، وجاوب على كل حاجة."
+  },
+  {
+   "q": "What did Edward say to Tom?",
+   "o": [
+    "That he would always be his friend",
+    "That he must leave the palace",
+    "That he was a thief",
+    "That he would be king"
+   ],
+   "a": 0,
+   "why": "قاله إنت كنت طيب مع شعبي وهتفضل صاحبي على طول."
+  },
+  {
+   "q": "Why was Edward kind to poor people?",
+   "o": [
+    "He remembered the street and the cold",
+    "The lords asked him to be",
+    "He was afraid of them",
+    "He wanted their money"
+   ],
+   "a": 0,
+   "why": "افتكر الشارع والبرد والراجل اللي ضربه."
+  }
+ ],
+ "tr": {
+  "On the day of the coronation, the great church was full of people.": "يوم التتويج، الكنيسة الكبيرة كانت مليانة ناس.",
+  "Tom stood by the door in his fine clothes, and his hands were cold.": "توم وقف عند الباب في هدومه الحلوة، وإيديه كانت باردة.",
+  "Soon the crown would be on his head.": "وقريب التاج كان هيتحط على راسه.",
+  "Then there was a noise at the door.": "وبعدها كان فيه دوشة عند الباب.",
+  "A boy in old clothes pushed through the crowd.": "ولد بهدوم قديمة زق نفسه وسط الزحمة.",
+  "\"I am the prince!": "«أنا الأمير!",
+  "I am Edward!\"": "أنا إدوارد!»",
+  "The soldiers caught him, and the people laughed.": "العساكر مسكوه، والناس ضحكوا.",
+  "But Tom looked at the boy's face, and his heart jumped.": "بس توم بص على وش الولد وقلبه نط.",
+  "He knew that face.": "عرف الوش ده.",
+  "It was his own face.": "كان وشه هو.",
+  "\"Let him come,\" said Tom.": "«سيبوه يجي،» قال توم.",
+  "\"He is the prince.": "«هو الأمير.",
+  "I am Tom Canty, and I am not a king.\"": "أنا توم كانتـي ومش ملك.»",
+  "The church went quiet.": "الكنيسة بقت ساكتة.",
+  "Everybody looked at the two boys, and nobody could tell them apart.": "كلهم بصوا على الولدين، ومحدش قدر يفرق بينهم.",
+  "\"Ask me a question,\" said Edward.": "«اسألوني أي سؤال،» قال إدوارد.",
+  "\"Ask me about the palace, or about the seal, or about my father.\"": "«اسألوني عن القصر، أو عن الختم، أو عن أبويا.»",
+  "The lords asked, and Edward answered every question.": "الأمراء سألوا، وإدوارد جاوب على كل سؤال.",
+  "Then they looked at Tom, and Tom told them the truth about the street and the palace.": "وبعدها بصوا على توم، وتوم قالهم الحقيقة عن الشارع والقصر.",
+  "The lords believed him at last.": "الأمراء صدقوه في الآخر.",
+  "Edward was the king, and Tom was a poor boy from Offal Court.": "إدوارد كان الملك، وتوم كان ولد فقير من أوفال كورت.",
+  "But Edward did not send Tom away.": "بس إدوارد ما طردش توم.",
+  "\"You were good to my people when I was not here,\" said Edward.": "«إنت كنت طيب مع شعبي وأنا مش موجود،» قال إدوارد.",
+  "\"You will always be my friend.\"": "«إنت هتفضل صاحبي على طول.»",
+  "Tom stayed at the palace that day, and he sat near the new king.": "توم قعد في القصر اليوم ده، وقعد جنب الملك الجديد.",
+  "Miles Hendon was given a place at the court, and he sat with the king every day.": "مايلز هيندون خد مكان في البلاط، وكان يقعد مع الملك كل يوم.",
+  "Tom went home to his mother and his sisters, and they had a warm house and food on the table.": "توم رجع لأمه وأخواته، وكان عندهم بيت دافي وأكل على الطربيزة.",
+  "Edward was a good king.": "إدوارد كان ملك كويس.",
+  "He was kind to poor people, because he remembered the street, and the cold, and the man who hit him.": "كان طيب مع الفقرا، لأنه افتكر الشارع والبرد والراجل اللي ضربه.",
+  "He never forgot the day he wore Tom's old clothes.": "عمره ما نسي اليوم اللي لبس فيه هدوم توم القديمة.",
+  "\"Stop!\"": "«استنوا!»",
+  "he shouted.": "صرخ."
+ }
+}

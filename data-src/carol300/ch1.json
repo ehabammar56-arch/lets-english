@@ -1,0 +1,149 @@
+{
+ "title": "شبح مارلي (1)",
+ "titleEn": "Marley's Ghost (1)",
+ "lines": [
+  [
+   "Ebenezer Scrooge was a mean old man. He never smiled and he never gave anything to anybody. He liked money more than people, and he kept every coin he had.",
+   ""
+  ],
+  [
+   "Nobody said hello to him in the street, and no child ever asked him a question. Even the dogs moved out of his way. Scrooge had a small office in London.",
+   ""
+  ],
+  [
+   "His clerk, Bob Cratchit, sat in a cold little room and copied papers all day. It was winter, and the wind was cold, but Scrooge did not want to buy coal for the fire. \"Coal costs money,\" he said.",
+   ""
+  ],
+  [
+   "So Bob worked in his coat and his scarf, and his fingers were blue. Scrooge never painted the office, and he never bought a new chair. The windows were dirty, the door was heavy, and the stairs were dark.",
+   ""
+  ],
+  [
+   "In the evening the street outside was full of people going home, but nobody stopped at his door. He had no friends, and he did not want any. Scrooge's nephew, Fred, came into the office one afternoon.",
+   ""
+  ],
+  [
+   "Fred was a happy young man with a warm face. \"Merry Christmas, uncle!\" he said with a smile.",
+   ""
+  ],
+  [
+   "\"Come and have dinner with us tomorrow.\" Scrooge looked at him angrily. \"Christmas is a waste of time,\" he said.",
+   ""
+  ],
+  [
+   "\"You are poor and you are happy. I do not understand it.\" Fred laughed and said, \"I cannot be angry with you, uncle.",
+   ""
+  ],
+  [
+   "I will ask you again next year.\" At four o'clock on Christmas Eve, Bob Cratchit put down his pen. \"Sir,\" he said quietly, \"tomorrow is Christmas Day.",
+   ""
+  ],
+  [
+   "May I stay at home with my family?\" Scrooge looked up from his desk. \"You want a whole day and you still want your money?\"",
+   ""
+  ],
+  [
+   "he said coldly. \"Be here early the day after tomorrow.\"",
+   ""
+  ]
+ ],
+ "words": {
+  "mean": "بخيل وشرير",
+  "clerk": "موظف",
+  "copied": "نسخ",
+  "coal": "فحم",
+  "nephew": "ابن الأخ",
+  "waste": "مضيعة",
+  "collecting": "بيجمعوا",
+  "prisons": "سجون",
+  "workhouses": "دور الفقرا",
+  "penny": "قرش",
+  "partner": "شريك",
+  "knocker": "مقرعة الباب",
+  "chains": "سلاسل",
+  "ghost": "شبح",
+  "warn": "ينذر",
+  "spirits": "أرواح",
+  "strikes": "يدق"
+ },
+ "quiz": [
+  {
+   "q": "What kind of man was Ebenezer Scrooge?",
+   "o": [
+    "A mean old man who never gave anything to anybody",
+    "A kind old man who helped his neighbours",
+    "A young man who loved parties",
+    "A rich man who gave money to the poor"
+   ],
+   "a": 0,
+   "why": "الفصل بيبدأ بوصفه: he was a mean old man، ما بيبتسمش وما بيديش حاجة لحد."
+  },
+  {
+   "q": "Why was Bob Cratchit's room cold?",
+   "o": [
+    "Because Scrooge did not want to pay for coal",
+    "Because the window was broken",
+    "Because it was summer",
+    "Because Bob liked cold rooms"
+   ],
+   "a": 0,
+   "why": "سكروج ما كانش عايز يدفع تمن الفحم، وبوب كان بيشتغل في بالطوه والسكارف."
+  },
+  {
+   "q": "What did Scrooge say about Christmas when Fred invited him?",
+   "o": [
+    "That it was a waste of time",
+    "That he would come for dinner",
+    "That he loved Christmas",
+    "That he was too busy to answer"
+   ],
+   "a": 0,
+   "why": "قال لفريد إن الكريسماس مضيعة وقت: Christmas is a waste of time."
+  },
+  {
+   "q": "What did Scrooge tell Bob when Bob asked for Christmas Day off?",
+   "o": [
+    "To be back early the day after tomorrow",
+    "That he could take the whole week",
+    "That he would pay him double",
+    "That he had to work on Christmas Day"
+   ],
+   "a": 0,
+   "why": "وافق على يوم واحد بس وقاله: Be here early the day after tomorrow."
+  }
+ ],
+ "tr": {
+  "Ebenezer Scrooge was a mean old man.": "إبنيزر سكروج كان راجل عجوز بخيل وشرير.",
+  "He never smiled and he never gave anything to anybody.": "عمره ما ابتسم ولا ادى حاجة لحد.",
+  "He liked money more than people, and he kept every coin he had.": "كان بيحب الفلوس أكتر من الناس، وكان بيحتفظ بكل قرش عنده.",
+  "Nobody said hello to him in the street, and no child ever asked him a question.": "محدش كان بيسلم عليه في الشارع، ولا طفل جرّب يسأله سؤال.",
+  "Even the dogs moved out of his way.": "حتى الكلاب كانت بتوسع له الطريق.",
+  "Scrooge had a small office in London.": "سكروج كان عنده مكتب صغير في لندن.",
+  "His clerk, Bob Cratchit, sat in a cold little room and copied papers all day.": "الموظف بتاعه، بوب كراتشيت، كان يقعد في أوضة صغيرة باردة وينسخ ورق طول اليوم.",
+  "It was winter, and the wind was cold, but Scrooge did not want to buy coal for the fire.": "كان الشتا والهوا بارد، بس سكروج ما كانش عايز يشتري فحم للدفاية.",
+  "\"Coal costs money,\" he said.": "«الفحم بيكلف فلوس،» قال.",
+  "So Bob worked in his coat and his scarf, and his fingers were blue.": "فبوب كان بيشتغل بالبالطو والطاقية، وصوابعه بقت زرقا من البرد.",
+  "Scrooge never painted the office, and he never bought a new chair.": "سكروج عمره ما دهن المكتب، وعمره ما اشترى كرسي جديد.",
+  "The windows were dirty, the door was heavy, and the stairs were dark.": "الشبابيك كانت موسخة، والباب تقيل، والسلم مظلم.",
+  "In the evening the street outside was full of people going home, but nobody stopped at his door.": "بالليل الشارع بره كان مليان ناس راجعة بيوتها، بس محدش وقف على بابه.",
+  "He had no friends, and he did not want any.": "ما كانش عنده أصحاب، وما كانش عايز أصحاب.",
+  "Scrooge's nephew, Fred, came into the office one afternoon.": "ابن أخو سكروج، فريد، دخل المكتب يوم بعد الضهر.",
+  "Fred was a happy young man with a warm face.": "فريد كان شاب مبسوط ووشه دافي.",
+  "\"Merry Christmas, uncle!\"": "«كريسماس سعيد يا عمي!»",
+  "he said with a smile.": "قال وهو بيبتسم.",
+  "\"Come and have dinner with us tomorrow.\"": "«تعالى اتعشى معانا بكرة.»",
+  "Scrooge looked at him angrily.": "سكروج بص له بغضب.",
+  "\"Christmas is a waste of time,\" he said.": "«الكريسماس مضيعة وقت،» قال.",
+  "\"You are poor and you are happy.": "«إنت فقير وإنت مبسوط.",
+  "I do not understand it.\"": "أنا مش فاهم ده.»",
+  "Fred laughed and said, \"I cannot be angry with you, uncle.": "فريد ضحك وقال: «أنا ما أقدرش أزعل منك يا عمي.",
+  "I will ask you again next year.\"": "هطلب منك تاني السنة الجاية.»",
+  "At four o'clock on Christmas Eve, Bob Cratchit put down his pen.": "الساعة أربعة في ليلة الكريسماس، بوب كراتشيت حط القلم.",
+  "\"Sir,\" he said quietly, \"tomorrow is Christmas Day.": "«يا سيدي،» قال بهدوء، «بكرة يوم الكريسماس.",
+  "May I stay at home with my family?\"": "ممكن أقعد في البيت مع عيالي؟»",
+  "Scrooge looked up from his desk.": "سكروج رفع راسه من المكتب.",
+  "\"You want a whole day and you still want your money?\"": "«عايز يوم كامل وكمان عايز فلوسك؟»",
+  "he said coldly.": "قال ببرود.",
+  "\"Be here early the day after tomorrow.\"": "«خليك هنا بدري بعد بكرة.»"
+ }
+}

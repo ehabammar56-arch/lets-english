@@ -1,0 +1,172 @@
+{
+ "title": "الممالك",
+ "titleEn": "The Kingdoms",
+ "lines": [
+  [
+   "There was once a king of Prussia whose name was Frederick William. On a fine morning in June he went out alone to walk in the green woods. He was tired of the noise of the city, and he was glad to get away from it.",
+   ""
+  ],
+  [
+   "So, as he walked among the trees, he often stopped to listen to the singing birds, or to look at the wild flowers that grew on every side. Now and then he stooped to pluck a violet, or a primrose, or a yellow buttercup. Soon his hands were full of pretty blossoms.",
+   ""
+  ],
+  [
+   "After a while he came to a little meadow in the midst of the wood. Some children were playing there. They were running here and there, and gathering the cowslips that were blooming among the grass. It made the king glad to see the happy children, and hear their merry voices.",
+   ""
+  ],
+  [
+   "He stood still for some time, and watched them as they played. Then he called them around him, and all sat down together in the pleasant shade. The children did not know who the strange gentleman was; but they liked his kind face and gentle manners.",
+   ""
+  ],
+  [
+   "\"Now, my little folks,\" said the king, \"I want to ask you some questions, and the child who gives the best answer shall have a prize.\" Then he held up an orange so that all the children could see.",
+   ""
+  ],
+  [
+   "\"You know that we all live in the kingdom of Prussia,\" he said; \"but tell me, to what kingdom does this orange belong?\" The children were puzzled. They looked at one another, and sat very still for a little while. Then a brave, bright boy spoke up and said,-- \"It belongs to the vegetable kingdom, sir.\"",
+   ""
+  ],
+  [
+   "\"Why so, my lad?\" asked the king. \"It is the fruit of a plant, and all plants belong to that kingdom,\" said the boy. The king was pleased. \"You are quite right,\" he said; \"and you shall have the orange for your prize.\"",
+   ""
+  ],
+  [
+   "He tossed it gayly to the boy. \"Catch it if you can!\" he said. Then he took a yellow gold piece from his pocket, and held it up so that it glittered in the sunlight. \"Now to what kingdom does this belong?\" he asked.",
+   ""
+  ],
+  [
+   "Another bright boy answered quickly, \"To the mineral kingdom, sir! All metals belong to that kingdom.\" \"That is a good answer,\" said the king. \"The gold piece is your prize.\" The children were delighted. With eager faces they waited to hear what the stranger would say next.",
+   ""
+  ],
+  [
+   "\"I will ask you only one more question,\" said the king, \"and it is an easy one.\" Then he stood up, and said, \"Tell me, my little folks, to what kingdom do I belong?\" The bright boys were puzzled now.",
+   ""
+  ],
+  [
+   "Some thought of saying, \"To the kingdom of Prussia.\" Some wanted to say, \"To the animal kingdom.\" But they were a little afraid, and all kept still.",
+   ""
+  ],
+  [
+   "At last a tiny blueeyed child looked up into the king's smiling face, and said in her simple way,-- \"I think to the kingdom of heaven.\" King Frederick William stooped down and lifted the little maiden in his arms. Tears were in his eyes as he kissed her, and said, \"So be it, my child! So be it.\"",
+   ""
+  ]
+ ],
+ "words": {
+  "kingdom": "مملكة",
+  "prussia": "بروسيا",
+  "woods": "غابة",
+  "wild flowers": "زهور برية",
+  "pluck": "يقطف",
+  "violet": "بنفسج",
+  "meadow": "مرج",
+  "blossoms": "زهور",
+  "shade": "ظل",
+  "prize": "جايزة",
+  "orange": "برتقانة",
+  "puzzled": "متحير",
+  "vegetable": "نباتي",
+  "mineral": "معدني",
+  "metals": "معادن",
+  "glittered": "لمع",
+  "eager": "متشوق",
+  "delighted": "مبسوط جدًا",
+  "heaven": "السما / الجنة",
+  "maiden": "بنت صغيرة",
+  "stooped": "انحنى",
+  "tears": "دموع"
+ },
+ "quiz": [
+  {
+   "q": "Why did the king go into the woods?",
+   "o": [
+    "He was tired of the noise of the city",
+    "He was looking for children",
+    "He wanted to hunt",
+    "He was lost"
+   ],
+   "a": 0,
+   "why": "كان زهقان من دوشة المدينة وحب يبعد عنها."
+  },
+  {
+   "q": "What was the first question the king asked?",
+   "o": [
+    "To what kingdom the orange belonged",
+    "To what kingdom he belonged",
+    "How old the children were",
+    "Where they lived"
+   ],
+   "a": 0,
+   "why": "رفع برتقانة وسأل بتاعة أنهي مملكة."
+  },
+  {
+   "q": "What did the boy say the orange belonged to?",
+   "o": [
+    "The vegetable kingdom",
+    "The mineral kingdom",
+    "The animal kingdom",
+    "The kingdom of Prussia"
+   ],
+   "a": 0,
+   "why": "قال إنها ثمرة نبات، فبتاعة مملكة النباتات."
+  },
+  {
+   "q": "What did the little girl say when the king asked about himself?",
+   "o": [
+    "\"I think to the kingdom of heaven.\"",
+    "\"To the animal kingdom.\"",
+    "\"To the kingdom of Prussia.\"",
+    "\"I do not know.\""
+   ],
+   "a": 0,
+   "why": "قالت إنها بتفتكر مملكة السما، فالملك شالها وباسها."
+  }
+ ],
+ "tr": {
+  "There was once a king of Prussia whose name was Frederick William.": "كان فيه مرة ملك لبروسيا اسمه فريدريك ويليام.",
+  "On a fine morning in June he went out alone to walk in the green woods.": "في صباح جميل في شهر يونيو خرج لوحده يتمشى في الغابة الخضرا.",
+  "He was tired of the noise of the city, and he was glad to get away from it.": "كان زهقان من دوشة المدينة، وكان مبسوط إنه بعيد عنها.",
+  "So, as he walked among the trees, he often stopped to listen to the singing birds, or to look at the wild flowers that grew on every side.": "وهو بيمشي بين الشجر، كان كتير بيقف يسمع الطيور بتغني أو يبص على الزهور البرية اللي نابته في كل حتة.",
+  "Now and then he stooped to pluck a violet, or a primrose, or a yellow buttercup.": "ومن وقت للتاني كان ينحني يقطف بنفسج أو زهرة ربيع أو حوزان أصفر.",
+  "Soon his hands were full of pretty blossoms.": "وقريب إيديه اتملوا زهور حلوة.",
+  "After a while he came to a little meadow in the midst of the wood.": "بعد شوية وصل لمرج صغير في وسط الغابة.",
+  "Some children were playing there.": "كان فيه شوية عيال بيلعبوا هناك.",
+  "They were running here and there, and gathering the cowslips that were blooming among the grass.": "كانوا بيجروا هنا وهناك وبيلموا زهور البريمولا اللي فاتحة في العشب.",
+  "It made the king glad to see the happy children, and hear their merry voices.": "الملك اتبسط لما شاف العيال المبسوطين وسمع أصواتهم الفرحانة.",
+  "He stood still for some time, and watched them as they played.": "وقف مكانه شوية بيتفرج عليهم وهم بيلعبوا.",
+  "Then he called them around him, and all sat down together in the pleasant shade.": "وبعدها ناداهم حواليه، وقعدوا كلهم مع بعض في الظل الحلو.",
+  "The children did not know who the strange gentleman was; but they liked his kind face and gentle manners.": "العيال ما كانوش عارفين مين الراجل الغريب ده، بس عجبهم وشه الطيب وطريقته الهادية.",
+  "\"Now, my little folks,\" said the king, \"I want to ask you some questions, and the child who gives the best answer shall have a prize.\"": "«تعالوا يا صغار،» قال الملك، «أنا عايز أسألكم شوية أسئلة، والطفل اللي يجاوب أحسن إجابة هياخد جايزة.»",
+  "Then he held up an orange so that all the children could see.": "وبعدها رفع برتقانة عشان كل العيال يشوفوها.",
+  "\"You know that we all live in the kingdom of Prussia,\" he said; \"but tell me, to what kingdom does this orange belong?\"": "«إنتو عارفين إننا كلنا عايشين في مملكة بروسيا،» قال، «بس قولولي، البرتقانة دي بتاعة أنهي مملكة؟»",
+  "The children were puzzled.": "العيال اتحيروا.",
+  "They looked at one another, and sat very still for a little while.": "بصوا لبعض وقعدوا ساكتين شوية.",
+  "Then a brave, bright boy spoke up and said,-- \"It belongs to the vegetable kingdom, sir.\"": "وبعدها ولد شجاع وشاطر قال: «دي بتاعة مملكة النباتات يا سيدي.»",
+  "\"It is the fruit of a plant, and all plants belong to that kingdom,\" said the boy.": "«دي ثمرة نبات، وكل النباتات بتاعة المملكة دي،» قال الولد.",
+  "The king was pleased.": "الملك اتبسط.",
+  "\"You are quite right,\" he said; \"and you shall have the orange for your prize.\"": "«كلامك صح تمامًا،» قال، «وخد البرتقانة جايزتك.»",
+  "He tossed it gayly to the boy.": "رماها للولد بمرح.",
+  "Then he took a yellow gold piece from his pocket, and held it up so that it glittered in the sunlight.": "وبعدها طلّع من جيبه قطعة دهب صفرا ورفعها عشان تلمع في الشمس.",
+  "Another bright boy answered quickly, \"To the mineral kingdom, sir!": "ولد تاني شاطر رد بسرعة: «مملكة المعادن يا سيدي!",
+  "All metals belong to that kingdom.\"": "كل المعادن بتاعة المملكة دي.»",
+  "\"That is a good answer,\" said the king.": "«إجابة حلوة،» قال الملك.",
+  "\"The gold piece is your prize.\"": "«قطعة الدهب جايزتك.»",
+  "The children were delighted.": "العيال اتبسطوا جدًا.",
+  "With eager faces they waited to hear what the stranger would say next.": "ووشوشهم متشوقة مستنية تسمع الغريب هيقول إيه بعد كده.",
+  "\"I will ask you only one more question,\" said the king, \"and it is an easy one.\"": "«هسألكم سؤال واحد كمان،» قال الملك، «وسهل.»",
+  "Then he stood up, and said, \"Tell me, my little folks, to what kingdom do I belong?\"": "وبعدها وقف وقال: «قولولي يا صغار، أنا بتاع أنهي مملكة؟»",
+  "The bright boys were puzzled now.": "الولاد الشطار اتحيروا دلوقتي.",
+  "Some thought of saying, \"To the kingdom of Prussia.\"": "بعضهم فكر يقول «مملكة بروسيا».",
+  "Some wanted to say, \"To the animal kingdom.\"": "وبعضهم كان عايز يقول «مملكة الحيوانات».",
+  "But they were a little afraid, and all kept still.": "بس كانوا خايفين شوية، فكلهم سكتوا.",
+  "At last a tiny blueeyed child looked up into the king's smiling face, and said in her simple way,-- \"I think to the kingdom of heaven.\"": "في الآخر بنت صغيرة عيونها زرقا بصلت في وش الملك المبتسم وقالت ببساطتها: «أنا أفتكر مملكة السما.»",
+  "King Frederick William stooped down and lifted the little maiden in his arms.": "الملك فريدريك ويليام انحنى وشال البنت الصغيرة في دراعاته.",
+  "\"Why so, my lad?\"": "«ليه يا ولد؟»",
+  "asked the king.": "سأل الملك.",
+  "\"Catch it if you can!\"": "«امسكها لو تقدر!»",
+  "he said.": "قال.",
+  "\"Now to what kingdom does this belong?\"": "«دلوقتي دي بتاعة أنهي مملكة؟»",
+  "he asked.": "سأل.",
+  "Tears were in his eyes as he kissed her, and said, \"So be it, my child!": "كانت الدموع في عينيه وهو بيبوسها ويقول: «آمين يا بنتي!",
+  "So be it.\"": "آمين.»"
+ }
+}

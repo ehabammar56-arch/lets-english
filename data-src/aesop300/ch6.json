@@ -1,0 +1,101 @@
+{
+ "title": "حكايات الحكمة (6)",
+ "titleEn": "Stories About Wisdom (6)",
+ "lines": [
+  [
+   "Then handing the bundle to each of his Sons in turn he told them to try to break it. But although each one tried his best, none was able to do so. The Father then untied the bundle and gave the sticks to his Sons to break one by one. This they did very easily. \"My Sons,\" said the Father, \"do you not see how certain it is that if you agree with each other and help each other, it will be impossible for your enemies to injure you? But if you are divided among yourselves, you will be no stronger than a single stick in that bundle.\"",
+   "أب عنده ولاد بيتخانقوا على طول، فجاب حزمة عيش وخلاهم يحاولوا يكسروها وكلهم فشلوا، وبعدين فكّها واداهم عود عود فكسروها بسهولة، وقالهم: إنتو كده، لو اتحدتوا محدش يقدر عليكم."
+  ],
+  [
+   "An Eagle, swooping down on powerful wings, seized a lamb in her talons and made off with it to her nest. A Jackdaw saw the deed, and his silly head was filled with the idea that he was big and strong enough to do as the Eagle had done. So with much rustling of feathers and a fierce air, he came down swiftly on the back of a large Ram. But when he tried to rise again he found that he could not get away, for his claws were tangled in the wool. And so far was he from carrying away the Ram, that the Ram hardly noticed he was there. The Shepherd saw the fluttering Jackdaw and at once guessed what had happened. Running up, he caught the bird and clipped its wings. That evening he gave the Jackdaw to his children. \"What a funny bird this is!\" they said laughing, \"what do you call it, father?\" \"That is a Jackdaw, my children. But if you should ask him, he would say he is an Eagle.\"",
+   "نسر خطف خروف صغير. غراب شاف نفسه قوي زي النسر فنزل على ضهر كبش كبير، واتعلقت رجليه في الصوف. الراعي مسكه وقصّ جناحاته واداه لأولاده."
+  ],
+  [
+   "A Boy was given permission to put his hand into a pitcher to get some filberts.",
+   "ولد حط إيده في الجرة وخد قبضة كبيرة من البندق، فإيده اتزنقت ومقدرتش تخرج. أمه قالت له خد نصهم وهتخرج إيدك."
+  ]
+ ],
+ "words": {
+  "ox": "تور",
+  "frog": "ضفدع",
+  "bell": "جرز",
+  "mice": "فيران",
+  "bundle": "حزمة",
+  "sticks": "عصي",
+  "quarreling": "بيتخانقوا",
+  "discord": "خلاف",
+  "misfortune": "سوء حظ",
+  "surly": "متجهم",
+  "untied": "فكّ",
+  "injure": "يأذي",
+  "divided": "متفرقين",
+  "striking": "لافت"
+ },
+ "quiz": [
+  {
+   "q": "What happened when the sons broke the sticks one by one?",
+   "o": [
+    "They broke them very easily",
+    "They still could not break them",
+    "They gave up",
+    "The father broke them"
+   ],
+   "a": 0,
+   "why": "لما فكّ الحزمة، كسروا العصي واحدة واحدة بسهولة."
+  },
+  {
+   "q": "What was the Father's lesson?",
+   "o": [
+    "If they agree and help each other, their enemies cannot hurt them",
+    "Sticks are stronger than people",
+    "Sons should not quarrel over money",
+    "Hard work brings money"
+   ],
+   "a": 0,
+   "why": "قال إنهم لو اتفقوا وساعدوا بعض مستحيل حد يأذيهم، ولو اتفرقتوا هيبقوا قد عود واحد."
+  },
+  {
+   "q": "What did the Jackdaw do with the Eagle's feathers?",
+   "o": [
+    "He dressed himself in them and pretended to be an Eagle",
+    "He ate them",
+    "He gave them back",
+    "He hid them in a nest"
+   ],
+   "a": 0,
+   "why": "الغراب لبس ريش النسر وادّعى إنه نسر، ولما الريش اتشال رجع غراب عادي."
+  },
+  {
+   "q": "What was the Boy allowed to do with the pitcher of filberts?",
+   "o": [
+    "Put his hand in and take some nuts",
+    "Take the whole pitcher home",
+    "Sell the nuts",
+    "Give them to his friends"
+   ],
+   "a": 0,
+   "why": "أمه سمحت له يدخل إيده في الكوز وياخد منه فيلبرت (بندق)."
+  }
+ ],
+ "tr": {
+  "Then handing the bundle to each of his Sons in turn he told them to try to break it.": "وبعدين ادى الحزمة لكل واحد منهم بالدور وقالهم حاولوا تكسروها.",
+  "But although each one tried his best, none was able to do so.": "بس مع إن كل واحد فيهم حاول بأقصى قوته، محدش قدر.",
+  "The Father then untied the bundle and gave the sticks to his Sons to break one by one.": "بعدها الأب فكّ الحزمة وادى العصي لولاده يكسرها عود عود.",
+  "This they did very easily.": "وعملوها بسهولة جدًا.",
+  "\"My Sons,\" said the Father, \"do you not see how certain it is that if you agree with each other and help each other, it will be impossible for your enemies to injure you?": "«يا ولادي،» قال الأب، «مش شايفين إنكم لو اتفقتوا مع بعض وساعدتوا بعض، مستحيل حد يعاديكم ويأذيكم؟",
+  "But if you are divided among yourselves, you will be no stronger than a single stick in that bundle.\"": "بس لو اتفرقتوا على بعض، هتكونوا قد عود واحد بس من الحزمة.»",
+  "An Eagle, swooping down on powerful wings, seized a lamb in her talons and made off with it to her nest.": "نسر انقض بجناحين قويين، خطف خروف صغير بمخالبه وطار بيه لعشه.",
+  "A Jackdaw saw the deed, and his silly head was filled with the idea that he was big and strong enough to do as the Eagle had done.": "غراب شاف اللي حصل، ودخل في دماغه الغبية إنه كبير وقوي كفاية يعمل زي النسر.",
+  "So with much rustling of feathers and a fierce air, he came down swiftly on the back of a large Ram.": "فبرفرفة كتير للريش وشكل شرس، نزل بسرعة على ضهر كبش كبير.",
+  "But when he tried to rise again he found that he could not get away, for his claws were tangled in the wool.": "بس لما حاول يطلع تاني لقى إنه مش قادر يهرب، لأن مخالبه اتلخبطت في الصوف.",
+  "And so far was he from carrying away the Ram, that the Ram hardly noticed he was there.": "وكان بعيد خالص عن إنه يشيل الكبش، لدرجة إن الكبش بالعافية حس إنه موجود.",
+  "The Shepherd saw the fluttering Jackdaw and at once guessed what had happened.": "الراعي شاف الغراب وهو بيرفرف وفهم على طول إيه اللي حصل.",
+  "Running up, he caught the bird and clipped its wings.": "جرى عليه ومسك الطير وقص جناحيه.",
+  "That evening he gave the Jackdaw to his children.": "في المسا ادى الغراب لعياله.",
+  "\"What a funny bird this is!\"": "«إيه الطير الغريب ده!»",
+  "they said laughing, \"what do you call it, father?\"": "قالوا وهم بيضحكوا، «إيه اسمه يا بابا؟»",
+  "\"That is a Jackdaw, my children.": "«ده غراب زاغ، يا ولادي.",
+  "But if you should ask him, he would say he is an Eagle.\"": "بس لو سألتوه هو، هيقول إنه نسر.»",
+  "A Boy was given permission to put his hand into a pitcher to get some filberts.": "ولد اتسمح له يدخل إيده في جرّة ياخد شوية بندق."
+ }
+}

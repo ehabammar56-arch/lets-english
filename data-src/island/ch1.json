@@ -1,0 +1,136 @@
+{
+ "title": "البحري العجوز",
+ "titleEn": "The Old Sailor",
+ "lines": [
+  [
+   "My father had an inn near the sea. Its name was the Admiral Benbow. I was a boy then, and I worked in the inn every day. I carried food and drink, and I cleaned the tables.",
+   ""
+  ],
+  [
+   "One cold morning an old sailor came to the door. He was tall and heavy, and he had a long cut on his face. \"Do you have a room?\" he asked. \"I will stay here for a time.\"",
+   ""
+  ],
+  [
+   "He paid with gold, and he stayed for many months. He sat by the fire and drank rum. He did not talk to anybody. When he was drunk, he sang a strange old song about a dead man's chest.",
+   ""
+  ],
+  [
+   "\"If a man with one leg comes here,\" he told me, \"tell me at once. And keep your eyes open for a sailor with a black spot.\" I did not understand him, but I was afraid.",
+   ""
+  ],
+  [
+   "Then my father became ill and died. It was a hard time for my mother and me. The old sailor stayed in the inn, and he drank more and more.",
+   ""
+  ],
+  [
+   "One afternoon a blind man came to the door with a stick. He asked for the old sailor, and he gave him a small piece of paper. It was black on one side. The sailor looked at it, and his face went white.",
+   ""
+  ],
+  [
+   "He stood up, and then he fell down on the floor. He was dead. The blind man ran away, and my mother and I were alone in the inn with a dead man.",
+   ""
+  ],
+  [
+   "We opened the sailor's chest. There were clothes, and money, and an old coat. In the bottom of the chest there was a packet, and in the packet there was a map.",
+   ""
+  ],
+  [
+   "The map showed an island, and a hill, and a cross. Near the cross there was writing: \"Here is the treasure.\" I held the map in my hands and my heart beat fast.",
+   ""
+  ]
+ ],
+ "words": {
+  "inn": "خمّارة / نُزل",
+  "sailor": "بحري",
+  "cut": "جرح",
+  "rum": "رم (مشروب)",
+  "drunk": "سكران",
+  "chest": "صندوق",
+  "blind": "أعمى",
+  "packet": "كيس صغير",
+  "map": "خريطة",
+  "treasure": "كنز",
+  "island": "جزيرة",
+  "cross": "صليب"
+ },
+ "quiz": [
+  {
+   "q": "Who came to the inn one cold morning?",
+   "o": [
+    "An old sailor",
+    "A blind man",
+    "A doctor",
+    "A soldier"
+   ],
+   "a": 0,
+   "why": "جه بحري عجوز طويل وتخين وطلب أوضة."
+  },
+  {
+   "q": "What did the sailor tell Jim to watch for?",
+   "o": [
+    "A man with one leg and a sailor with a black spot",
+    "A ship with a black flag",
+    "A man with a map",
+    "A blind man with a stick"
+   ],
+   "a": 0,
+   "why": "قاله لو جه راجل برجل واحدة يقولله، ويخلي عينه على بحري معاه بقعة سودة."
+  },
+  {
+   "q": "What did the blind man give the sailor?",
+   "o": [
+    "A small piece of paper, black on one side",
+    "A bag of gold",
+    "A bottle of rum",
+    "A map"
+   ],
+   "a": 0,
+   "why": "اداه ورقة صغيرة سودة من ناحية، والبحري وشه ابيض ووقع ومات."
+  },
+  {
+   "q": "What was in the bottom of the sailor's chest?",
+   "o": [
+    "A packet with a map inside",
+    "A gun",
+    "A lot of gold",
+    "A letter from the king"
+   ],
+   "a": 0,
+   "why": "في قاع الصندوق كان فيه كيس فيه خريطة للجزيرة والكنز."
+  }
+ ],
+ "tr": {
+  "My father had an inn near the sea.": "أبويا كان عنده خمّارة قريبة من البحر.",
+  "Its name was the Admiral Benbow.": "اسمها كان أدميرال بينبو.",
+  "I was a boy then, and I worked in the inn every day.": "كنت ولد وقتها، وكنت بشتغل في الخمّارة كل يوم.",
+  "I carried food and drink, and I cleaned the tables.": "كنت بشيل الأكل والشرب، وبمسح الطربيزات.",
+  "One cold morning an old sailor came to the door.": "في صباح بارد جه بحري عجوز على الباب.",
+  "He was tall and heavy, and he had a long cut on his face.": "كان طويل وتخين، وعنده جرح طويل في وشه.",
+  "\"I will stay here for a time.\"": "«هقعد هنا فترة.»",
+  "He paid with gold, and he stayed for many months.": "دفع دهب، وقعد شهور كتير.",
+  "He sat by the fire and drank rum.": "كان يقعد جنب الدفاية ويشرب رم.",
+  "He did not talk to anybody.": "ما كانش بيتكلم مع حد.",
+  "When he was drunk, he sang a strange old song about a dead man's chest.": "ولما يسكر، كان يغني أغنية قديمة غريبة عن صندوق راجل ميت.",
+  "\"If a man with one leg comes here,\" he told me, \"tell me at once.": "«لو جه هنا راجل برجل واحدة،» قال لي، «قوللي على طول.",
+  "And keep your eyes open for a sailor with a black spot.\"": "وخلي عينك مفتوحة على بحري معاه بقعة سودة.»",
+  "I did not understand him, but I was afraid.": "أنا ما فهمتوش، بس خفت.",
+  "Then my father became ill and died.": "بعدها أبويا مرض ومات.",
+  "It was a hard time for my mother and me.": "كان وقت صعب عليّا أنا وأمي.",
+  "The old sailor stayed in the inn, and he drank more and more.": "البحري العجوز فضل في الخمّارة، وكان بيشرب أكتر وأكتر.",
+  "One afternoon a blind man came to the door with a stick.": "مسا يوم جه راجل أعمى على الباب بعصاية.",
+  "He asked for the old sailor, and he gave him a small piece of paper.": "سأل على البحري العجوز، واداه ورقة صغيرة.",
+  "It was black on one side.": "كانت سودة من ناحية.",
+  "The sailor looked at it, and his face went white.": "البحري بص عليها، ووشه ابيض.",
+  "He stood up, and then he fell down on the floor.": "قام، وبعدها وقع على الأرض.",
+  "He was dead.": "كان ميت.",
+  "The blind man ran away, and my mother and I were alone in the inn with a dead man.": "الأعمى جري، وأنا وأمي بقينا لوحدنا في الخمّارة مع راجل ميت.",
+  "We opened the sailor's chest.": "فتحنا صندوق البحري.",
+  "There were clothes, and money, and an old coat.": "كان فيه هدوم وفلوس وبالطو قديم.",
+  "In the bottom of the chest there was a packet, and in the packet there was a map.": "وفي قاع الصندوق كان فيه كيس صغير، وفي الكيس كانت فيه خريطة.",
+  "The map showed an island, and a hill, and a cross.": "الخريطة كانت بتبين جزيرة وتل وصليب.",
+  "Near the cross there was writing: \"Here is the treasure.\"": "وجنب الصليب كان مكتوب: «هنا الكنز.»",
+  "I held the map in my hands and my heart beat fast.": "مسكت الخريطة في إيديا وقلبي كان بيدق بسرعة.",
+  "\"Do you have a room?\"": "«عندك أوضة؟»",
+  "he asked.": "سأل."
+ }
+}

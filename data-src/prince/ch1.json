@@ -1,0 +1,144 @@
+{
+ "title": "توم",
+ "titleEn": "Tom",
+ "lines": [
+  [
+   "London was a big city, and it was not a kind place for poor people. In a narrow street called Offal Court there was an old house, and in that house lived a boy called Tom Canty. Tom was nine years old. His father was a hard man, and the family had very little money.",
+   ""
+  ],
+  [
+   "Tom's clothes were old and torn, and he was often hungry. But Tom had a good heart and a quick mind. He liked stories, and he liked to learn new words.",
+   ""
+  ],
+  [
+   "There was an old priest in the street, and he taught Tom to read. Tom read every book he could find. When there were no books, he listened to the stories that people told in the street.",
+   ""
+  ],
+  [
+   "Tom had a dream. He wanted to see a real prince. Every day he walked to the palace and stood by the great gate. The gate was tall and gold, and soldiers stood in front of it. Tom looked through the gate and tried to see inside.",
+   ""
+  ],
+  [
+   "One day he saw a boy at the window of the palace. The boy was clean and warm, and he wore fine clothes. He looked at Tom, and Tom looked at him. The two boys had the same face. The same eyes, the same hair, the same small smile.",
+   ""
+  ],
+  [
+   "The prince called to the soldiers. \"Let him come in,\" he said. The soldiers opened the gate, and Tom walked into the palace. His feet were dirty and his clothes were torn, but he was not afraid.",
+   ""
+  ],
+  [
+   "The prince's name was Edward. Edward took Tom to a big room with gold chairs and a warm fire. They sat down and talked for a long time. Tom told Edward about the street, and Edward told Tom about the palace.",
+   ""
+  ],
+  [
+   "\"You have a father and sisters,\" said Edward, \"and you can run in the street. I have no friends. I am never alone, and I am always alone.\"",
+   ""
+  ],
+  [
+   "Then Edward had an idea. \"Let us change clothes,\" he said. \"Only for a little time.\"",
+   ""
+  ],
+  [
+   "Tom put on the prince's fine clothes, and Edward put on Tom's old ones. They looked in the glass, and they laughed. Nobody could tell them apart.",
+   ""
+  ]
+ ],
+ "words": {
+  "priest": "قسيس",
+  "palace": "قصر",
+  "prince": "أمير",
+  "gate": "بوابة",
+  "soldiers": "عساكر",
+  "torn": "مقطع",
+  "dream": "حلم",
+  "same": "نفس",
+  "change": "يبدّل",
+  "apart": "يفرّق بين",
+  "alone": "لوحده"
+ },
+ "quiz": [
+  {
+   "q": "Where did Tom Canty live?",
+   "o": [
+    "In an old house in a narrow street called Offal Court",
+    "In the palace",
+    "On a farm",
+    "In a big school"
+   ],
+   "a": 0,
+   "why": "عاش في بيت قديم في شارع ضيق اسمه أوفال كورت."
+  },
+  {
+   "q": "Who taught Tom to read?",
+   "o": [
+    "An old priest in the street",
+    "His father",
+    "The prince",
+    "A soldier"
+   ],
+   "a": 0,
+   "why": "قسيس عجوز في الشارع هو اللي علمه يقرأ."
+  },
+  {
+   "q": "What did Tom dream about?",
+   "o": [
+    "Seeing a real prince",
+    "Being a soldier",
+    "Going to another country",
+    "Having a horse"
+   ],
+   "a": 0,
+   "why": "كان عايز يشوف أمير حقيقي، وكان بيروح للقصر كل يوم."
+  },
+  {
+   "q": "Why did nobody tell Tom and Edward apart?",
+   "o": [
+    "They had the same face",
+    "They wore the same clothes",
+    "They were brothers",
+    "They were the same age"
+   ],
+   "a": 0,
+   "why": "الولدين كان وشهم واحد: نفس العيون والشعر والابتسامة."
+  }
+ ],
+ "tr": {
+  "London was a big city, and it was not a kind place for poor people.": "لندن كانت مدينة كبيرة، وما كانتش مكان رحيم للفقرا.",
+  "In a narrow street called Offal Court there was an old house, and in that house lived a boy called Tom Canty.": "في شارع ضيق اسمه أوفال كورت كان فيه بيت قديم، وفي البيت ده عاش ولد اسمه توم كانتـي.",
+  "Tom was nine years old.": "توم كان عنده تسع سنين.",
+  "His father was a hard man, and the family had very little money.": "أبوه كان راجل قاسي، والعيلة كان عندها فلوس قليلة جدًا.",
+  "Tom's clothes were old and torn, and he was often hungry.": "هدوم توم كانت قديمة ومقطعة، وكان كتير جعان.",
+  "But Tom had a good heart and a quick mind.": "بس توم كان قلبه طيب ودماغه شغالة.",
+  "He liked stories, and he liked to learn new words.": "كان بيحب الحكايات، وبيحب يتعلم كلمات جديدة.",
+  "There was an old priest in the street, and he taught Tom to read.": "كان فيه قسيس عجوز في الشارع، وهو اللي علم توم يقرأ.",
+  "Tom read every book he could find.": "توم كان بيقرأ كل كتاب يلاقيه.",
+  "When there were no books, he listened to the stories that people told in the street.": "ولما ما كانش فيه كتب، كان بيسمع الحكايات اللي الناس بيحكوها في الشارع.",
+  "Tom had a dream.": "توم كان عنده حلم.",
+  "He wanted to see a real prince.": "كان عايز يشوف أمير حقيقي.",
+  "Every day he walked to the palace and stood by the great gate.": "كل يوم كان بيمشي للقصر ويقف جنب البوابة الكبيرة.",
+  "The gate was tall and gold, and soldiers stood in front of it.": "البوابة كانت عالية ودهبية، وعساكر واقفين قدامها.",
+  "Tom looked through the gate and tried to see inside.": "توم كان بيبص من البوابة ويحاول يشوف اللي جوه.",
+  "One day he saw a boy at the window of the palace.": "يوم من الأيام شاف ولد في شباك القصر.",
+  "The boy was clean and warm, and he wore fine clothes.": "الولد كان نضيف ودافي، ولاعب هدوم حلوة.",
+  "He looked at Tom, and Tom looked at him.": "بص على توم، وتوم بص عليه.",
+  "The two boys had the same face.": "الولدين كان وشهم واحد.",
+  "The same eyes, the same hair, the same small smile.": "نفس العيون، نفس الشعر، نفس الابتسامة الصغيرة.",
+  "The prince called to the soldiers.": "الأمير نادى العساكر.",
+  "\"Let him come in,\" he said.": "«سيبوه يدخل،» قال.",
+  "The soldiers opened the gate, and Tom walked into the palace.": "العساكر فتحوا البوابة، وتوم دخل القصر.",
+  "His feet were dirty and his clothes were torn, but he was not afraid.": "رجليه كانت وسخة وهدومه مقطعة، بس ما كانش خايف.",
+  "The prince's name was Edward.": "اسم الأمير كان إدوارد.",
+  "Edward took Tom to a big room with gold chairs and a warm fire.": "إدوارد خد توم لأوضة كبيرة فيها كراسي دهب ونار دافية.",
+  "They sat down and talked for a long time.": "قعدوا واتكلموا وقت طويل.",
+  "Tom told Edward about the street, and Edward told Tom about the palace.": "توم حكى لإدوارد عن الشارع، وإدوارد حكى لتوم عن القصر.",
+  "\"You have a father and sisters,\" said Edward, \"and you can run in the street.": "«إنت عندك أب وأخوات،» قال إدوارد، «وتقدر تجري في الشارع.",
+  "I have no friends.": "أنا ماعنديش أصحاب.",
+  "I am never alone, and I am always alone.\"": "أنا عمري ما بكون لوحدي، وأنا دايمًا لوحدي.»",
+  "Then Edward had an idea.": "وبعدها إدوارد جتله فكرة.",
+  "\"Let us change clothes,\" he said.": "«تعال نبدّل هدومنا،» قال.",
+  "\"Only for a little time.\"": "«بس لشوية صغيرة.»",
+  "Tom put on the prince's fine clothes, and Edward put on Tom's old ones.": "توم لبس هدوم الأمير الحلوة، وإدوارد لبس هدوم توم القديمة.",
+  "They looked in the glass, and they laughed.": "بصوا في المراية وضحكوا.",
+  "Nobody could tell them apart.": "محدش كان يقدر يفرق بينهم."
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "title": "الياقوت",
+ "titleEn": "The Jewels",
+ "lines": [
+  [
+   "The Swallow flew over the roofs of the city and came to the little house. The woman was asleep, and the boy was hot with fever. The Swallow put the ruby on the table and flew back to the Prince.",
+   ""
+  ],
+  [
+   "\"It is strange,\" he said. \"It is cold, but I feel warm.\" \"That is because you have done a good thing,\" said the Prince.",
+   ""
+  ],
+  [
+   "The next night the Prince said, \"Swallow, there is a young man in a small room. He is writing a play, but he is cold and hungry, and he cannot write another word.\"",
+   ""
+  ],
+  [
+   "\"Take one of my sapphires to him,\" said the Prince. \"He can sell it and buy food and wood.\" The Swallow did not want to take the Prince's eye, but the Prince asked again, and so he took it.",
+   ""
+  ],
+  [
+   "The young man looked at the sapphire and could not believe it. \"Somebody has seen that I am poor,\" he said. \"Now I can finish my play.\"",
+   ""
+  ],
+  [
+   "The Swallow came back. \"I will stay with you one more night,\" he said. \"But tomorrow I must go to Egypt.\"",
+   ""
+  ],
+  [
+   "\"Look down, Swallow,\" said the Prince. \"There is a little girl selling matches in the street. Her matches have fallen in the water, and she is crying. She has no shoes, and her father will be angry with her.\"",
+   ""
+  ],
+  [
+   "\"Take my other eye and give it to her,\" said the Prince. \"Then I will be blind, but she will not be afraid to go home.\" The Swallow took the last sapphire and flew down to the girl.",
+   ""
+  ]
+ ],
+ "words": {
+  "roofs": "سطوح",
+  "fever": "حمى",
+  "play": "مسرحية",
+  "sapphire": "ياقوت أزرق",
+  "matches": "كبريت",
+  "blind": "أعمى",
+  "snow": "تلج"
+ },
+ "quiz": [
+  {
+   "q": "Why did the Swallow feel warm in the cold?",
+   "o": [
+    "Because he had done a good thing",
+    "He had a coat",
+    "The ruby was warm",
+    "The Prince covered him"
+   ],
+   "a": 0,
+   "why": "الأمير قاله ده لأنك عملت حاجة كويسة."
+  },
+  {
+   "q": "What did the young man need?",
+   "o": [
+    "Food and wood so he could finish his play",
+    "A new house",
+    "A friend",
+    "A ship to Egypt"
+   ],
+   "a": 0,
+   "why": "كان بارد وجعان ومش قادر يكتب، فأخد الياقوتة يبيعها ويشتري أكل وحطب."
+  },
+  {
+   "q": "What happened to the little girl's matches?",
+   "o": [
+    "They fell in the water",
+    "She sold them all",
+    "She lost them in the snow",
+    "A dog took them"
+   ],
+   "a": 0,
+   "why": "الكبريت وقع في المية، وكانت بتعيّط وخايفة ترجع البيت."
+  },
+  {
+   "q": "What did the Prince give the girl?",
+   "o": [
+    "His other eye, the last sapphire",
+    "The gold leaves",
+    "His sword",
+    "Nothing"
+   ],
+   "a": 0,
+   "why": "قال للسنونو ياخد عينه التانية واديها لها، وبقى أعمى."
+  }
+ ],
+ "tr": {
+  "The Swallow flew over the roofs of the city and came to the little house.": "السنونو طار فوق سطوح المدينة ووصل للبيت الصغير.",
+  "The woman was asleep, and the boy was hot with fever.": "الست كانت نايمة، والولد كان سخن من الحمى.",
+  "The Swallow put the ruby on the table and flew back to the Prince.": "السنونو حط الياقوتة على الطربيزة وطار راجع للأمير.",
+  "\"It is strange,\" he said.": "«غريبة،» قال.",
+  "\"It is cold, but I feel warm.\"": "«الدنيا باردة، بس أنا حاسس بدفا.»",
+  "\"That is because you have done a good thing,\" said the Prince.": "«ده لأنك عملت حاجة كويسة،» قال الأمير.",
+  "The next night the Prince said, \"Swallow, there is a young man in a small room.": "تاني ليلة الأمير قال: «يا سنونو، فيه شاب في أوضة صغيرة.",
+  "He is writing a play, but he is cold and hungry, and he cannot write another word.\"": "بيكتب مسرحية، بس هو بردان وجعان، ومش قادر يكتب كلمة كمان.»",
+  "\"Take one of my sapphires to him,\" said the Prince.": "«خد واحدة من ياقوتي الأزرق واديها له،» قال الأمير.",
+  "\"He can sell it and buy food and wood.\"": "«هيبيعها ويشتري أكل وحطب.»",
+  "The Swallow did not want to take the Prince's eye, but the Prince asked again, and so he took it.": "السنونو ما كانش عايز ياخد عين الأمير، بس الأمير طلب تاني، فخدها.",
+  "The young man looked at the sapphire and could not believe it.": "الشاب بص على الياقوتة وما صدقش.",
+  "\"Somebody has seen that I am poor,\" he said.": "«حد شاف إني فقير،» قال.",
+  "\"Now I can finish my play.\"": "«دلوقتي أقدر أخلص مسرحيتي.»",
+  "The Swallow came back.": "السنونو رجع.",
+  "\"I will stay with you one more night,\" he said.": "«هفضل معاك ليلة كمان،» قال.",
+  "\"But tomorrow I must go to Egypt.\"": "«بس بكرة لازم أروح مصر.»",
+  "\"Look down, Swallow,\" said the Prince.": "«بص لتحت يا سنونو،» قال الأمير.",
+  "\"There is a little girl selling matches in the street.": "«فيه بنت صغيرة بتبيع كبريت في الشارع.",
+  "Her matches have fallen in the water, and she is crying.": "الكبريت وقع منها في المية، وهي بتعيّط.",
+  "She has no shoes, and her father will be angry with her.\"": "مافيش عندها جزمة، وأبوها هيغضب عليها.»",
+  "\"Take my other eye and give it to her,\" said the Prince.": "«خد عيني التانية واديها لها،» قال الأمير.",
+  "\"Then I will be blind, but she will not be afraid to go home.\"": "«وأنا هبقى أعمى، بس هي مش هتخاف ترجع البيت.»",
+  "The Swallow took the last sapphire and flew down to the girl.": "السنونو خد آخر ياقوتة وطار لتحت للبنت."
+ }
+}

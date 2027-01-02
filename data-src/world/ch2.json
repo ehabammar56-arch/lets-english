@@ -1,0 +1,121 @@
+{
+ "title": "السفر",
+ "titleEn": "The Journey Begins",
+ "lines": [
+  [
+   "In the morning, London read the newspapers. \"MR FOGG WILL GO AROUND THE WORLD IN EIGHTY DAYS!\" said one. \"A MAD ENGLISHMAN AND HIS MONEY!\" said another.",
+   ""
+  ],
+  [
+   "Fogg and Passepartout took a train to Paris, and then a train to Italy. They did not stop to look at the cities. Fogg wrote the times in a small book, and he looked at his watch all the time.",
+   ""
+  ],
+  [
+   "From Italy they went by ship to Egypt, and then through the Suez Canal. At Suez, a small man in a brown coat watched them get off the ship.",
+   ""
+  ],
+  [
+   "His name was Fix, and he was a police officer. He had read about the robbery in London, and he thought that Fogg was the thief. \"He is running away with the money,\" Fix said to himself. \"I will follow him.\"",
+   ""
+  ],
+  [
+   "Fogg did not know about Fix. He bought a ticket for the next ship, and he sat on the deck and played cards with a young woman.",
+   ""
+  ],
+  [
+   "The young woman was Mrs Aouda. Her husband had died in India, and she was going home to England. She had no money and no friends, and Fogg said she could travel with them.",
+   ""
+  ],
+  [
+   "\"You are very kind,\" she said. \"It is nothing,\" said Fogg. \"We have a long way to go, and we have no time to lose.\"",
+   ""
+  ],
+  [
+   "The ship sailed through the Red Sea and the Indian Ocean. The days were hot, and the nights were full of stars. Fogg played cards, and Passepartout looked at the sea, and Fix watched them both.",
+   ""
+  ]
+ ],
+ "words": {
+  "newspapers": "جرانيل",
+  "mad": "مجنون",
+  "ticket": "تذكرة",
+  "canal": "قناة",
+  "police officer": "ظابط بوليس",
+  "follow": "يتبع",
+  "deck": "سطح السفينة",
+  "kind": "طيب"
+ },
+ "quiz": [
+  {
+   "q": "What did the newspapers say about Fogg?",
+   "o": [
+    "That he would go around the world in eighty days",
+    "That he had stolen money",
+    "That he was ill",
+    "That he was leaving London forever"
+   ],
+   "a": 0,
+   "why": "الجرانيل كتبت إنه هيلف الدنيا في تمانين يوم."
+  },
+  {
+   "q": "Who was Fix?",
+   "o": [
+    "A police officer who thought Fogg was the thief",
+    "Fogg's friend",
+    "A ship's captain",
+    "Mrs Aouda's husband"
+   ],
+   "a": 0,
+   "why": "فيكس كان ظابط بوليس وافتكر إن فوج هو الحرامي، فقرر يتبعه."
+  },
+  {
+   "q": "Who was Mrs Aouda?",
+   "o": [
+    "A young woman whose husband had died in India",
+    "Fogg's sister",
+    "A servant",
+    "A newspaper writer"
+   ],
+   "a": 0,
+   "why": "جوزها مات في الهند وكانت راجعة إنجلترا بلا فلوس ولا أصحاب."
+  },
+  {
+   "q": "What did Fogg say about time?",
+   "o": [
+    "That they had no time to lose",
+    "That they had plenty of time",
+    "That time did not matter",
+    "That they should stop and rest"
+   ],
+   "a": 0,
+   "why": "قال قدامنا طريق طويل ومافيش وقت نضيعه."
+  }
+ ],
+ "tr": {
+  "In the morning, London read the newspapers.": "الصبح لندن قرأت الجرانيل.",
+  "Fogg and Passepartout took a train to Paris, and then a train to Italy.": "فوج وباسبورتوه ركبوا قطر لباريس، وبعدها قطر لإيطاليا.",
+  "They did not stop to look at the cities.": "ما وقفوش يتفرجوا على المدن.",
+  "Fogg wrote the times in a small book, and he looked at his watch all the time.": "فوج كان بيكتب الأوقات في كشكول صغير، وكان بيبص على ساعته طول الوقت.",
+  "From Italy they went by ship to Egypt, and then through the Suez Canal.": "من إيطاليا ركبوا سفينة لمصر، وبعدها عدّوا قناة السويس.",
+  "At Suez, a small man in a brown coat watched them get off the ship.": "في السويس، راجل صغير لابس بالطو بني كان بيتفرج عليهم وهم نازلين من السفينة.",
+  "His name was Fix, and he was a police officer.": "اسمه فيكس، وكان ظابط بوليس.",
+  "He had read about the robbery in London, and he thought that Fogg was the thief.": "كان قرأ عن السرقة في لندن، وافتكر إن فوج هو الحرامي.",
+  "\"He is running away with the money,\" Fix said to himself.": "«هو هرب بالفلوس،» قال فيكس لنفسه.",
+  "\"I will follow him.\"": "«هتبعته.»",
+  "Fogg did not know about Fix.": "فوج ما كانش عارف حاجة عن فيكس.",
+  "He bought a ticket for the next ship, and he sat on the deck and played cards with a young woman.": "اشترى تذكرة السفينة اللي بعدها، وقعد على السطح يلعب كوتشينة مع ست شابة.",
+  "The young woman was Mrs Aouda.": "الست الشابة كانت مدام أودة.",
+  "Her husband had died in India, and she was going home to England.": "جوزها مات في الهند، وكانت راجعة إنجلترا.",
+  "She had no money and no friends, and Fogg said she could travel with them.": "ما كانش عندها فلوس ولا أصحاب، ففوج قالها تسافر معاهم.",
+  "\"You are very kind,\" she said.": "«إنت طيب جدًا،» قالت.",
+  "\"It is nothing,\" said Fogg.": "«دي حاجة بسيطة،» قال فوج.",
+  "\"We have a long way to go, and we have no time to lose.\"": "«قدامنا طريق طويل، ومافيش وقت نضيعه.»",
+  "The ship sailed through the Red Sea and the Indian Ocean.": "السفينة أبحرت في البحر الأحمر والمحيط الهندي.",
+  "The days were hot, and the nights were full of stars.": "الأيام كانت حر، والليالي مليانة نجوم.",
+  "Fogg played cards, and Passepartout looked at the sea, and Fix watched them both.": "فوج كان بيلعب كوتشينة، وباسبورتوه بيبص على البحر، وفيكس بيراقبهم الاتنين.",
+  "\"MR FOGG WILL GO AROUND THE WORLD IN EIGHTY DAYS!\"": "«السيد فوج هيلف الدنيا في تمانين يوم!»",
+  "\"A MAD ENGLISHMAN AND HIS MONEY!\"": "«إنجليزي مجنون وفلوسه!»",
+  "said another.": "قال تاني.",
+  "said one.": "قال واحد."
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "title": "حكايات الحكمة (4)",
+ "titleEn": "Stories About Wisdom (4)",
+ "lines": [
+  [
+   "But the little Frogs all declared that the monster was much, much bigger and the old Frog kept puffing herself out more and more until, all at once, she burst.",
+   "تور نزل يشرب من بركة وداس ضفدع صغير. أمه سألت إخوته، قالوا إن الوحش أكبر منها بكتير، فضلت تنفخ في نفسها لحد ما فرقعت."
+  ],
+  [
+   "A Dog and a Cock, who were the best of friends, wished very much to see something of the world. So they decided to leave the farmyard and to set out into the world along the road that led to the woods. The two comrades traveled along in the very best of spirits and without meeting any adventure to speak of. At nightfall the Cock, looking for a place to roost, as was his custom, spied nearby a hollow tree that he thought would do very nicely for a night's lodging. The Dog could creep inside and the Cock would fly up on one of the branches. So said, so done, and both slept very comfortably. With the first glimmer of dawn the Cock awoke. For the moment he forgot just where he was. He thought he was still in the farmyard where it had been his duty to arouse the household at daybreak. So standing on tip-toes he flapped his wings and crowed lustily. But instead of awakening the farmer, he awakened a Fox not far off in the wood. The Fox immediately had rosy visions of a very delicious breakfast. Hurrying to the tree where the Cock was roosting, he said very politely: \"A hearty welcome to our woods, honored sir. I cannot tell you how glad I am to see you here. I am quite sure we shall become the closest of friends.\" \"I feel highly flattered, kind sir,\" replied the Cock slyly. \"If you will please go around to the door of my house at the foot of the tree, my porter will let you in.\"",
+   "كلب وديك صحاب سافروا يشوفوا الدنيا وباتوا جنب شجرة. الصبح صاح الديك فصحّى الثعلب، فحاول الثعلب يخدعه بالكلام المعسول، فرد عليه الديك إن البواب بتاعه تحت الشجرة، فطلع الكلب وخد الثعلب."
+  ]
+ ],
+ "words": {
+  "ox": "تور",
+  "frog": "ضفدع",
+  "bell": "جرز",
+  "mice": "فيران",
+  "bundle": "حزمة",
+  "sticks": "عصي",
+  "quarreling": "بيتخانقوا",
+  "discord": "خلاف",
+  "misfortune": "سوء حظ",
+  "surly": "متجهم",
+  "untied": "فكّ",
+  "injure": "يأذي",
+  "divided": "متفرقين",
+  "striking": "لافت"
+ },
+ "quiz": [
+  {
+   "q": "What did the Dog and the Cock decide to do?",
+   "o": [
+    "To travel together and see something of the world",
+    "To fight each other",
+    "To find a new master",
+    "To build a house"
+   ],
+   "a": 0,
+   "why": "الصحاب الاتنين قرروا يسافروا مع بعض ويشوفوا الدنيا."
+  },
+  {
+   "q": "How did the Cock trick the Fox?",
+   "o": [
+    "He told him to go round to the door where the Dog was",
+    "He flew away",
+    "He called the farmer",
+    "He pretended to be dead"
+   ],
+   "a": 0,
+   "why": "الديك قال للتعلب يروح للباب من ورا، وكان هناك الكلب فمسكه."
+  },
+  {
+   "q": "What did the Mice want to do about the Cat?",
+   "o": [
+    "Hang a bell on her neck so they could hear her coming",
+    "Kill her",
+    "Leave the house",
+    "Make friends with her"
+   ],
+   "a": 0,
+   "why": "الفأر الصغير اقترح إنهم يعلقوا جرس في رقبة القطة عشان يسمعوها جاية."
+  },
+  {
+   "q": "What did the old Mouse ask the others?",
+   "o": [
+    "Who will bell the Cat?",
+    "Where will we get a bell?",
+    "Why do we need a bell?",
+    "When will we do it?"
+   ],
+   "a": 0,
+   "why": "الفأر العجوز سأل: مين اللي هيروح يعلق الجرس؟"
+  }
+ ],
+ "tr": {
+  "But the little Frogs all declared that the monster was much, much bigger and the old Frog kept puffing herself out more and more until, all at once, she burst.": "لكن الضفادع الصغيرة كلهم أكدوا إن الوحش أكبر بكتير، والضفدعة الكبيرة فضلت تنفخ في نفسها أكتر وأكتر لحد ما فجأة اتفرقعت.",
+  "A Dog and a Cock, who were the best of friends, wished very much to see something of the world.": "كلب وديك كانوا أعز الأصحاب، وكانوا عايزين جدًا يشوفوا حاجة من الدنيا.",
+  "So they decided to leave the farmyard and to set out into the world along the road that led to the woods.": "فقرروا يسيبوا بيت المزرعة ويطلعوا للدنيا على الطريق اللي بيوصل للغابة.",
+  "The two comrades traveled along in the very best of spirits and without meeting any adventure to speak of.": "الصحابين سافروا وهم في أحسن مزاج، ومن غير ما يقابلوا أي مغامرة تستاهل الذكر.",
+  "At nightfall the Cock, looking for a place to roost, as was his custom, spied nearby a hollow tree that he thought would do very nicely for a night's lodging.": "مع المغرب، والديك بيدور على مكان ينام فيه زي عادته، شاف شجرة مجوفة قريبة وافتكر إنها تنفع تمامًا للمبيت ليلة.",
+  "The Dog could creep inside and the Cock would fly up on one of the branches.": "الكلب يقدر يزحف جوه، والديك يطير على واحد من الفروع.",
+  "So said, so done, and both slept very comfortably.": "اتقال واتعمل، والاتنين ناموا مرتاحين جدًا.",
+  "With the first glimmer of dawn the Cock awoke.": "مع أول ضوء الفجر الديك صحى.",
+  "For the moment he forgot just where he was.": "في اللحظة دي نسي هو فين بالظبط.",
+  "He thought he was still in the farmyard where it had been his duty to arouse the household at daybreak.": "افتكر إنه لسه في بيت المزرعة اللي كان واجبه فيه يصحي أهل البيت مع الفجر.",
+  "So standing on tip-toes he flapped his wings and crowed lustily.": "فوقف على أطراف صواحبه ورفرف بجناحيه وصاح بصوت عالي.",
+  "But instead of awakening the farmer, he awakened a Fox not far off in the wood.": "بس بدل ما يصحي الفلاح، صحى ثعلب كان قريب في الغابة.",
+  "The Fox immediately had rosy visions of a very delicious breakfast.": "الثعلب فورًا تخيل فطار لذيذ جدًا.",
+  "Hurrying to the tree where the Cock was roosting, he said very politely: \"A hearty welcome to our woods, honored sir.": "جرى للشجرة اللي الديك نايم عليها وقال بأدب شديد: «أهلًا بيك في غابتنا يا سيدي المحترم.",
+  "I cannot tell you how glad I am to see you here.": "مش قادر أقولك أنا مبسوط قد إيه إني شايفك هنا.",
+  "I am quite sure we shall become the closest of friends.\"": "أنا متأكد إننا هنبقى أعز الأصحاب.»",
+  "\"I feel highly flattered, kind sir,\" replied the Cock slyly.": "«ده شرف كبير ليا يا سيدي الطيب،» رد الديك بمكر.",
+  "\"If you will please go around to the door of my house at the foot of the tree, my porter will let you in.\"": "«لو سمحت لف حوالين باب بيتي عند قاعدة الشجرة، البواب بتاعي هيفتحلك.»"
+ }
+}

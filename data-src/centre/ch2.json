@@ -1,0 +1,122 @@
+{
+ "title": "تحت الأرض",
+ "titleEn": "Under the Earth",
+ "lines": [
+  [
+   "Inside the earth it was dark for many days. Then they came to a great cave, and above the cave there was a sky. It was not the real sky, but a roof of rock with a strange light.",
+   ""
+  ],
+  [
+   "\"Look!\" said Axel. \"There is a sea, and there are trees!\" It was true. There was a big sea under the ground, and a forest of giant mushrooms on the shore.",
+   ""
+  ],
+  [
+   "They built a small boat and sailed on the underground sea. The water was warm, and the light came from the roof. Axel could not believe his eyes.",
+   ""
+  ],
+  [
+   "One day they saw something in the water. It was huge, and it had a long neck and a small head. \"It is a sea monster,\" said Axel. \"No,\" said the professor. \"It is worse. It is a fight between two monsters.\"",
+   ""
+  ],
+  [
+   "Two great beasts were fighting in the sea. One was like a giant crocodile, and the other was like a snake with a shell. The men watched and did not speak.",
+   ""
+  ],
+  [
+   "Then a storm came. The wind was strong, and the sea was wild. The boat went up and down, and the lamp went out.",
+   ""
+  ],
+  [
+   "When the storm ended, they were on a new shore. There were bones on the sand, and trees with no leaves. It was a dead world, and it was very quiet.",
+   ""
+  ]
+ ],
+ "words": {
+  "cave": "كهف",
+  "giant": "عملاق",
+  "mushrooms": "مشروم",
+  "underground": "تحت الأرض",
+  "monster": "وحش",
+  "beasts": "وحوش",
+  "crocodile": "تمساح",
+  "shell": "صدفة",
+  "storm": "عاصفة",
+  "wild": "هائج",
+  "bones": "عضم",
+  "shore": "شط"
+ },
+ "quiz": [
+  {
+   "q": "What did they find inside the great cave?",
+   "o": [
+    "A sea and a forest of giant mushrooms",
+    "A city",
+    "A river of gold",
+    "A way home"
+   ],
+   "a": 0,
+   "why": "كان فيه بحر كبير تحت الأرض وغابة مشروم عملاق."
+  },
+  {
+   "q": "What did Axel see in the water?",
+   "o": [
+    "Two great beasts fighting",
+    "A boat",
+    "A fish",
+    "A man"
+   ],
+   "a": 0,
+   "why": "شاف وحشين كبار بيتخانقوا، واحد شبه تمساح والتاني شبه تعبان."
+  },
+  {
+   "q": "What happened during the storm?",
+   "o": [
+    "The boat went up and down and the lamp went out",
+    "They reached the surface",
+    "The boat sank",
+    "They found gold"
+   ],
+   "a": 0,
+   "why": "المركب كان بيطلع وينزل واللمبة طفيت."
+  },
+  {
+   "q": "What did the new shore look like?",
+   "o": [
+    "Bones on the sand and trees with no leaves",
+    "A green garden",
+    "A big city",
+    "A warm beach"
+   ],
+   "a": 0,
+   "why": "كان فيه عضم وشجر من غير ورق، عالم ميت وهادي."
+  }
+ ],
+ "tr": {
+  "Inside the earth it was dark for many days.": "جوه الأرض كانت الدنيا ضلمة أيام كتير.",
+  "Then they came to a great cave, and above the cave there was a sky.": "وبعدها وصلوا لكهف كبير، وفوق الكهف كانت فيه سما.",
+  "It was not the real sky, but a roof of rock with a strange light.": "ما كانتش السما الحقيقية، لكن سقف من صخر فيه نور غريب.",
+  "\"There is a sea, and there are trees!\"": "«فيه بحر وفيه شجر!»",
+  "It was true.": "كان الكلام صح.",
+  "There was a big sea under the ground, and a forest of giant mushrooms on the shore.": "كان فيه بحر كبير تحت الأرض، وغابة من مشروم عملاق على الشط.",
+  "They built a small boat and sailed on the underground sea.": "عملوا مركب صغير وأبحدروا في البحر اللي تحت الأرض.",
+  "The water was warm, and the light came from the roof.": "المية كانت دافية، والنور جاي من السقف.",
+  "Axel could not believe his eyes.": "أكسيل ما صدقش عينيه.",
+  "One day they saw something in the water.": "يوم من الأيام شافوا حاجة في المية.",
+  "It was huge, and it had a long neck and a small head.": "كانت ضخمة، وليها رقبة طويلة وراس صغير.",
+  "\"It is a sea monster,\" said Axel.": "«ده وحش بحري،» قال أكسيل.",
+  "\"No,\" said the professor.": "«لأ،» قال البروفيسور.",
+  "\"It is worse.": "«ده أسوأ.",
+  "It is a fight between two monsters.\"": "ده خناق بين وحشين.»",
+  "Two great beasts were fighting in the sea.": "وحشين كبار كانوا بيتخانقوا في البحر.",
+  "One was like a giant crocodile, and the other was like a snake with a shell.": "واحد شبه تمساح عملاق، والتاني شبه تعبان عليه صدفة.",
+  "The men watched and did not speak.": "الرجالة بصوا وما اتكلموش.",
+  "Then a storm came.": "وبعدها جت عاصفة.",
+  "The wind was strong, and the sea was wild.": "الهوا كان قوي والبحر هائج.",
+  "The boat went up and down, and the lamp went out.": "المركب كان بيطلع وينزل، واللمبة طفيت.",
+  "When the storm ended, they were on a new shore.": "لما العاصفة خلصت كانوا على شط جديد.",
+  "There were bones on the sand, and trees with no leaves.": "كان فيه عضم على الرملة وشجر من غير ورق.",
+  "It was a dead world, and it was very quiet.": "كان عالم ميت، وكان هادي جدًا.",
+  "\"Look!\"": "«بص!»",
+  "said Axel.": "قال أكسيل."
+ }
+}

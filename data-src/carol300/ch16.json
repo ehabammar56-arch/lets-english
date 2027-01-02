@@ -1,0 +1,101 @@
+{
+ "title": "إنسان جديد (16)",
+ "titleEn": "A New Man (16)",
+ "lines": [
+  [
+   "\"Come here, my good fellow,\" said Scrooge. \"I am going to raise your salary.\" Bob's mouth fell open.",
+   ""
+  ],
+  [
+   "Scrooge told him that he would help his family, and that they would talk about his affairs over a bowl of hot drink that very afternoon. \"And we will help your little boy,\" he said, \"and Tiny Tim will not die.\" Scrooge was better than his word.",
+   ""
+  ],
+  [
+   "He did everything that he had promised, and he did much more. He became a good friend to the Cratchit family, and he was like a second father to Tiny Tim. He kept Christmas in his heart all the year, and people in the street began to say hello to him again.",
+   ""
+  ],
+  [
+   "Some of them laughed at him, but he did not mind, and he laughed with them. And so, as the old story says, he lived a happy life and a good one, and he was a better man than many people who talk a great deal about being good. The spirits had shown him his past, his present and his future, and he had listened.",
+   ""
+  ],
+  [
+   "He never saw the spirits again, but he never forgot them either. Every Christmas he remembered the night they came, and every Christmas he was kinder than the year before. And people who knew him said that he knew how to keep Christmas well, if any man alive did.",
+   ""
+  ]
+ ],
+ "words": {
+  "turkey": "ديك رومي",
+  "shilling": "شلن",
+  "crown": "كراون (عملة)",
+  "cab": "عربية أجرة",
+  "sum": "مبلغ",
+  "salary": "مرتب",
+  "affairs": "شؤون",
+  "surprised": "مندهش",
+  "promised": "وعد",
+  "bowl": "طاسة"
+ },
+ "quiz": [
+  {
+   "q": "What did Scrooge tell Bob Cratchit at the office?",
+   "o": [
+    "That he was going to raise his salary",
+    "That he had to work on Christmas",
+    "That he was too late",
+    "That he would pay him less"
+   ],
+   "a": 0,
+   "why": "قاله: I am going to raise your salary."
+  },
+  {
+   "q": "What did Scrooge say about Tiny Tim?",
+   "o": [
+    "\"Tiny Tim will not die.\"",
+    "\"Tiny Tim must work.\"",
+    "\"Tiny Tim is not my business.\"",
+    "\"Tiny Tim will go to school.\""
+   ],
+   "a": 0,
+   "why": "قال: we will help your little boy, and Tiny Tim will not die."
+  },
+  {
+   "q": "What kind of friend did Scrooge become to the Cratchit family?",
+   "o": [
+    "Like a second father to Tiny Tim",
+    "A hard master",
+    "A stranger",
+    "A neighbour who never visited"
+   ],
+   "a": 0,
+   "why": "بقى صاحب كويس ليهم وكان زي أب تاني لتيم الصغير."
+  },
+  {
+   "q": "How did Scrooge keep Christmas after that night?",
+   "o": [
+    "He kept it in his heart all the year and was kinder every year",
+    "He forgot about it",
+    "He only celebrated with Fred",
+    "He stopped giving money"
+   ],
+   "a": 0,
+   "why": "حافظ على الكريسماس في قلبه طول السنة، وكل سنة كان أطيب من اللي قبلها."
+  }
+ ],
+ "tr": {
+  "\"Come here, my good fellow,\" said Scrooge.": "«تعالى هنا يا راجل الخير،» قال سكروج.",
+  "\"I am going to raise your salary.\"": "«أنا هزوّد مرتبك.»",
+  "Bob's mouth fell open.": "بق بوب اتفتح من الدهشة.",
+  "Scrooge told him that he would help his family, and that they would talk about his affairs over a bowl of hot drink that very afternoon.": "سكروج قاله إنه هيساعد عيلته، وإنهم هيتكلموا في شؤونه على طاسة مشروب سخن بعد الضهر نفس اليوم.",
+  "\"And we will help your little boy,\" he said, \"and Tiny Tim will not die.\"": "«وهنساعد ولدك الصغير،» قال، «وتيم الصغير مش هيموت.»",
+  "Scrooge was better than his word.": "سكروج كان أحسن من كلامه.",
+  "He did everything that he had promised, and he did much more.": "عمل كل اللي وعد بيه، وعمل أكتر بكتير.",
+  "He became a good friend to the Cratchit family, and he was like a second father to Tiny Tim.": "بقى صاحب كويس لعيلة كراتشيت، وكان زي أب تاني لتيم الصغير.",
+  "He kept Christmas in his heart all the year, and people in the street began to say hello to him again.": "حافظ على الكريسماس في قلبه طول السنة، والناس في الشارع بدأوا يسلموا عليه تاني.",
+  "Some of them laughed at him, but he did not mind, and he laughed with them.": "بعضهم ضحك عليه، بس هو ما اتضايقش، وضحك معاهم.",
+  "And so, as the old story says, he lived a happy life and a good one, and he was a better man than many people who talk a great deal about being good.": "وعلى كده، زي ما الحكاية القديمة بتقول، عاش حياة سعيدة وحياة طيبة، وكان إنسان أحسن من ناس كتير بتتكلم كتير عن الطيبة.",
+  "The spirits had shown him his past, his present and his future, and he had listened.": "الأرواح ورّوه ماضيه وحاضره ومستقبله، وهو سمعهم.",
+  "He never saw the spirits again, but he never forgot them either.": "عمره ما شاف الأرواح تاني، بس عمره ما نساهم كمان.",
+  "Every Christmas he remembered the night they came, and every Christmas he was kinder than the year before.": "كل كريسماس كان بيفتكر الليلة اللي جم فيها، وكل كريسماس كان أطيب من السنة اللي قبلها.",
+  "And people who knew him said that he knew how to keep Christmas well, if any man alive did.": "والناس اللي عرفوه قالوا إنه كان عارف يحافظ على الكريسماس أحسن من أي حد."
+ }
+}

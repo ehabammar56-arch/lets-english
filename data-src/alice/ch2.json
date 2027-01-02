@@ -1,0 +1,130 @@
+{
+ "title": "حفلة الشاي",
+ "titleEn": "The Tea Party",
+ "lines": [
+  [
+   "Alice went through the little door and into the garden. There were big flowers and a table under a tree, and at the table sat a strange man with a tall hat.",
+   ""
+  ],
+  [
+   "\"Have some tea,\" said the Hatter. There was a cup in front of him, but there was no tea in it. A March Hare sat next to him, and a small mouse was asleep in the teapot.",
+   ""
+  ],
+  [
+   "\"There is no room!\" they shouted when they saw Alice. \"There is plenty of room,\" said Alice, and she sat down.",
+   ""
+  ],
+  [
+   "\"What day of the month is it?\" asked the Hatter. Alice thought. \"The fourth,\" she said. \"Wrong,\" said the Hatter, and he looked very pleased.",
+   ""
+  ],
+  [
+   "\"Why is a raven like a writing desk?\" he asked. Alice did not know. \"I think you should not ask questions you cannot answer,\" she said.",
+   ""
+  ],
+  [
+   "The Hatter told her a story about three sisters who lived in a well. The story made no sense, and Alice said so. The Hatter was not happy.",
+   ""
+  ],
+  [
+   "Then the March Hare said it was time to move. \"The tea is cold,\" he said, \"and the cups are dirty.\" They all moved one place around the table and sat down again.",
+   ""
+  ],
+  [
+   "Alice stood up. \"This is the stupidest tea party I have ever been to,\" she said, and she walked away. Nobody tried to stop her.",
+   ""
+  ],
+  [
+   "She came to a door in a tree, and inside the door there was a beautiful garden with a fountain. Alice walked in, and she felt that she was in a dream.",
+   ""
+  ]
+ ],
+ "words": {
+  "hatter": "صاحب القبعة",
+  "teapot": "براد الشاي",
+  "raven": "غراب",
+  "writing desk": "مكتب كتابة",
+  "well": "بير",
+  "stupidest": "أهبل",
+  "fountain": "نافورة",
+  "dream": "حلم",
+  "plenty": "كتير",
+  "dirty": "وسخ"
+ },
+ "quiz": [
+  {
+   "q": "What was strange about the tea party?",
+   "o": [
+    "There was no tea in the cups",
+    "There was no table",
+    "Nobody was there",
+    "The tea was hot"
+   ],
+   "a": 0,
+   "why": "كان فيه فناجين بس مفيش شاي، والفأر نايم في البراد."
+  },
+  {
+   "q": "What did the Hatter ask Alice?",
+   "o": [
+    "\"Why is a raven like a writing desk?\"",
+    "\"Where do you live?\"",
+    "\"What is your name?\"",
+    "\"Do you like tea?\""
+   ],
+   "a": 0,
+   "why": "سألها سؤال غريب عن الغراب ومكتب الكتابة، وما كانش له جواب."
+  },
+  {
+   "q": "What did Alice say about the tea party?",
+   "o": [
+    "That it was the stupidest tea party she had ever been to",
+    "That she wanted more tea",
+    "That she liked the story",
+    "That she would stay"
+   ],
+   "a": 0,
+   "why": "قالت دي أهبل حفلة شاي رحتها ومشيت."
+  },
+  {
+   "q": "What did Alice find inside the door in the tree?",
+   "o": [
+    "A beautiful garden with a fountain",
+    "A big house",
+    "A river",
+    "A dark room"
+   ],
+   "a": 0,
+   "why": "كانت جنينة جميلة فيها نافورة، وحست إنها في حلم."
+  }
+ ],
+ "tr": {
+  "Alice went through the little door and into the garden.": "أليس عدّت من الباب الصغير ودخلت الجنينة.",
+  "There were big flowers and a table under a tree, and at the table sat a strange man with a tall hat.": "كان فيه زهور كبيرة وطربيزة تحت شجرة، وعلى الطربيزة قاعد راجل غريب لابس قبعة طويلة.",
+  "\"Have some tea,\" said the Hatter.": "«خدي شوية شاي،» قال صاحب القبعة.",
+  "There was a cup in front of him, but there was no tea in it.": "كان قدامه فنجان، بس ما كانش فيه شاي.",
+  "A March Hare sat next to him, and a small mouse was asleep in the teapot.": "أرنب بري كان قاعد جنبه، وفأر صغير نايم في البراد.",
+  "\"There is plenty of room,\" said Alice, and she sat down.": "«فيه مكان كتير،» قالت أليس وقعدت.",
+  "Alice thought.": "أليس فكرت.",
+  "\"The fourth,\" she said.": "«الرابع،» قالت.",
+  "\"Wrong,\" said the Hatter, and he looked very pleased.": "«غلط،» قال صاحب القبعة، وشكله كان مبسوط جدًا.",
+  "Alice did not know.": "أليس ما عرفتش.",
+  "\"I think you should not ask questions you cannot answer,\" she said.": "«أنا أفتكر إنك ما تسألش أسئلة إنت نفسك مش عارف تجاوبها،» قالت.",
+  "The Hatter told her a story about three sisters who lived in a well.": "صاحب القبعة حكالها حكاية عن تلات أخوات عايشين في بير.",
+  "The story made no sense, and Alice said so.": "الحكاية ما كانش ليها معنى، وأليس قالت كده.",
+  "The Hatter was not happy.": "صاحب القبعة ما كانش مبسوط.",
+  "Then the March Hare said it was time to move.": "وبعدها الأرنب البري قال إن الوقت جه يتحركوا.",
+  "\"The tea is cold,\" he said, \"and the cups are dirty.\"": "«الشاي بارد،» قال، «والفناجين وسخة.»",
+  "They all moved one place around the table and sat down again.": "كلهم اتحركوا مكان واحد حوالين الطربيزة وقعدوا تاني.",
+  "Alice stood up.": "أليس قامت.",
+  "\"This is the stupidest tea party I have ever been to,\" she said, and she walked away.": "«دي أهبل حفلة شاي رحتها في حياتي،» قالت ومشيت.",
+  "Nobody tried to stop her.": "محدش حاول يوقفها.",
+  "She came to a door in a tree, and inside the door there was a beautiful garden with a fountain.": "وصلت لباب في شجرة، وجوه الباب كانت جنينة جميلة فيها نافورة.",
+  "Alice walked in, and she felt that she was in a dream.": "أليس دخلت، وحست إنها في حلم.",
+  "\"There is no room!\"": "«مفيش مكان!»",
+  "they shouted when they saw Alice.": "صرخوا لما شافوا أليس.",
+  "\"What day of the month is it?\"": "«إحنا في أنهي يوم في الشهر؟»",
+  "asked the Hatter.": "سأل صاحب القبعة.",
+  "\"Why is a raven like a writing desk?\"": "«ليه الغراب شبه مكتب الكتابة؟»",
+  "he asked.": "سأل."
+ }
+}
